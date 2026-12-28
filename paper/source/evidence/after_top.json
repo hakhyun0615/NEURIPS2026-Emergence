@@ -1,0 +1,1738 @@
+{
+  "fixed_step": 10000,
+  "trajectories": 140,
+  "panels": {
+    "top": {
+      "all": {
+        "n": 140,
+        "later": 119,
+        "score": [
+          5.568253,
+          3.181307
+        ],
+        "score_lower": 119,
+        "fall": 0.273609,
+        "head": {
+          "effect": [
+            2.469325,
+            1.414971
+          ],
+          "without": [
+            1.932513,
+            1.420402
+          ],
+          "supports": 113,
+          "effect_smaller": 101,
+          "without_lower": 74
+        },
+        "mlp": {
+          "effect": [
+            5.345397,
+            3.845607
+          ],
+          "without": [
+            0.063254,
+            -0.005091
+          ],
+          "supports": 111,
+          "effect_smaller": 112,
+          "without_lower": 63
+        }
+      },
+      "by_task": {
+        "sva4": {
+          "n": 27,
+          "later": 27,
+          "score": [
+            2.859149,
+            1.816702
+          ],
+          "score_lower": 27,
+          "fall": 0.353163,
+          "head": {
+            "effect": [
+              2.324846,
+              0.834498
+            ],
+            "without": [
+              0.392986,
+              0.485345
+            ],
+            "supports": 26,
+            "effect_smaller": 26,
+            "without_lower": 12
+          },
+          "mlp": {
+            "effect": [
+              3.092845,
+              1.899243
+            ],
+            "without": [
+              0.003568,
+              0.024603
+            ],
+            "supports": 27,
+            "effect_smaller": 26,
+            "without_lower": 13
+          }
+        },
+        "induction": {
+          "n": 29,
+          "later": 29,
+          "score": [
+            6.982972,
+            4.306583
+          ],
+          "score_lower": 29,
+          "fall": 0.396245,
+          "head": {
+            "effect": [
+              4.497722,
+              3.356453
+            ],
+            "without": [
+              2.098964,
+              0.194822
+            ],
+            "supports": 27,
+            "effect_smaller": 23,
+            "without_lower": 23
+          },
+          "mlp": {
+            "effect": [
+              6.772817,
+              5.229404
+            ],
+            "without": [
+              0.149491,
+              -1.382054
+            ],
+            "supports": 29,
+            "effect_smaller": 25,
+            "without_lower": 22
+          }
+        },
+        "ioi": {
+          "n": 29,
+          "later": 28,
+          "score": [
+            3.595602,
+            2.751878
+          ],
+          "score_lower": 28,
+          "fall": 0.347655,
+          "head": {
+            "effect": [
+              1.993503,
+              0.944947
+            ],
+            "without": [
+              1.075624,
+              0.261156
+            ],
+            "supports": 26,
+            "effect_smaller": 22,
+            "without_lower": 17
+          },
+          "mlp": {
+            "effect": [
+              4.082769,
+              2.80257
+            ],
+            "without": [
+              -0.187555,
+              -0.163194
+            ],
+            "supports": 20,
+            "effect_smaller": 28,
+            "without_lower": 10
+          }
+        },
+        "factual": {
+          "n": 29,
+          "later": 9,
+          "score": [
+            16.197335,
+            15.814228
+          ],
+          "score_lower": 9,
+          "fall": 0.021417,
+          "head": {
+            "effect": [
+              0.880852,
+              0.791303
+            ],
+            "without": [
+              15.32578,
+              14.773147
+            ],
+            "supports": 8,
+            "effect_smaller": 7,
+            "without_lower": 6
+          },
+          "mlp": {
+            "effect": [
+              14.80209,
+              14.245478
+            ],
+            "without": [
+              1.508718,
+              1.602499
+            ],
+            "supports": 9,
+            "effect_smaller": 8,
+            "without_lower": 2
+          }
+        },
+        "docstring": {
+          "n": 26,
+          "later": 26,
+          "score": [
+            10.221272,
+            9.258848
+          ],
+          "score_lower": 26,
+          "fall": 0.108282,
+          "head": {
+            "effect": [
+              2.370725,
+              1.419975
+            ],
+            "without": [
+              6.072626,
+              5.516152
+            ],
+            "supports": 26,
+            "effect_smaller": 23,
+            "without_lower": 16
+          },
+          "mlp": {
+            "effect": [
+              9.897201,
+              9.13843
+            ],
+            "without": [
+              0.104223,
+              0.089176
+            ],
+            "supports": 26,
+            "effect_smaller": 25,
+            "without_lower": 16
+          }
+        }
+      },
+      "by_size": {
+        "pythia-70m": {
+          "n": 48,
+          "later": 38,
+          "score": [
+            4.307056,
+            1.330408
+          ],
+          "score_lower": 38,
+          "fall": 0.722437,
+          "head": {
+            "effect": [
+              2.334227,
+              0.983739
+            ],
+            "without": [
+              0.81247,
+              -0.458855
+            ],
+            "supports": 37,
+            "effect_smaller": 36,
+            "without_lower": 28
+          },
+          "mlp": {
+            "effect": [
+              4.013833,
+              2.787292
+            ],
+            "without": [
+              0.055185,
+              -0.236853
+            ],
+            "supports": 32,
+            "effect_smaller": 38,
+            "without_lower": 26
+          }
+        },
+        "pythia-160m": {
+          "n": 50,
+          "later": 41,
+          "score": [
+            6.675511,
+            3.965346
+          ],
+          "score_lower": 41,
+          "fall": 0.263429,
+          "head": {
+            "effect": [
+              2.999239,
+              2.640198
+            ],
+            "without": [
+              2.178427,
+              1.256408
+            ],
+            "supports": 40,
+            "effect_smaller": 29,
+            "without_lower": 26
+          },
+          "mlp": {
+            "effect": [
+              6.528672,
+              5.238928
+            ],
+            "without": [
+              0.078718,
+              -0.12823
+            ],
+            "supports": 41,
+            "effect_smaller": 36,
+            "without_lower": 24
+          }
+        },
+        "pythia-410m": {
+          "n": 42,
+          "later": 40,
+          "score": [
+            6.23213,
+            5.292923
+          ],
+          "score_lower": 40,
+          "fall": 0.12726,
+          "head": {
+            "effect": [
+              2.382702,
+              1.042626
+            ],
+            "without": [
+              2.771482,
+              2.928636
+            ],
+            "supports": 36,
+            "effect_smaller": 36,
+            "without_lower": 20
+          },
+          "mlp": {
+            "effect": [
+              6.075502,
+              5.147994
+            ],
+            "without": [
+              0.0444,
+              0.128377
+            ],
+            "supports": 38,
+            "effect_smaller": 38,
+            "without_lower": 13
+          }
+        }
+      },
+      "cells": {
+        "sva4": {
+          "pythia-70m": {
+            "n": 8,
+            "later": 8,
+            "score": [
+              2.456862,
+              1.507814
+            ],
+            "score_lower": 8,
+            "fall": 0.317699,
+            "head": {
+              "effect": [
+                2.334227,
+                1.623935
+              ],
+              "without": [
+                0.035363,
+                -0.013561
+              ],
+              "supports": 8,
+              "effect_smaller": 7,
+              "without_lower": 6
+            },
+            "mlp": {
+              "effect": [
+                3.170063,
+                2.358155
+              ],
+              "without": [
+                -0.741046,
+                -0.559935
+              ],
+              "supports": 8,
+              "effect_smaller": 8,
+              "without_lower": 4
+            }
+          },
+          "pythia-160m": {
+            "n": 10,
+            "later": 10,
+            "score": [
+              2.883809,
+              1.893865
+            ],
+            "score_lower": 10,
+            "fall": 0.352899,
+            "head": {
+              "effect": [
+                2.002322,
+                0.606538
+              ],
+              "without": [
+                0.754054,
+                1.243151
+              ],
+              "supports": 10,
+              "effect_smaller": 10,
+              "without_lower": 3
+            },
+            "mlp": {
+              "effect": [
+                2.825366,
+                1.668508
+              ],
+              "without": [
+                0.08002,
+                0.099691
+              ],
+              "supports": 10,
+              "effect_smaller": 10,
+              "without_lower": 5
+            }
+          },
+          "pythia-410m": {
+            "n": 9,
+            "later": 9,
+            "score": [
+              3.207953,
+              1.989972
+            ],
+            "score_lower": 9,
+            "fall": 0.398415,
+            "head": {
+              "effect": [
+                2.851408,
+                0.773552
+              ],
+              "without": [
+                0.271588,
+                1.265818
+              ],
+              "supports": 8,
+              "effect_smaller": 9,
+              "without_lower": 3
+            },
+            "mlp": {
+              "effect": [
+                3.144125,
+                1.878109
+              ],
+              "without": [
+                -0.035045,
+                0.111863
+              ],
+              "supports": 9,
+              "effect_smaller": 8,
+              "without_lower": 4
+            }
+          }
+        },
+        "induction": {
+          "pythia-70m": {
+            "n": 10,
+            "later": 10,
+            "score": [
+              7.719182,
+              0.452059
+            ],
+            "score_lower": 10,
+            "fall": 0.941502,
+            "head": {
+              "effect": [
+                6.741916,
+                3.241478
+              ],
+              "without": [
+                1.062008,
+                -2.763641
+              ],
+              "supports": 10,
+              "effect_smaller": 10,
+              "without_lower": 10
+            },
+            "mlp": {
+              "effect": [
+                7.584629,
+                4.011195
+              ],
+              "without": [
+                0.155242,
+                -3.134927
+              ],
+              "supports": 10,
+              "effect_smaller": 10,
+              "without_lower": 10
+            }
+          },
+          "pythia-160m": {
+            "n": 10,
+            "later": 10,
+            "score": [
+              6.911052,
+              4.539342
+            ],
+            "score_lower": 10,
+            "fall": 0.346017,
+            "head": {
+              "effect": [
+                4.262035,
+                4.436416
+              ],
+              "without": [
+                2.400223,
+                -0.020945
+              ],
+              "supports": 9,
+              "effect_smaller": 5,
+              "without_lower": 9
+            },
+            "mlp": {
+              "effect": [
+                6.767274,
+                5.957609
+              ],
+              "without": [
+                0.122793,
+                -1.843009
+              ],
+              "supports": 10,
+              "effect_smaller": 6,
+              "without_lower": 9
+            }
+          },
+          "pythia-410m": {
+            "n": 9,
+            "later": 9,
+            "score": [
+              6.550817,
+              5.676972
+            ],
+            "score_lower": 9,
+            "fall": 0.100597,
+            "head": {
+              "effect": [
+                3.691817,
+                2.523231
+              ],
+              "without": [
+                2.832559,
+                3.403268
+              ],
+              "supports": 8,
+              "effect_smaller": 8,
+              "without_lower": 4
+            },
+            "mlp": {
+              "effect": [
+                6.173986,
+                5.443781
+              ],
+              "without": [
+                0.186414,
+                0.249879
+              ],
+              "supports": 9,
+              "effect_smaller": 9,
+              "without_lower": 3
+            }
+          }
+        },
+        "ioi": {
+          "pythia-70m": {
+            "n": 10,
+            "later": 10,
+            "score": [
+              0.424229,
+              -0.454839
+            ],
+            "score_lower": 10,
+            "fall": 2.518969,
+            "head": {
+              "effect": [
+                1.414618,
+                0.697971
+              ],
+              "without": [
+                -0.621364,
+                -1.138333
+              ],
+              "supports": 9,
+              "effect_smaller": 9,
+              "without_lower": 6
+            },
+            "mlp": {
+              "effect": [
+                0.604634,
+                -0.607412
+              ],
+              "without": [
+                -0.062772,
+                -0.042823
+              ],
+              "supports": 4,
+              "effect_smaller": 10,
+              "without_lower": 5
+            }
+          },
+          "pythia-160m": {
+            "n": 10,
+            "later": 9,
+            "score": [
+              3.806674,
+              2.894146
+            ],
+            "score_lower": 9,
+            "fall": 0.242316,
+            "head": {
+              "effect": [
+                2.535926,
+                1.666839
+              ],
+              "without": [
+                1.279052,
+                0.787468
+              ],
+              "supports": 9,
+              "effect_smaller": 6,
+              "without_lower": 5
+            },
+            "mlp": {
+              "effect": [
+                4.352579,
+                3.562336
+              ],
+              "without": [
+                -0.649169,
+                -0.413945
+              ],
+              "supports": 9,
+              "effect_smaller": 9,
+              "without_lower": 4
+            }
+          },
+          "pythia-410m": {
+            "n": 9,
+            "later": 9,
+            "score": [
+              4.263724,
+              3.698818
+            ],
+            "score_lower": 9,
+            "fall": 0.135333,
+            "head": {
+              "effect": [
+                2.183447,
+                0.78592
+              ],
+              "without": [
+                2.004306,
+                2.10081
+              ],
+              "supports": 8,
+              "effect_smaller": 7,
+              "without_lower": 6
+            },
+            "mlp": {
+              "effect": [
+                4.531066,
+                3.604104
+              ],
+              "without": [
+                -0.242393,
+                -0.005091
+              ],
+              "supports": 7,
+              "effect_smaller": 9,
+              "without_lower": 1
+            }
+          }
+        },
+        "factual": {
+          "pythia-70m": {
+            "n": 10,
+            "later": 0
+          },
+          "pythia-160m": {
+            "n": 10,
+            "later": 2,
+            "score": [
+              16.42711,
+              16.331548
+            ],
+            "score_lower": 2,
+            "fall": 0.005862,
+            "head": {
+              "effect": [
+                1.092466,
+                1.089348
+              ],
+              "without": [
+                15.334644,
+                15.2422
+              ],
+              "supports": 2,
+              "effect_smaller": 1,
+              "without_lower": 2
+            },
+            "mlp": {
+              "effect": [
+                13.606491,
+                13.143646
+              ],
+              "without": [
+                2.820619,
+                3.187902
+              ],
+              "supports": 2,
+              "effect_smaller": 2,
+              "without_lower": 0
+            }
+          },
+          "pythia-410m": {
+            "n": 9,
+            "later": 7,
+            "score": [
+              16.197335,
+              15.723082
+            ],
+            "score_lower": 7,
+            "fall": 0.02175,
+            "head": {
+              "effect": [
+                0.871556,
+                0.668536
+              ],
+              "without": [
+                15.32578,
+                14.773147
+              ],
+              "supports": 6,
+              "effect_smaller": 6,
+              "without_lower": 4
+            },
+            "mlp": {
+              "effect": [
+                15.437997,
+                14.87548
+              ],
+              "without": [
+                1.406386,
+                1.253161
+              ],
+              "supports": 7,
+              "effect_smaller": 6,
+              "without_lower": 2
+            }
+          }
+        },
+        "docstring": {
+          "pythia-70m": {
+            "n": 10,
+            "later": 10,
+            "score": [
+              4.853217,
+              3.668801
+            ],
+            "score_lower": 10,
+            "fall": 0.274307,
+            "head": {
+              "effect": [
+                2.045345,
+                0.623636
+              ],
+              "without": [
+                2.986741,
+                3.008072
+              ],
+              "supports": 10,
+              "effect_smaller": 10,
+              "without_lower": 6
+            },
+            "mlp": {
+              "effect": [
+                4.601795,
+                3.451091
+              ],
+              "without": [
+                0.239574,
+                0.194941
+              ],
+              "supports": 10,
+              "effect_smaller": 10,
+              "without_lower": 7
+            }
+          },
+          "pythia-160m": {
+            "n": 10,
+            "later": 10,
+            "score": [
+              10.41391,
+              9.788325
+            ],
+            "score_lower": 10,
+            "fall": 0.064546,
+            "head": {
+              "effect": [
+                4.092595,
+                3.41843
+              ],
+              "without": [
+                6.451339,
+                6.267964
+              ],
+              "supports": 10,
+              "effect_smaller": 7,
+              "without_lower": 7
+            },
+            "mlp": {
+              "effect": [
+                10.498257,
+                9.587306
+              ],
+              "without": [
+                -0.016122,
+                0.012424
+              ],
+              "supports": 10,
+              "effect_smaller": 9,
+              "without_lower": 6
+            }
+          },
+          "pythia-410m": {
+            "n": 6,
+            "later": 6,
+            "score": [
+              10.632531,
+              9.688484
+            ],
+            "score_lower": 6,
+            "fall": 0.07566,
+            "head": {
+              "effect": [
+                1.956124,
+                1.309085
+              ],
+              "without": [
+                8.686137,
+                8.362407
+              ],
+              "supports": 6,
+              "effect_smaller": 6,
+              "without_lower": 3
+            },
+            "mlp": {
+              "effect": [
+                10.762668,
+                9.673532
+              ],
+              "without": [
+                -0.022714,
+                0.076698
+              ],
+              "supports": 6,
+              "effect_smaller": 6,
+              "without_lower": 3
+            }
+          }
+        }
+      }
+    },
+    "fixed": {
+      "all": {
+        "n": 140,
+        "later": 140,
+        "score": [
+          5.322463,
+          3.904206
+        ],
+        "score_lower": 68,
+        "fall": -0.009706,
+        "head": {
+          "effect": [
+            1.86523,
+            0.791227
+          ],
+          "without": [
+            1.700568,
+            2.575138
+          ],
+          "supports": 125,
+          "effect_smaller": 105,
+          "without_lower": 37
+        },
+        "mlp": {
+          "effect": [
+            5.209452,
+            4.448273
+          ],
+          "without": [
+            0.105506,
+            0.023443
+          ],
+          "supports": 131,
+          "effect_smaller": 64,
+          "without_lower": 69
+        }
+      },
+      "by_task": {
+        "sva4": {
+          "n": 27,
+          "later": 27,
+          "score": [
+            2.377388,
+            1.816702
+          ],
+          "score_lower": 24,
+          "fall": 0.23237,
+          "head": {
+            "effect": [
+              2.049368,
+              0.834498
+            ],
+            "without": [
+              0.209779,
+              0.485345
+            ],
+            "supports": 26,
+            "effect_smaller": 25,
+            "without_lower": 8
+          },
+          "mlp": {
+            "effect": [
+              2.570502,
+              2.067438
+            ],
+            "without": [
+              -0.285346,
+              -0.360149
+            ],
+            "supports": 26,
+            "effect_smaller": 20,
+            "without_lower": 17
+          }
+        },
+        "induction": {
+          "n": 29,
+          "later": 29,
+          "score": [
+            6.087125,
+            4.306583
+          ],
+          "score_lower": 25,
+          "fall": 0.31564,
+          "head": {
+            "effect": [
+              4.194256,
+              3.356453
+            ],
+            "without": [
+              1.703188,
+              0.194822
+            ],
+            "supports": 28,
+            "effect_smaller": 20,
+            "without_lower": 20
+          },
+          "mlp": {
+            "effect": [
+              5.981771,
+              5.229404
+            ],
+            "without": [
+              0.166956,
+              -1.382054
+            ],
+            "supports": 29,
+            "effect_smaller": 21,
+            "without_lower": 24
+          }
+        },
+        "ioi": {
+          "n": 29,
+          "later": 29,
+          "score": [
+            1.134804,
+            2.760154
+          ],
+          "score_lower": 11,
+          "fall": -0.161812,
+          "head": {
+            "effect": [
+              1.275464,
+              0.027872
+            ],
+            "without": [
+              0.024368,
+              1.227307
+            ],
+            "supports": 17,
+            "effect_smaller": 16,
+            "without_lower": 7
+          },
+          "mlp": {
+            "effect": [
+              1.448084,
+              2.978784
+            ],
+            "without": [
+              -0.100867,
+              -0.084638
+            ],
+            "supports": 21,
+            "effect_smaller": 11,
+            "without_lower": 12
+          }
+        },
+        "factual": {
+          "n": 29,
+          "later": 29,
+          "score": [
+            12.553388,
+            16.682941
+          ],
+          "score_lower": 1,
+          "fall": -0.352303,
+          "head": {
+            "effect": [
+              0.773542,
+              0.427425
+            ],
+            "without": [
+              11.753001,
+              16.040449
+            ],
+            "supports": 29,
+            "effect_smaller": 23,
+            "without_lower": 1
+          },
+          "mlp": {
+            "effect": [
+              9.496872,
+              11.72624
+            ],
+            "without": [
+              2.492582,
+              4.637156
+            ],
+            "supports": 29,
+            "effect_smaller": 6,
+            "without_lower": 5
+          }
+        },
+        "docstring": {
+          "n": 26,
+          "later": 26,
+          "score": [
+            7.742818,
+            9.258848
+          ],
+          "score_lower": 7,
+          "fall": -0.156359,
+          "head": {
+            "effect": [
+              2.426044,
+              1.419975
+            ],
+            "without": [
+              4.06499,
+              5.516152
+            ],
+            "supports": 25,
+            "effect_smaller": 21,
+            "without_lower": 1
+          },
+          "mlp": {
+            "effect": [
+              7.846034,
+              9.13843
+            ],
+            "without": [
+              0.048849,
+              0.089176
+            ],
+            "supports": 26,
+            "effect_smaller": 6,
+            "without_lower": 11
+          }
+        }
+      },
+      "by_size": {
+        "pythia-70m": {
+          "n": 48,
+          "later": 48,
+          "score": [
+            3.305673,
+            1.670542
+          ],
+          "score_lower": 24,
+          "fall": 0.015892,
+          "head": {
+            "effect": [
+              1.291318,
+              0.723915
+            ],
+            "without": [
+              1.086277,
+              0.182675
+            ],
+            "supports": 41,
+            "effect_smaller": 34,
+            "without_lower": 18
+          },
+          "mlp": {
+            "effect": [
+              3.152491,
+              3.2984
+            ],
+            "without": [
+              0.116476,
+              -0.042823
+            ],
+            "supports": 41,
+            "effect_smaller": 27,
+            "without_lower": 25
+          }
+        },
+        "pythia-160m": {
+          "n": 50,
+          "later": 50,
+          "score": [
+            6.274853,
+            4.810715
+          ],
+          "score_lower": 22,
+          "fall": -0.177333,
+          "head": {
+            "effect": [
+              2.04642,
+              1.38602
+            ],
+            "without": [
+              2.323285,
+              3.119858
+            ],
+            "supports": 48,
+            "effect_smaller": 33,
+            "without_lower": 13
+          },
+          "mlp": {
+            "effect": [
+              6.194277,
+              5.957609
+            ],
+            "without": [
+              -0.004101,
+              -0.079416
+            ],
+            "supports": 50,
+            "effect_smaller": 17,
+            "without_lower": 24
+          }
+        },
+        "pythia-410m": {
+          "n": 42,
+          "later": 42,
+          "score": [
+            5.985094,
+            5.386716
+          ],
+          "score_lower": 22,
+          "fall": 0.004745,
+          "head": {
+            "effect": [
+              2.184234,
+              0.760968
+            ],
+            "without": [
+              1.876827,
+              3.335144
+            ],
+            "supports": 36,
+            "effect_smaller": 38,
+            "without_lower": 6
+          },
+          "mlp": {
+            "effect": [
+              5.686444,
+              5.310679
+            ],
+            "without": [
+              0.209858,
+              0.177312
+            ],
+            "supports": 40,
+            "effect_smaller": 20,
+            "without_lower": 20
+          }
+        }
+      },
+      "cells": {
+        "sva4": {
+          "pythia-70m": {
+            "n": 8,
+            "later": 8,
+            "score": [
+              1.782205,
+              1.507814
+            ],
+            "score_lower": 5,
+            "fall": 0.082387,
+            "head": {
+              "effect": [
+                2.035644,
+                1.623935
+              ],
+              "without": [
+                -0.180699,
+                -0.013561
+              ],
+              "supports": 8,
+              "effect_smaller": 6,
+              "without_lower": 2
+            },
+            "mlp": {
+              "effect": [
+                2.383025,
+                2.358155
+              ],
+              "without": [
+                -0.670952,
+                -0.559935
+              ],
+              "supports": 8,
+              "effect_smaller": 5,
+              "without_lower": 6
+            }
+          },
+          "pythia-160m": {
+            "n": 10,
+            "later": 10,
+            "score": [
+              2.378323,
+              1.893865
+            ],
+            "score_lower": 10,
+            "fall": 0.232381,
+            "head": {
+              "effect": [
+                1.867053,
+                0.606538
+              ],
+              "without": [
+                0.604247,
+                1.192636
+              ],
+              "supports": 10,
+              "effect_smaller": 10,
+              "without_lower": 3
+            },
+            "mlp": {
+              "effect": [
+                2.852106,
+                2.32797
+              ],
+              "without": [
+                -0.385942,
+                -0.434105
+              ],
+              "supports": 10,
+              "effect_smaller": 8,
+              "without_lower": 6
+            }
+          },
+          "pythia-410m": {
+            "n": 9,
+            "later": 9,
+            "score": [
+              2.68077,
+              1.989972
+            ],
+            "score_lower": 9,
+            "fall": 0.258527,
+            "head": {
+              "effect": [
+                2.12501,
+                0.773552
+              ],
+              "without": [
+                0.214757,
+                1.265818
+              ],
+              "supports": 8,
+              "effect_smaller": 9,
+              "without_lower": 3
+            },
+            "mlp": {
+              "effect": [
+                2.755895,
+                1.878109
+              ],
+              "without": [
+                0.031077,
+                0.111863
+              ],
+              "supports": 8,
+              "effect_smaller": 7,
+              "without_lower": 5
+            }
+          }
+        },
+        "induction": {
+          "pythia-70m": {
+            "n": 10,
+            "later": 10,
+            "score": [
+              5.813738,
+              0.452059
+            ],
+            "score_lower": 10,
+            "fall": 0.918999,
+            "head": {
+              "effect": [
+                4.4836,
+                3.241478
+              ],
+              "without": [
+                1.027237,
+                -2.763641
+              ],
+              "supports": 10,
+              "effect_smaller": 8,
+              "without_lower": 10
+            },
+            "mlp": {
+              "effect": [
+                5.763671,
+                4.011195
+              ],
+              "without": [
+                0.11783,
+                -3.134927
+              ],
+              "supports": 10,
+              "effect_smaller": 9,
+              "without_lower": 10
+            }
+          },
+          "pythia-160m": {
+            "n": 10,
+            "later": 10,
+            "score": [
+              6.274853,
+              4.539342
+            ],
+            "score_lower": 10,
+            "fall": 0.263784,
+            "head": {
+              "effect": [
+                3.882925,
+                4.436416
+              ],
+              "without": [
+                2.323285,
+                -0.020945
+              ],
+              "supports": 10,
+              "effect_smaller": 4,
+              "without_lower": 9
+            },
+            "mlp": {
+              "effect": [
+                6.194277,
+                5.957609
+              ],
+              "without": [
+                0.151507,
+                -1.843009
+              ],
+              "supports": 10,
+              "effect_smaller": 6,
+              "without_lower": 9
+            }
+          },
+          "pythia-410m": {
+            "n": 9,
+            "later": 9,
+            "score": [
+              6.080584,
+              5.676972
+            ],
+            "score_lower": 5,
+            "fall": 0.057926,
+            "head": {
+              "effect": [
+                3.875022,
+                2.523231
+              ],
+              "without": [
+                1.902762,
+                3.267021
+              ],
+              "supports": 8,
+              "effect_smaller": 8,
+              "without_lower": 1
+            },
+            "mlp": {
+              "effect": [
+                5.787899,
+                5.443781
+              ],
+              "without": [
+                0.23221,
+                0.249879
+              ],
+              "supports": 9,
+              "effect_smaller": 6,
+              "without_lower": 5
+            }
+          }
+        },
+        "ioi": {
+          "pythia-70m": {
+            "n": 10,
+            "later": 10,
+            "score": [
+              -0.54922,
+              -0.454839
+            ],
+            "score_lower": 6,
+            "fall": 0.694906,
+            "head": {
+              "effect": [
+                -0.309004,
+                -0.363921
+              ],
+              "without": [
+                -0.220794,
+                -0.276388
+              ],
+              "supports": 4,
+              "effect_smaller": 4,
+              "without_lower": 5
+            },
+            "mlp": {
+              "effect": [
+                -0.624062,
+                -0.453689
+              ],
+              "without": [
+                0.032588,
+                -0.051335
+              ],
+              "supports": 3,
+              "effect_smaller": 5,
+              "without_lower": 6
+            }
+          },
+          "pythia-160m": {
+            "n": 10,
+            "later": 10,
+            "score": [
+              1.337004,
+              2.982642
+            ],
+            "score_lower": 1,
+            "fall": -1.559122,
+            "head": {
+              "effect": [
+                1.774691,
+                0.81296
+              ],
+              "without": [
+                -0.041767,
+                2.294736
+              ],
+              "supports": 8,
+              "effect_smaller": 5,
+              "without_lower": 1
+            },
+            "mlp": {
+              "effect": [
+                1.649747,
+                3.145546
+              ],
+              "without": [
+                -0.164624,
+                -0.16716
+              ],
+              "supports": 10,
+              "effect_smaller": 2,
+              "without_lower": 4
+            }
+          },
+          "pythia-410m": {
+            "n": 9,
+            "later": 9,
+            "score": [
+              3.114794,
+              3.698818
+            ],
+            "score_lower": 4,
+            "fall": -0.124742,
+            "head": {
+              "effect": [
+                1.850756,
+                0.626488
+              ],
+              "without": [
+                0.951197,
+                2.5635
+              ],
+              "supports": 5,
+              "effect_smaller": 7,
+              "without_lower": 1
+            },
+            "mlp": {
+              "effect": [
+                3.263587,
+                3.604104
+              ],
+              "without": [
+                -0.172953,
+                -0.005091
+              ],
+              "supports": 8,
+              "effect_smaller": 4,
+              "without_lower": 2
+            }
+          }
+        },
+        "factual": {
+          "pythia-70m": {
+            "n": 10,
+            "later": 10,
+            "score": [
+              11.12456,
+              17.044451
+            ],
+            "score_lower": 0,
+            "fall": -0.538041,
+            "head": {
+              "effect": [
+                0.835232,
+                0.419051
+              ],
+              "without": [
+                10.364279,
+                16.720618
+              ],
+              "supports": 10,
+              "effect_smaller": 8,
+              "without_lower": 0
+            },
+            "mlp": {
+              "effect": [
+                8.419153,
+                7.826508
+              ],
+              "without": [
+                2.558513,
+                9.247309
+              ],
+              "supports": 10,
+              "effect_smaller": 5,
+              "without_lower": 0
+            }
+          },
+          "pythia-160m": {
+            "n": 10,
+            "later": 10,
+            "score": [
+              12.618002,
+              16.952555
+            ],
+            "score_lower": 0,
+            "fall": -0.358655,
+            "head": {
+              "effect": [
+                0.768111,
+                0.446893
+              ],
+              "without": [
+                11.818247,
+                16.613764
+              ],
+              "supports": 10,
+              "effect_smaller": 7,
+              "without_lower": 0
+            },
+            "mlp": {
+              "effect": [
+                9.46522,
+                12.040483
+              ],
+              "without": [
+                3.366608,
+                4.646822
+              ],
+              "supports": 10,
+              "effect_smaller": 0,
+              "without_lower": 1
+            }
+          },
+          "pythia-410m": {
+            "n": 9,
+            "later": 9,
+            "score": [
+              13.619456,
+              16.127047
+            ],
+            "score_lower": 1,
+            "fall": -0.182348,
+            "head": {
+              "effect": [
+                0.625445,
+                0.171175
+              ],
+              "without": [
+                13.058554,
+                15.686676
+              ],
+              "supports": 9,
+              "effect_smaller": 8,
+              "without_lower": 1
+            },
+            "mlp": {
+              "effect": [
+                11.850192,
+                14.173191
+              ],
+              "without": [
+                1.687044,
+                1.533223
+              ],
+              "supports": 9,
+              "effect_smaller": 1,
+              "without_lower": 4
+            }
+          }
+        },
+        "docstring": {
+          "pythia-70m": {
+            "n": 10,
+            "later": 10,
+            "score": [
+              3.305673,
+              3.668801
+            ],
+            "score_lower": 3,
+            "fall": -0.112374,
+            "head": {
+              "effect": [
+                1.291353,
+                0.445075
+              ],
+              "without": [
+                1.999194,
+                3.223726
+              ],
+              "supports": 9,
+              "effect_smaller": 8,
+              "without_lower": 1
+            },
+            "mlp": {
+              "effect": [
+                3.04408,
+                3.451091
+              ],
+              "without": [
+                0.121165,
+                0.194941
+              ],
+              "supports": 10,
+              "effect_smaller": 3,
+              "without_lower": 3
+            }
+          },
+          "pythia-160m": {
+            "n": 10,
+            "later": 10,
+            "score": [
+              7.840711,
+              9.788325
+            ],
+            "score_lower": 1,
+            "fall": -0.242254,
+            "head": {
+              "effect": [
+                3.456109,
+                3.41843
+              ],
+              "without": [
+                4.215654,
+                6.267964
+              ],
+              "supports": 10,
+              "effect_smaller": 7,
+              "without_lower": 0
+            },
+            "mlp": {
+              "effect": [
+                8.001535,
+                9.587306
+              ],
+              "without": [
+                -0.075537,
+                0.012424
+              ],
+              "supports": 10,
+              "effect_smaller": 1,
+              "without_lower": 4
+            }
+          },
+          "pythia-410m": {
+            "n": 6,
+            "later": 6,
+            "score": [
+              9.925002,
+              9.688484
+            ],
+            "score_lower": 3,
+            "fall": -0.028313,
+            "head": {
+              "effect": [
+                3.23897,
+                1.106444
+              ],
+              "without": [
+                6.109564,
+                8.622104
+              ],
+              "supports": 6,
+              "effect_smaller": 6,
+              "without_lower": 0
+            },
+            "mlp": {
+              "effect": [
+                9.293505,
+                9.673532
+              ],
+              "without": [
+                0.214371,
+                0.076698
+              ],
+              "supports": 6,
+              "effect_smaller": 2,
+              "without_lower": 4
+            }
+          }
+        }
+      }
+    }
+  }
+}

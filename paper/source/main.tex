@@ -1,0 +1,66 @@
+\documentclass{article}
+
+\makeatletter
+\def\input@path{{style/}}
+\makeatother
+\PassOptionsToPackage{numbers}{natbib}
+\usepackage[main,final]{neurips_2026}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\hypersetup{
+  hidelinks,
+  pdftitle={Internal Before Behavior? Comparing Language Model Training Dynamics Across Tasks},
+  pdfauthor={Hak Hyun Kim, Yash Raj, Soroush Vosoughi},
+  pdfkeywords={behavioral dynamics, internal dynamics, language model training, mechanistic interpretability, activation patching, emergence}
+}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage[table]{xcolor}
+\usepackage{etoolbox}
+\input{style/tables}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{placeins}
+
+\title{Internal Before Behavior?\\
+Comparing Language Model Training Dynamics\\
+Across Tasks}
+
+\author{%
+  Hak Hyun Kim \quad Yash Raj \quad Soroush Vosoughi\\
+  Dartmouth College\\
+  \texttt{\{hak.hyun.kim.gr,yash.raj.gr,soroush.vosoughi\}@dartmouth.edu}
+}
+
+\begin{document}
+
+\maketitle
+
+\input{tables/timing_macros}
+\input{tables/results_macros}
+\input{sections/abstract}
+\input{sections/introduction}
+\input{sections/related_work}
+\input{sections/methods}
+\input{sections/timing}
+\input{sections/interventions}
+\input{sections/generalization}
+\input{sections/discussion}
+\input{sections/acknowledgments}
+\clearpage
+\bibliographystyle{plain}
+\bibliography{refs}
+\clearpage
+\appendix
+\input{sections/appendix/appendix}
+
+\clearpage
+\input{sections/checklist}
+
+\end{document}

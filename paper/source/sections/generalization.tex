@@ -1,0 +1,6 @@
+\section{Do the comparisons hold for other prompts and runs?}
+\label{sec:transfer}
+
+We repeat the timing comparisons and the interventions with selections at Bottom on other prompts and on all 30 runs (Appendix~\ref{app:replication}). For one Pythia run per size we measure two further prompt batches. The new rank curves follow those of the first batch closely, with median correlations of \PromptCorrThree{} and \PromptCorrFour{} across \PromptN{} trajectories. Rank leads at each of the three matching points in \MatchedBatchLow{} to \MatchedBatchHigh{} of these trajectories on every batch. At the midpoint, the own rank change is lower than that of the other curves by \CoBatchZero{}, \CoBatchThree{} and \CoBatchFour{} points on the three batches.
+
+On the 33 checkpoints that all 30 runs share, rank leads at the start, middle and end in \MatchedCommonStart{}, \MatchedCommonMiddle{} and \MatchedCommonEnd{} of 150 cases. At the midpoint, the own rank change is \CoCommonDiff{} points lower than that of the other curves ($\CoCommonCI{}$). With selections at Bottom, the unique-component contrast is $\CommonIndU{}$ ($\CommonIndCI{}$) for pairs with Induction and $\CommonRestU{}$ ($\CommonRestCI{}$) for the others. The contrast for selections at one common checkpoint (Section~\ref{sec:own-result}) uses the \SwapRuns{} complete runs of the primary sample.

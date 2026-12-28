@@ -1,0 +1,15 @@
+\section{Prompt batches and the 30-run sample}
+\label{app:replication}
+We repeat the comparisons on two further prompt batches and on the 33 checkpoints that all 30 runs share (Tables~\ref{tab:matched-points} and~\ref{tab:rank-change-panels}).
+
+\begin{table}[htbp]
+\centering\footnotesize
+\input{tables/rank_change_panels}
+\caption{\textbf{Rank change in the interval of the behavioral midpoint across samples and prompt batches, as a percentage of the rank range.} Columns as in Table~\ref{tab:rank-change}. Intervals resample runs. The three prompt batches have one run per model size and therefore no interval.}
+\label{tab:rank-change-panels}
+\end{table}
+
+\paragraph{Prompt resampling.}
+We evaluate one Pythia run at each of the three sizes on the same 34 checkpoints with prompt seeds 0, 3 and 4. We compute the activation means separately for each batch of 100 prompts. Factual resamples the same 16 facts. The IOI batch of seed 4 has 99 distinct prompts, one of which it shares with seed 0. All rows enter the estimates. This panel includes the 70M SVA trajectory with a measured step zero, which lies outside the primary sample of \MainTrajectories{}.
+
+Relative to seed 0, seeds 3 and 4 move the checkpoint of Bottom in \PromptBottomThree{} and \PromptBottomFour{} of the \PromptN{} trajectories, the first checkpoint past the behavioral midpoint in \PromptBehaviorThree{} and \PromptBehaviorFour{}, and the checkpoint of Top in \PromptTopThree{} and \PromptTopFour{}. In each batch, the order of the two curves changes in one trajectory at the start, in one at the middle and in none at the end.

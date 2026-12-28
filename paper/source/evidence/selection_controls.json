@@ -1,0 +1,538 @@
+{
+  "initial": {
+    "n": 55,
+    "runs": 16,
+    "a": 0.999669145,
+    "b": 1.001204679,
+    "difference": -0.001535534,
+    "interval": [
+      -0.011741241,
+      0.009604284
+    ],
+    "larger": 29
+  },
+  "sets": {
+    "targets": {
+      "initial_shared": 385,
+      "at_the_end": 2
+    },
+    "pairs": {
+      "n": 480,
+      "identical": 236,
+      "at_the_end": 16
+    }
+  },
+  "late": {
+    "by_steps": {
+      "0": 16,
+      "2": 8,
+      "3": 8,
+      "5": 6,
+      "7": 442
+    },
+    "all": {
+      "n": 464,
+      "runs": 24,
+      "a": 1.005513387,
+      "b": 1.00220796,
+      "difference": 0.003305427,
+      "interval": [
+        3.5948e-05,
+        0.007036506
+      ]
+    },
+    "different": {
+      "n": 232,
+      "runs": 16,
+      "a": 0.972804034,
+      "b": 0.96619318,
+      "difference": 0.006610853,
+      "interval": [
+        7.9046e-05,
+        0.013363398
+      ]
+    },
+    "depth": {
+      "n": 40,
+      "runs": 8,
+      "a": 0.936431306,
+      "b": 0.940386229,
+      "difference": -0.003954923,
+      "interval": [
+        -0.012612584,
+        0.001537642
+      ]
+    }
+  },
+  "composition": {
+    "unique": {
+      "n": 232,
+      "runs": 16,
+      "a": 0.525829027,
+      "b": 0.404607065,
+      "difference": 0.121221962,
+      "interval": [
+        0.040387186,
+        0.190801433
+      ]
+    },
+    "depth_matched_with_induction": 0,
+    "held_out_whole": {
+      "n": 276,
+      "runs": 24,
+      "a": 0.818813542,
+      "b": 0.820010663,
+      "difference": -0.001197122,
+      "interval": [
+        -0.00477163,
+        0.002333561
+      ]
+    }
+  },
+  "random": {
+    "fresh_minus_original": {
+      "both": {
+        "n": 98,
+        "runs": 15,
+        "sizes": {
+          "160m": 9,
+          "410m": 6
+        },
+        "whole": {
+          "estimate": 0.002788963,
+          "interval": [
+            -0.011300529,
+            0.01573776
+          ]
+        },
+        "unique": {
+          "estimate": -0.089515748,
+          "interval": [
+            -0.151454199,
+            -0.031801465
+          ]
+        },
+        "unique_minus_whole": {
+          "estimate": -0.092304711,
+          "interval": [
+            -0.158174501,
+            -0.03065178
+          ]
+        }
+      },
+      "target": {
+        "n": 119,
+        "runs": 16,
+        "sizes": {
+          "160m": 10,
+          "410m": 6
+        },
+        "whole": {
+          "estimate": -0.004992169,
+          "interval": [
+            -0.024780018,
+            0.011685347
+          ]
+        },
+        "unique": {
+          "estimate": -0.080550646,
+          "interval": [
+            -0.12997695,
+            -0.031546838
+          ]
+        },
+        "unique_minus_whole": {
+          "estimate": -0.075558477,
+          "interval": [
+            -0.132694575,
+            -0.019182659
+          ]
+        }
+      }
+    },
+    "five": {
+      "both": {
+        "directions": 232,
+        "feasible": {
+          "n": 150,
+          "runs": 15,
+          "sizes": {
+            "160m": 9,
+            "410m": 6
+          },
+          "whole": {
+            "estimate": 0.000932067,
+            "interval": [
+              -0.006376795,
+              0.007617514
+            ]
+          },
+          "unique": {
+            "estimate": 0.227621703,
+            "interval": [
+              0.129733724,
+              0.342829577
+            ]
+          },
+          "unique_minus_whole": {
+            "estimate": 0.226689636,
+            "interval": [
+              0.127716363,
+              0.344022968
+            ]
+          },
+          "draws": 596
+        },
+        "reciprocal": {
+          "n": 108,
+          "runs": 14,
+          "sizes": {
+            "160m": 8,
+            "410m": 6
+          },
+          "whole": {
+            "estimate": 0.00043978,
+            "interval": [
+              -0.009300715,
+              0.009181967
+            ]
+          },
+          "unique": {
+            "estimate": 0.20503256,
+            "interval": [
+              0.088871248,
+              0.348320482
+            ]
+          },
+          "unique_minus_whole": {
+            "estimate": 0.20459278,
+            "interval": [
+              0.088112938,
+              0.351340424
+            ]
+          },
+          "draws": 387
+        }
+      },
+      "target": {
+        "directions": 232,
+        "feasible": {
+          "n": 185,
+          "runs": 16,
+          "sizes": {
+            "160m": 10,
+            "410m": 6
+          },
+          "whole": {
+            "estimate": 0.003298131,
+            "interval": [
+              -0.006838761,
+              0.015436998
+            ]
+          },
+          "unique": {
+            "estimate": 0.193446109,
+            "interval": [
+              0.109358162,
+              0.289264245
+            ]
+          },
+          "unique_minus_whole": {
+            "estimate": 0.190147978,
+            "interval": [
+              0.107856461,
+              0.287113073
+            ]
+          },
+          "draws": 668
+        },
+        "reciprocal": {
+          "n": 138,
+          "runs": 16,
+          "sizes": {
+            "160m": 10,
+            "410m": 6
+          },
+          "whole": {
+            "estimate": -0.000630651,
+            "interval": [
+              -0.010514896,
+              0.009214364
+            ]
+          },
+          "unique": {
+            "estimate": 0.174961539,
+            "interval": [
+              0.0814992,
+              0.292845569
+            ]
+          },
+          "unique_minus_whole": {
+            "estimate": 0.17559219,
+            "interval": [
+              0.082801161,
+              0.296124228
+            ]
+          },
+          "draws": 434
+        }
+      }
+    },
+    "four": {
+      "both": {
+        "directions": 148,
+        "feasible": {
+          "n": 98,
+          "runs": 15,
+          "sizes": {
+            "160m": 9,
+            "410m": 6
+          },
+          "whole": {
+            "estimate": -0.002206605,
+            "interval": [
+              -0.011202232,
+              0.006016859
+            ]
+          },
+          "unique": {
+            "estimate": 0.234596074,
+            "interval": [
+              0.107227465,
+              0.383566134
+            ]
+          },
+          "unique_minus_whole": {
+            "estimate": 0.236802678,
+            "interval": [
+              0.104845326,
+              0.390255955
+            ]
+          },
+          "draws": 386
+        },
+        "reciprocal": {
+          "n": 72,
+          "runs": 14,
+          "sizes": {
+            "160m": 8,
+            "410m": 6
+          },
+          "whole": {
+            "estimate": -0.00293515,
+            "interval": [
+              -0.014553467,
+              0.007162179
+            ]
+          },
+          "unique": {
+            "estimate": 0.200709455,
+            "interval": [
+              0.054390502,
+              0.378017942
+            ]
+          },
+          "unique_minus_whole": {
+            "estimate": 0.203644605,
+            "interval": [
+              0.053464488,
+              0.387538178
+            ]
+          },
+          "draws": 257
+        }
+      },
+      "target": {
+        "directions": 148,
+        "feasible": {
+          "n": 119,
+          "runs": 16,
+          "sizes": {
+            "160m": 10,
+            "410m": 6
+          },
+          "whole": {
+            "estimate": 0.002477295,
+            "interval": [
+              -0.009158982,
+              0.015715139
+            ]
+          },
+          "unique": {
+            "estimate": 0.204398681,
+            "interval": [
+              0.106437875,
+              0.316757252
+            ]
+          },
+          "unique_minus_whole": {
+            "estimate": 0.201921386,
+            "interval": [
+              0.104133089,
+              0.318791733
+            ]
+          },
+          "draws": 434
+        },
+        "reciprocal": {
+          "n": 90,
+          "runs": 16,
+          "sizes": {
+            "160m": 10,
+            "410m": 6
+          },
+          "whole": {
+            "estimate": -0.001115837,
+            "interval": [
+              -0.012383449,
+              0.010232067
+            ]
+          },
+          "unique": {
+            "estimate": 0.174579017,
+            "interval": [
+              0.053981727,
+              0.320615585
+            ]
+          },
+          "unique_minus_whole": {
+            "estimate": 0.175694854,
+            "interval": [
+              0.053363755,
+              0.327386832
+            ]
+          },
+          "draws": 290
+        }
+      }
+    },
+    "fresh": {
+      "both": {
+        "directions": 148,
+        "feasible": {
+          "n": 98,
+          "runs": 15,
+          "sizes": {
+            "160m": 9,
+            "410m": 6
+          },
+          "whole": {
+            "estimate": 0.000582358,
+            "interval": [
+              -0.008453887,
+              0.00835244
+            ]
+          },
+          "unique": {
+            "estimate": 0.145080326,
+            "interval": [
+              0.044552352,
+              0.256708664
+            ]
+          },
+          "unique_minus_whole": {
+            "estimate": 0.144497968,
+            "interval": [
+              0.042570859,
+              0.257419745
+            ]
+          },
+          "draws": 386
+        },
+        "reciprocal": {
+          "n": 72,
+          "runs": 14,
+          "sizes": {
+            "160m": 8,
+            "410m": 6
+          },
+          "whole": {
+            "estimate": 0.001935331,
+            "interval": [
+              -0.009677005,
+              0.012094012
+            ]
+          },
+          "unique": {
+            "estimate": 0.109754782,
+            "interval": [
+              -0.002857738,
+              0.237933315
+            ]
+          },
+          "unique_minus_whole": {
+            "estimate": 0.107819451,
+            "interval": [
+              -0.006089084,
+              0.236418612
+            ]
+          },
+          "draws": 257
+        }
+      },
+      "target": {
+        "directions": 148,
+        "feasible": {
+          "n": 119,
+          "runs": 16,
+          "sizes": {
+            "160m": 10,
+            "410m": 6
+          },
+          "whole": {
+            "estimate": -0.002514874,
+            "interval": [
+              -0.012042138,
+              0.006078651
+            ]
+          },
+          "unique": {
+            "estimate": 0.123848035,
+            "interval": [
+              0.045079977,
+              0.212082683
+            ]
+          },
+          "unique_minus_whole": {
+            "estimate": 0.126362909,
+            "interval": [
+              0.043730553,
+              0.21709512
+            ]
+          },
+          "draws": 434
+        },
+        "reciprocal": {
+          "n": 90,
+          "runs": 16,
+          "sizes": {
+            "160m": 10,
+            "410m": 6
+          },
+          "whole": {
+            "estimate": -0.001544483,
+            "interval": [
+              -0.012785518,
+              0.008524785
+            ]
+          },
+          "unique": {
+            "estimate": 0.092403382,
+            "interval": [
+              -0.002975339,
+              0.199693299
+            ]
+          },
+          "unique_minus_whole": {
+            "estimate": 0.093947864,
+            "interval": [
+              -0.004169629,
+              0.202410902
+            ]
+          },
+          "draws": 290
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+\section{Experimental scope and implementation}
+\label{app:reproduction}
+
+\paragraph{Activation replacement.}
+In TransformerLens 2.11.0~\cite{nanda2022transformerlens}, we take the output of each head at \texttt{hook\_z} and the output of each MLP at \texttt{hook\_mlp\_out}. The paired interventions use GPT-NeoX modules at the same sites, before the attention output projection and after the second linear map of the MLP. Both implementations use PyTorch 2.5.1 and Transformers 4.46.3. For paired evaluation we use float32 with TF32 disabled.
+
+\paragraph{Numerical precision.}
+Recomputing effective rank in float64 for the \SavedMatrixCount{} matrices saved with the curves changes values by at most \MaxRankError{} and preserves the 10\% drop in all \MainTrajectories{} trajectories. The \LateMeasured{} matrices of the late checkpoints, measured separately from the curves, reproduce the saved ranks within \LateRankError{}. The batch of prompt seed 0 in Appendix~\ref{app:replication} repeats \SharedObservations{} observations of the primary curves within \RerunRankError{} in rank and \RerunScoreError{} in score. A second implementation of the interventions reproduces \ReferenceScores{} scores within 0.001 logit units.
+
+\paragraph{Code and measurements.}
+The accompanying repository at \url{https://github.com/hakhyun0615/NEURIPS2026-Emergence} contains the analysis code, compact measurements and manuscript sources. With Python 3.12, install NumPy 1.26.4 from \texttt{requirements.txt} and run \texttt{make check} in the repository root. Its README files describe the inputs and the GPU measurements. It excludes the prompt-level matrices and the model weights.
+
+\paragraph{Compute resources.}
+The GPU measurements ran on NVIDIA RTX 6000 Ada and RTX A6000 GPUs with 48 GB of memory each and take 33 GPU-hours in all (Table~\ref{tab:compute}). Repeated and unreported measurements took about 14 GPU-hours more. The analyses of the saved measurements run on a laptop in about two minutes.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrlr@{}}
+\toprule
+\PaperHeaderCell{Measurement} & \PaperHeaderCell{Loads} & \PaperHeaderCell{GPU} & \PaperHeaderCell{GPU-hours} \\
+\midrule
+Scores and effect matrices (34 checkpoints, 30 runs) & 1{,}019 & RTX 6000 Ada & 24.3 \\
+Prompt batches (Appendix~\ref{app:replication}) & 102 & RTX A6000 & 3.6 \\
+State of the early MLPs (Appendix~\ref{app:early}) & 1{,}019 & RTX 6000 Ada & 3.2 \\
+Selections at the landmarks (Appendices~\ref{app:cross} to~\ref{app:draws}) & 529 & Both & 1.6 \\
+Selections at common checkpoints (Appendix~\ref{app:same-step}) & 45 & RTX 6000 Ada & 0.6 \\
+\midrule
+All measurements of the paper & & & 33.3 \\
+\bottomrule
+\end{tabular*}
+\caption{\textbf{GPU time of the measurements.} A load evaluates all five tasks on one checkpoint. The first row applies the time per checkpoint that we measured on 270 checkpoints to all 1{,}019.}
+\label{tab:compute}
+\end{table}
+
+\paragraph{Assets and licenses.}
+All 30 model repositories that we use, EleutherAI's Pythia at 70M, 160M and 410M and the nine PolyPythias seeds of each size, carry the Apache 2.0 license on the \href{https://huggingface.co/EleutherAI/pythia-70m}{Hugging Face Hub}~\cite{biderman2023pythia,vanderwal2025polypythias}. The \href{https://huggingface.co/datasets/Salesforce/wikitext}{WikiText-103 dataset card} lists CC BY-SA 3.0 and the GNU Free Documentation License~\cite{merity2017pointer}. We use $64\times128$ of its tokens for the loss comparisons in Appendix~\ref{app:early} and do not redistribute its text. We wrote the prompt templates in \texttt{src/data}, and Appendix~\ref{app:tasks} credits the tasks on which they are modeled. The pinned software is \href{https://github.com/TransformerLensOrg/TransformerLens/blob/v2.11.0/LICENSE}{TransformerLens} 2.11.0 (MIT), Hugging Face \href{https://github.com/huggingface/transformers/blob/v4.46.3/LICENSE}{Transformers} 4.46.3, Datasets 3.1.0 and PyArrow 17.0.0 (Apache 2.0), \href{https://github.com/pytorch/pytorch/blob/v2.5.1/LICENSE}{PyTorch} 2.5.1, \href{https://github.com/numpy/numpy/blob/v1.26.4/LICENSE.txt}{NumPy} 1.26.4 and ReportLab 5.2.0 (BSD). Our code is under the MIT license, with no separate license for the derived measurements.

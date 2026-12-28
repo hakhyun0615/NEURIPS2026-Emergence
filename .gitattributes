@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+/results/** -text linguist-generated=true
+/results/**/*.md text eol=lf linguist-generated=false
+/results/README.md text eol=lf linguist-generated=false
+/paper/source/evidence/** linguist-generated=true
+/paper/source/tables/*.tex linguist-generated=true
+/paper/source/tools/numbers.lock.json linguist-generated=true
+/paper/source/style/neurips_2026.sty linguist-vendored=true

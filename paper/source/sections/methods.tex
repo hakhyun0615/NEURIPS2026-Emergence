@@ -1,0 +1,89 @@
+\section{Comparing behavioral and internal dynamics across tasks}
+\label{sec:method}
+
+\subsection{Training runs, tasks and checkpoints}
+
+We study ten training seeds at each of three model sizes (70M, 160M and 410M) from Pythia and PolyPythias~\cite{biderman2023pythia,vanderwal2025polypythias}. A \emph{run} fixes the size and the training seed. A \emph{trajectory} follows one task in one run. We evaluate the five tasks in Table~\ref{tab:task-guide} on batches of 100 prompts and keep the prompts fixed across training. The primary batch uses prompt seed 0. Appendix~\ref{app:tasks} gives the templates.
+
+\begin{table}[!htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+\PaperHeaderCell{Task} & \PaperHeaderCell{Prediction problem} & \PaperHeaderCell{Score in logit units} \\
+\midrule
+SVA & Choose \texttt{is} or \texttt{are} after four nouns of the opposite number. & Correct minus incorrect verb \\
+Induction & Complete $A\ B\ \ldots\ A\rightarrow B$. & Target minus vocabulary mean \\
+IOI & Name the recipient in ``A and B went out. B gave a book to''. & Recipient minus distractor \\
+Factual & Complete a fact with a single-token answer. & Target minus vocabulary mean \\
+Docstring & Name the fourth argument after three are documented. & Target minus other argument \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Each task uses the same score for behavior and for interventions.} SVA is subject--verb agreement and IOI is indirect object identification. The vocabulary mean is taken at the final position.}
+\label{tab:task-guide}
+\end{table}
+
+The \MainCheckpoints{}-checkpoint grid contains all scheduled checkpoints through step 10{,}000, every 10{,}000 steps from 20{,}000 through 130{,}000 and the final step 143{,}000. The primary sample consists of \MainTrajectories{} complete trajectories from \MainRuns{} runs. Comparisons between tasks need all five trajectories of a run, and the \SwapRuns{} such runs contribute \SwapTrajectories{} targets and \SwapOtherPairs{} ordered pairs of different tasks. A second sample covers all 30 runs on the 33 checkpoints whose weights exist for every run (Appendix~\ref{app:coverage}).
+
+\subsection{One internal and one behavioral curve per task}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/overview.pdf}
+\caption{\textbf{Induction over training in one run (Pythia-160M, seed 7).} A and B use the checkpoint at step 1{,}000. In B, \texttt{Past} follows \texttt{planet}, so it is the target when \texttt{planet} repeats. In C, the blue dot marks the effective rank in A (left) and the orange dot the mean of 100 prompt scores computed as in B (right). Each curve is scaled from 0 to 1.}
+\label{fig:overview}
+\end{figure}
+
+At checkpoint $t$, we replace the output of component $j$ at every position by its mean $\bar a_j(t)$ over valid tokens in the batch. We call this \emph{patching} the component. Each entry in Figure~\ref{fig:overview}A records the drop from prompt $i$'s original score $\ell_i(t)$,
+\begin{equation}
+P_{ij}(t)=\ell_i(t)-\ell_i(t\mid j\rightarrow\bar a_j(t)).
+\label{eq:patching}
+\end{equation}
+A positive entry means the score fell. We need no counterfactual prompts. Each column represents one head before output projection or a whole MLP. The 160M matrix has 100 rows and $12\times(12+1)=156$ columns (54 at 70M and 408 at 410M). The \emph{Internal Score} $s(t)$ is the effective rank~\cite{roy2007effective} of this matrix. RankMe~\cite{garrido2023rankme} uses it for representations. From singular values $\sigma_k$ we compute
+\begin{equation}
+p_k(t)=\frac{\sigma_k(t)}{\sum_\ell\sigma_\ell(t)},\qquad
+s(t)=\exp\!\left(-\sum_{k:p_k>0}p_k(t)\log p_k(t)\right).
+\label{eq:erank}
+\end{equation}
+Ordinary rank counts nonzero singular values. Effective rank also reflects their relative sizes. Both $\operatorname{diag}(2,2,2)$ and $\operatorname{diag}(5.8,0.1,0.1)$ have rank 3 but effective ranks 3 and about 1.18, respectively. Below, \emph{rank} means effective rank. A single nonzero column or identical nonzero rows give rank one. Higher rank means more diverse effects and need not imply better performance. Permuting or uniformly scaling columns preserves rank. Scaling them individually can change it (Appendix~\ref{app:scale}).
+
+Pythia computes $\operatorname{logit}(v)=u_v^\top h$ from unembedding vector $u_v$ and final hidden state $h$ without bias. For Induction (Figure~\ref{fig:overview}B), target $y_i$ and vocabulary $V$ give $\ell_i(t)=\operatorname{logit}(y_i)-\tfrac{1}{|V|}\sum_{v\in V}\operatorname{logit}(v)$. Figure~\ref{fig:overview}C pairs $s(t)$ with the \emph{Behavioral Score} $b(t)$, the mean of $\ell_i(t)$ over 100 prompts.
+
+\subsection{Comparing event times}
+\label{sec:events}
+
+We compare the fall of the rank with the rise of the score at three matching points. Let $b_0$ and $s_0$ be the means of the first three observations of each curve, and take extrema over the whole observed trajectory. Each point is the first step at which its condition holds,
+\begin{align}
+\text{Start}\qquad & s(t)\le s_0-0.1(s_0-s_{\min}), & b(t)&\ge b_0+0.1(b_{\max}-b_0),\label{eq:start}\\
+\text{Middle}\qquad & s(t)\le s_0-\tfrac12(s_0-s_{\min}), & b(t)&\ge b_0+\tfrac12(b_{\max}-b_0),\label{eq:half}\\
+\text{End}\qquad & s(t)=s_{\min}, & b(t)&=b_{\max}.\label{eq:internal-threshold}
+\end{align}
+Start and Middle mark a tenth and half of the change from baseline. End is the extreme itself, the lowest rank and the highest score. It needs no threshold, and Sections~\ref{sec:later-result} and~\ref{sec:parts-result} build on it. We call the last two points of the rank \emph{Half} and \emph{Bottom} and those of the score the \emph{behavioral midpoint} and \emph{Top}. Rank \emph{leads} at a point if it reaches the point strictly earlier than the score. We estimate Start and Middle by linear interpolation in log step, whereas Bottom and Top are checkpoints. These points depend on the extrema of the full training curve. The analysis of the early fall uses a rule that needs only past observations. The \emph{10\% drop} is the first checkpoint, from the fifth on, at which the rank is at least 10\% below its initial mean (Appendix~\ref{app:early-fall}).
+
+\subsection{Comparing the five tasks at the same checkpoints}
+\label{sec:controls}
+
+\paragraph{Early changes.}
+We count which curve comes first at each matching point and repeat the count with the rank curves of the other tasks in the same run. To see how close together the five tasks of a run lie in time, we divide the latest time at which one of them reaches a point by the earliest (Appendix~\ref{app:events}). To see which columns drive the fall, we recompute $s(t)$ after omitting groups of columns or scaling every column to unit norm and locate the 10\% drop again (Appendix~\ref{app:early-fall}). To separate the size of the effects from their pattern across prompts, we recompute it with each column's norm taken from the checkpoint and its direction kept from initialization, and with the two exchanged (Appendix~\ref{app:scale}). The model stays fixed during these calculations.
+
+\paragraph{Rank change at the behavioral midpoint.}
+Each task takes a turn as the target. We find the two consecutive checkpoints between which its score first reaches the midpoint. Over those same two checkpoints we measure the change in each of the five ranks as a percentage of its own range. We compare the target's change with the mean change of the other four tasks in that run (Appendix~\ref{app:coincidence}). We use the midpoint because it lies in the middle of the rise, with half of the rise before it and half after it. On average its interval holds \CoRise\% of the rise, against \CoRiseBefore\% in the interval before it and \CoRiseAfter\% in the one after (Table~\ref{tab:rank-lags}).
+
+\subsection{Testing which components matter to each task}
+\label{sec:joint-design}
+
+Rank describes the matrix as a whole. To identify individual components we return to its columns. We measure the size of component $j$'s effects across prompts by the Euclidean norm $c_j(t)=\|\mathbf P_{\cdot j}(t)\|_2$. For a task and a checkpoint we rank all $N$ components by $c_j$ and keep the largest $\lfloor0.025N\rfloor$. This gives one, three and ten components at the three model sizes. We test two kinds of selections. In the first, all five tasks of a run select at the same checkpoint, for each of the \MainCheckpoints{} checkpoints. In the second, each task selects at a landmark of its own rank curve, the checkpoint at Bottom or the one closest in training steps to Half.
+
+For an ordered pair of tasks $(u,v)$ in one run, task $u$ supplies the evaluation prompts and task $v$ an alternative selection. Let $S_u$ and $S_v$ be the two sets. At the final checkpoint, which must follow both selections for landmark comparisons, we patch all components of a set $S$ at once, using task $u$'s activation means, and measure the relative decrease of the score,
+\begin{equation}
+D_u(S)=\frac{b_u-b_u(S\rightarrow\bar a_u)}{|b_u|}.
+\end{equation}
+The decrease can exceed one, in particular when the unmodified score is small. We compare two interventions on the same target,
+\begin{align}
+W_{uv} &= D_u(S_u)-D_u(S_v),\label{eq:whole}\\
+U_{uv} &= D_u(S_u\setminus S_v)-D_u(S_v\setminus S_u).\label{eq:unique}
+\end{align}
+The whole-set contrast $W$ patches each selection as a whole, so the components that the two sets share are patched both times. The unique-component contrast $U$ leaves the shared components active. It is the relative decrease of the target's score when we patch the components that only its own selection contains, minus the decrease when we patch those that only the other task's selection contains. Positive values mean that the target's own selection lowers its score more. The two sets of unique components have the same size but can differ in type. We call a pair an \emph{MLP pair} if all of its unique components are whole MLPs and a \emph{head pair} if at least one is an attention head.
+
+\paragraph{Uncertainty and scope.}
+We average over ordered pairs and compute 95\% bootstrap intervals by resampling whole runs within each model size (Appendix~\ref{app:cross}). The intervals describe variation across runs. We do not adjust them for multiple comparisons.

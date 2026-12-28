@@ -1,0 +1,47 @@
+\section*{Guide to the appendices}
+
+Table~\ref{tab:guide} lists where each analysis of the main text is reported in full and which sample it uses. The primary sample has \MainTrajectories{} trajectories from \MainRuns{} runs. Comparisons between tasks use the \SwapRuns{} runs with all five tasks, which give \SwapTrajectories{} targets and \SwapOtherPairs{} ordered pairs.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}
+\toprule
+\PaperHeaderCell{Section} & \PaperHeaderCell{Analysis} & \PaperHeaderCell{Sample} & \PaperHeaderCell{Appendix} \\
+\midrule
+\ref{sec:checkpoint-result} & Matching points of the two curves, spread across tasks & Primary, complete runs & \ref{app:events} \\
+\ref{sec:scale-result} & Column omissions, norms and directions & Primary & \ref{app:early-fall}, \ref{app:scale} \\
+ & State of the early MLPs when the rank falls & All 30 runs & \ref{app:early} \\
+\ref{sec:coincidence-result} & Rank change at the behavioral midpoint & Complete runs & \ref{app:coincidence} \\
+\ref{sec:later-result} & Later rise of the rank & Primary & \ref{app:scale} \\
+ & Scores after their highest values & Primary & \ref{app:after-top} \\
+\ref{sec:shared-result} & Selections at the landmarks, whole sets & Complete runs & \ref{app:balanced}, \ref{app:types} \\
+\ref{sec:heads-result}, \ref{sec:layers-result} & Selections at every checkpoint, heads and layers & Primary & \ref{app:entry} \\
+\ref{sec:own-result} & Unique components at common checkpoints & Complete runs & \ref{app:same-step} \\
+ & Unique components at the landmarks & Complete runs & \ref{app:types}, \ref{app:draws} \\
+\ref{sec:transfer} & Other prompt batches and all 30 runs & Three runs, 30 runs & \ref{app:replication} \\
+\bottomrule
+\end{tabular*}
+\caption{\textbf{Where each analysis is reported.} Appendices~\ref{app:coverage} and~\ref{app:tasks} describe the samples and the tasks, Appendix~\ref{app:cue} adds an intervention on the repeated cue of Induction, and Appendix~\ref{app:reproduction} describes the implementation and how to reproduce the results.}
+\label{tab:guide}
+\end{table}
+
+\section{Trajectory coverage and checkpoint grids}
+\label{app:coverage}
+
+\paragraph{Sampling frame.}
+The five tasks and 30 Pythia runs define 150 trajectories. For timing, we require scores and ranks at each checkpoint of a common grid. For reassignment and paired interventions, we also require all five tasks in the same run. We vary the checkpoint grid and the set of runs separately to see the effect of each restriction.
+
+\paragraph{Primary sample.}
+Pythia schedules \ReleasedCheckpoints{} checkpoints at steps $0,1,2,4,\ldots,512$ and every 1{,}000 steps to 143{,}000. Our \MainCheckpoints{}-point grid contains the first 21 checkpoints, every 10{,}000 steps from 20{,}000 through 130{,}000 and the final checkpoint. We use the same prompt seed and scoring functions throughout. The measurements cover \MainTrajectories{} complete trajectories from \MainRuns{} runs, namely \TimingNSVA{} SVA, \TimingNInduction{} Induction, \TimingNIOI{} IOI, \TimingNFactual{} Factual and \TimingNDocstring{} Docstring trajectories. The accompanying repository plots every trajectory on its original scales (\texttt{trajectories.pdf}).
+
+\paragraph{Incomplete trajectories and common grids.}
+Ten of the 150 trajectories have incomplete records and lie outside the primary sample. Five belong to 410M seed 9, two to SVA at 70M and three to Docstring at 410M. For the comparison of all 30 runs we take their missing points from the intervention records or measure them with the same prompts. The public checkpoint of 410M seed 9 at step 40{,}000 lacks weights. Excluding that step for every run gives 33 observations in each of 30 runs. Excluding that run gives all \MainCheckpoints{} observations in each of 29 runs. Neither sample imputes missing values.
+
+\FloatBarrier
+\input{sections/appendix/task_details}
+
+\FloatBarrier
+\input{sections/appendix/timing}
+\input{sections/appendix/interventions}
+\input{sections/appendix/generalization}
+\input{sections/appendix/reproduction}

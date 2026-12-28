@@ -1,0 +1,3338 @@
+{
+  "primary": {
+    "own": {
+      "all": {
+        "own": {
+          "estimate": -0.209737,
+          "interval": [
+            -0.226422,
+            -0.193278
+          ]
+        },
+        "n": 140,
+        "runs": 29,
+        "falls": 121,
+        "largest_drop": 25
+      },
+      "by_task": {
+        "sva4": {
+          "own": {
+            "estimate": -0.180297,
+            "interval": [
+              -0.240304,
+              -0.117855
+            ]
+          },
+          "n": 27,
+          "runs": 27,
+          "falls": 25,
+          "largest_drop": 2
+        },
+        "induction": {
+          "own": {
+            "estimate": -0.585763,
+            "interval": [
+              -0.631222,
+              -0.536836
+            ]
+          },
+          "n": 29,
+          "runs": 29,
+          "falls": 28,
+          "largest_drop": 19
+        },
+        "ioi": {
+          "own": {
+            "estimate": -0.089418,
+            "interval": [
+              -0.145692,
+              -0.041848
+            ]
+          },
+          "n": 29,
+          "runs": 29,
+          "falls": 23,
+          "largest_drop": 1
+        },
+        "factual": {
+          "own": {
+            "estimate": -0.033858,
+            "interval": [
+              -0.053793,
+              -0.0144
+            ]
+          },
+          "n": 29,
+          "runs": 29,
+          "falls": 21,
+          "largest_drop": 0
+        },
+        "docstring": {
+          "own": {
+            "estimate": -0.151272,
+            "interval": [
+              -0.204901,
+              -0.100551
+            ]
+          },
+          "n": 26,
+          "runs": 26,
+          "falls": 24,
+          "largest_drop": 3
+        }
+      },
+      "by_stratum": {
+        "pythia-160m": {
+          "all": {
+            "own": {
+              "estimate": -0.226755,
+              "interval": [
+                -0.259601,
+                -0.195899
+              ]
+            },
+            "n": 50,
+            "runs": 10,
+            "falls": 47,
+            "largest_drop": 11
+          },
+          "sva4": {
+            "own": {
+              "estimate": -0.172702,
+              "interval": [
+                -0.250753,
+                -0.099607
+              ]
+            },
+            "n": 10,
+            "runs": 10,
+            "falls": 10,
+            "largest_drop": 0
+          },
+          "induction": {
+            "own": {
+              "estimate": -0.605457,
+              "interval": [
+                -0.669972,
+                -0.521815
+              ]
+            },
+            "n": 10,
+            "runs": 10,
+            "falls": 10,
+            "largest_drop": 9
+          },
+          "ioi": {
+            "own": {
+              "estimate": -0.131679,
+              "interval": [
+                -0.213585,
+                -0.074229
+              ]
+            },
+            "n": 10,
+            "runs": 10,
+            "falls": 10,
+            "largest_drop": 0
+          },
+          "factual": {
+            "own": {
+              "estimate": -0.02878,
+              "interval": [
+                -0.063749,
+                0.002373
+              ]
+            },
+            "n": 10,
+            "runs": 10,
+            "falls": 8,
+            "largest_drop": 0
+          },
+          "docstring": {
+            "own": {
+              "estimate": -0.195156,
+              "interval": [
+                -0.321625,
+                -0.079546
+              ]
+            },
+            "n": 10,
+            "runs": 10,
+            "falls": 9,
+            "largest_drop": 2
+          }
+        },
+        "pythia-410m": {
+          "all": {
+            "own": {
+              "estimate": -0.099998,
+              "interval": [
+                -0.131433,
+                -0.065945
+              ]
+            },
+            "n": 42,
+            "runs": 9,
+            "falls": 33,
+            "largest_drop": 1
+          },
+          "sva4": {
+            "own": {
+              "estimate": -0.116082,
+              "interval": [
+                -0.237013,
+                0.016439
+              ]
+            },
+            "n": 9,
+            "runs": 9,
+            "falls": 7,
+            "largest_drop": 1
+          },
+          "induction": {
+            "own": {
+              "estimate": -0.165966,
+              "interval": [
+                -0.279026,
+                -0.036872
+              ]
+            },
+            "n": 9,
+            "runs": 9,
+            "falls": 8,
+            "largest_drop": 0
+          },
+          "ioi": {
+            "own": {
+              "estimate": -0.066609,
+              "interval": [
+                -0.144171,
+                -0.000175
+              ]
+            },
+            "n": 9,
+            "runs": 9,
+            "falls": 7,
+            "largest_drop": 0
+          },
+          "factual": {
+            "own": {
+              "estimate": -0.024762,
+              "interval": [
+                -0.047787,
+                -0.003129
+              ]
+            },
+            "n": 9,
+            "runs": 9,
+            "falls": 6,
+            "largest_drop": 0
+          },
+          "docstring": {
+            "own": {
+              "estimate": -0.13986,
+              "interval": [
+                -0.211493,
+                -0.057523
+              ]
+            },
+            "n": 6,
+            "runs": 6,
+            "falls": 5,
+            "largest_drop": 0
+          }
+        },
+        "pythia-70m": {
+          "all": {
+            "own": {
+              "estimate": -0.288032,
+              "interval": [
+                -0.309784,
+                -0.265542
+              ]
+            },
+            "n": 48,
+            "runs": 10,
+            "falls": 41,
+            "largest_drop": 13
+          },
+          "sva4": {
+            "own": {
+              "estimate": -0.262033,
+              "interval": [
+                -0.378663,
+                -0.14319
+              ]
+            },
+            "n": 8,
+            "runs": 8,
+            "falls": 8,
+            "largest_drop": 1
+          },
+          "induction": {
+            "own": {
+              "estimate": -0.943884,
+              "interval": [
+                -0.975782,
+                -0.905182
+              ]
+            },
+            "n": 10,
+            "runs": 10,
+            "falls": 10,
+            "largest_drop": 10
+          },
+          "ioi": {
+            "own": {
+              "estimate": -0.067685,
+              "interval": [
+                -0.196111,
+                0.029524
+              ]
+            },
+            "n": 10,
+            "runs": 10,
+            "falls": 6,
+            "largest_drop": 1
+          },
+          "factual": {
+            "own": {
+              "estimate": -0.047124,
+              "interval": [
+                -0.08929,
+                -0.006742
+              ]
+            },
+            "n": 10,
+            "runs": 10,
+            "falls": 7,
+            "largest_drop": 0
+          },
+          "docstring": {
+            "own": {
+              "estimate": -0.114235,
+              "interval": [
+                -0.158277,
+                -0.071785
+              ]
+            },
+            "n": 10,
+            "runs": 10,
+            "falls": 10,
+            "largest_drop": 1
+          }
+        }
+      }
+    },
+    "complete_runs": 24,
+    "paired": {
+      "all": {
+        "own": {
+          "estimate": -0.217685,
+          "interval": [
+            -0.23414,
+            -0.20154
+          ]
+        },
+        "others": {
+          "estimate": 0.091288,
+          "interval": [
+            0.072851,
+            0.106391
+          ]
+        },
+        "difference": {
+          "estimate": -0.308973,
+          "interval": [
+            -0.333778,
+            -0.282214
+          ]
+        },
+        "n": 120,
+        "runs": 24,
+        "falls": 105,
+        "falls_most": 71
+      },
+      "by_task": {
+        "sva4": {
+          "own": {
+            "estimate": -0.19553,
+            "interval": [
+              -0.25111,
+              -0.137821
+            ]
+          },
+          "others": {
+            "estimate": 0.097411,
+            "interval": [
+              0.058774,
+              0.132595
+            ]
+          },
+          "difference": {
+            "estimate": -0.292942,
+            "interval": [
+              -0.365814,
+              -0.218448
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 23,
+          "falls_most": 15
+        },
+        "induction": {
+          "own": {
+            "estimate": -0.605531,
+            "interval": [
+              -0.656998,
+              -0.548212
+            ]
+          },
+          "others": {
+            "estimate": 0.249409,
+            "interval": [
+              0.194898,
+              0.298011
+            ]
+          },
+          "difference": {
+            "estimate": -0.85494,
+            "interval": [
+              -0.929019,
+              -0.764127
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 23,
+          "falls_most": 23
+        },
+        "ioi": {
+          "own": {
+            "estimate": -0.10117,
+            "interval": [
+              -0.169549,
+              -0.043452
+            ]
+          },
+          "others": {
+            "estimate": -0.009846,
+            "interval": [
+              -0.032445,
+              0.012369
+            ]
+          },
+          "difference": {
+            "estimate": -0.091324,
+            "interval": [
+              -0.149718,
+              -0.040971
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 20,
+          "falls_most": 11
+        },
+        "factual": {
+          "own": {
+            "estimate": -0.030621,
+            "interval": [
+              -0.051463,
+              -0.01048
+            ]
+          },
+          "others": {
+            "estimate": 0.089397,
+            "interval": [
+              0.061646,
+              0.117125
+            ]
+          },
+          "difference": {
+            "estimate": -0.120018,
+            "interval": [
+              -0.156899,
+              -0.084063
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 17,
+          "falls_most": 7
+        },
+        "docstring": {
+          "own": {
+            "estimate": -0.155572,
+            "interval": [
+              -0.214404,
+              -0.10041
+            ]
+          },
+          "others": {
+            "estimate": 0.030068,
+            "interval": [
+              0.009265,
+              0.049939
+            ]
+          },
+          "difference": {
+            "estimate": -0.18564,
+            "interval": [
+              -0.248563,
+              -0.130082
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 22,
+          "falls_most": 15
+        }
+      },
+      "by_stratum": {
+        "pythia-160m": {
+          "all": {
+            "own": {
+              "estimate": -0.226755,
+              "interval": [
+                -0.259601,
+                -0.195899
+              ]
+            },
+            "others": {
+              "estimate": 0.112436,
+              "interval": [
+                0.096421,
+                0.126064
+              ]
+            },
+            "difference": {
+              "estimate": -0.339191,
+              "interval": [
+                -0.380811,
+                -0.29799
+              ]
+            },
+            "n": 50,
+            "runs": 10,
+            "falls": 47,
+            "falls_most": 33
+          },
+          "sva4": {
+            "own": {
+              "estimate": -0.172702,
+              "interval": [
+                -0.250753,
+                -0.099607
+              ]
+            },
+            "others": {
+              "estimate": 0.123583,
+              "interval": [
+                0.05631,
+                0.181229
+              ]
+            },
+            "difference": {
+              "estimate": -0.296285,
+              "interval": [
+                -0.406997,
+                -0.18482
+              ]
+            },
+            "n": 10,
+            "runs": 10,
+            "falls": 10,
+            "falls_most": 6
+          },
+          "induction": {
+            "own": {
+              "estimate": -0.605457,
+              "interval": [
+                -0.669972,
+                -0.521815
+              ]
+            },
+            "others": {
+              "estimate": 0.242292,
+              "interval": [
+                0.196035,
+                0.292893
+              ]
+            },
+            "difference": {
+              "estimate": -0.847749,
+              "interval": [
+                -0.911701,
+                -0.785919
+              ]
+            },
+            "n": 10,
+            "runs": 10,
+            "falls": 10,
+            "falls_most": 10
+          },
+          "ioi": {
+            "own": {
+              "estimate": -0.131679,
+              "interval": [
+                -0.213585,
+                -0.074229
+              ]
+            },
+            "others": {
+              "estimate": 0.016531,
+              "interval": [
+                -0.003373,
+                0.03409
+              ]
+            },
+            "difference": {
+              "estimate": -0.14821,
+              "interval": [
+                -0.235466,
+                -0.080287
+              ]
+            },
+            "n": 10,
+            "runs": 10,
+            "falls": 10,
+            "falls_most": 7
+          },
+          "factual": {
+            "own": {
+              "estimate": -0.02878,
+              "interval": [
+                -0.063749,
+                0.002373
+              ]
+            },
+            "others": {
+              "estimate": 0.127901,
+              "interval": [
+                0.091535,
+                0.158663
+              ]
+            },
+            "difference": {
+              "estimate": -0.156681,
+              "interval": [
+                -0.200588,
+                -0.114242
+              ]
+            },
+            "n": 10,
+            "runs": 10,
+            "falls": 8,
+            "falls_most": 3
+          },
+          "docstring": {
+            "own": {
+              "estimate": -0.195156,
+              "interval": [
+                -0.321625,
+                -0.079546
+              ]
+            },
+            "others": {
+              "estimate": 0.051875,
+              "interval": [
+                0.012482,
+                0.091635
+              ]
+            },
+            "difference": {
+              "estimate": -0.247031,
+              "interval": [
+                -0.384145,
+                -0.12859
+              ]
+            },
+            "n": 10,
+            "runs": 10,
+            "falls": 9,
+            "falls_most": 7
+          }
+        },
+        "pythia-410m": {
+          "all": {
+            "own": {
+              "estimate": -0.109334,
+              "interval": [
+                -0.126464,
+                -0.091494
+              ]
+            },
+            "others": {
+              "estimate": 0.109975,
+              "interval": [
+                0.04599,
+                0.154031
+              ]
+            },
+            "difference": {
+              "estimate": -0.21931,
+              "interval": [
+                -0.269782,
+                -0.145226
+              ]
+            },
+            "n": 30,
+            "runs": 6,
+            "falls": 24,
+            "falls_most": 15
+          },
+          "sva4": {
+            "own": {
+              "estimate": -0.144908,
+              "interval": [
+                -0.228192,
+                -0.039059
+              ]
+            },
+            "others": {
+              "estimate": 0.097393,
+              "interval": [
+                0.010007,
+                0.177691
+              ]
+            },
+            "difference": {
+              "estimate": -0.242301,
+              "interval": [
+                -0.357828,
+                -0.145124
+              ]
+            },
+            "n": 6,
+            "runs": 6,
+            "falls": 5,
+            "falls_most": 3
+          },
+          "induction": {
+            "own": {
+              "estimate": -0.154028,
+              "interval": [
+                -0.30897,
+                0.016624
+              ]
+            },
+            "others": {
+              "estimate": 0.340661,
+              "interval": [
+                0.154009,
+                0.465865
+              ]
+            },
+            "difference": {
+              "estimate": -0.494689,
+              "interval": [
+                -0.723661,
+                -0.151803
+              ]
+            },
+            "n": 6,
+            "runs": 6,
+            "falls": 5,
+            "falls_most": 5
+          },
+          "ioi": {
+            "own": {
+              "estimate": -0.082259,
+              "interval": [
+                -0.193805,
+                0.012815
+              ]
+            },
+            "others": {
+              "estimate": -0.02493,
+              "interval": [
+                -0.064029,
+                0.013963
+              ]
+            },
+            "difference": {
+              "estimate": -0.057329,
+              "interval": [
+                -0.145248,
+                0.022178
+              ]
+            },
+            "n": 6,
+            "runs": 6,
+            "falls": 5,
+            "falls_most": 2
+          },
+          "factual": {
+            "own": {
+              "estimate": -0.025617,
+              "interval": [
+                -0.053575,
+                0.002342
+              ]
+            },
+            "others": {
+              "estimate": 0.108239,
+              "interval": [
+                0.029775,
+                0.181696
+              ]
+            },
+            "difference": {
+              "estimate": -0.133855,
+              "interval": [
+                -0.221621,
+                -0.057783
+              ]
+            },
+            "n": 6,
+            "runs": 6,
+            "falls": 4,
+            "falls_most": 1
+          },
+          "docstring": {
+            "own": {
+              "estimate": -0.13986,
+              "interval": [
+                -0.211493,
+                -0.057523
+              ]
+            },
+            "others": {
+              "estimate": 0.028515,
+              "interval": [
+                -0.005667,
+                0.062696
+              ]
+            },
+            "difference": {
+              "estimate": -0.168374,
+              "interval": [
+                -0.247979,
+                -0.099903
+              ]
+            },
+            "n": 6,
+            "runs": 6,
+            "falls": 5,
+            "falls_most": 4
+          }
+        },
+        "pythia-70m": {
+          "all": {
+            "own": {
+              "estimate": -0.287611,
+              "interval": [
+                -0.312665,
+                -0.261146
+              ]
+            },
+            "others": {
+              "estimate": 0.050836,
+              "interval": [
+                0.026049,
+                0.071838
+              ]
+            },
+            "difference": {
+              "estimate": -0.338447,
+              "interval": [
+                -0.37205,
+                -0.30468
+              ]
+            },
+            "n": 40,
+            "runs": 8,
+            "falls": 34,
+            "falls_most": 23
+          },
+          "sva4": {
+            "own": {
+              "estimate": -0.262033,
+              "interval": [
+                -0.378663,
+                -0.14319
+              ]
+            },
+            "others": {
+              "estimate": 0.06471,
+              "interval": [
+                0.02898,
+                0.112702
+              ]
+            },
+            "difference": {
+              "estimate": -0.326743,
+              "interval": [
+                -0.475152,
+                -0.183178
+              ]
+            },
+            "n": 8,
+            "runs": 8,
+            "falls": 8,
+            "falls_most": 6
+          },
+          "induction": {
+            "own": {
+              "estimate": -0.944251,
+              "interval": [
+                -0.98464,
+                -0.895513
+              ]
+            },
+            "others": {
+              "estimate": 0.189867,
+              "interval": [
+                0.117577,
+                0.267573
+              ]
+            },
+            "difference": {
+              "estimate": -1.134118,
+              "interval": [
+                -1.214515,
+                -1.056926
+              ]
+            },
+            "n": 8,
+            "runs": 8,
+            "falls": 8,
+            "falls_most": 8
+          },
+          "ioi": {
+            "own": {
+              "estimate": -0.077218,
+              "interval": [
+                -0.239228,
+                0.045981
+              ]
+            },
+            "others": {
+              "estimate": -0.031505,
+              "interval": [
+                -0.088932,
+                0.020218
+              ]
+            },
+            "difference": {
+              "estimate": -0.045713,
+              "interval": [
+                -0.172645,
+                0.055295
+              ]
+            },
+            "n": 8,
+            "runs": 8,
+            "falls": 5,
+            "falls_most": 2
+          },
+          "factual": {
+            "own": {
+              "estimate": -0.036676,
+              "interval": [
+                -0.076216,
+                0.003923
+              ]
+            },
+            "others": {
+              "estimate": 0.027136,
+              "interval": [
+                -0.016734,
+                0.079625
+              ]
+            },
+            "difference": {
+              "estimate": -0.063812,
+              "interval": [
+                -0.144562,
+                0.011109
+              ]
+            },
+            "n": 8,
+            "runs": 8,
+            "falls": 5,
+            "falls_most": 3
+          },
+          "docstring": {
+            "own": {
+              "estimate": -0.117876,
+              "interval": [
+                -0.171362,
+                -0.06642
+              ]
+            },
+            "others": {
+              "estimate": 0.003973,
+              "interval": [
+                -0.020308,
+                0.025998
+              ]
+            },
+            "difference": {
+              "estimate": -0.121849,
+              "interval": [
+                -0.177436,
+                -0.066587
+              ]
+            },
+            "n": 8,
+            "runs": 8,
+            "falls": 8,
+            "falls_most": 4
+          }
+        }
+      }
+    },
+    "lags": {
+      "-2": {
+        "all": {
+          "own": {
+            "estimate": 0.041699,
+            "interval": [
+              0.003425,
+              0.08282
+            ]
+          },
+          "others": {
+            "estimate": 0.084746,
+            "interval": [
+              0.064164,
+              0.102627
+            ]
+          },
+          "difference": {
+            "estimate": -0.043047,
+            "interval": [
+              -0.085911,
+              0.002445
+            ]
+          },
+          "rise": {
+            "estimate": 0.062321,
+            "interval": [
+              0.024053,
+              0.10097
+            ]
+          },
+          "n": 120,
+          "runs": 24,
+          "falls": 53,
+          "falls_most": 41
+        },
+        "sva4": {
+          "own": {
+            "estimate": 0.108442,
+            "interval": [
+              0.009425,
+              0.225575
+            ]
+          },
+          "others": {
+            "estimate": 0.13047,
+            "interval": [
+              0.064289,
+              0.195925
+            ]
+          },
+          "difference": {
+            "estimate": -0.022028,
+            "interval": [
+              -0.161299,
+              0.128639
+            ]
+          },
+          "rise": {
+            "estimate": 0.074143,
+            "interval": [
+              -0.093992,
+              0.251277
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 10,
+          "falls_most": 10
+        },
+        "induction": {
+          "own": {
+            "estimate": -0.18222,
+            "interval": [
+              -0.224365,
+              -0.132641
+            ]
+          },
+          "others": {
+            "estimate": 0.0477,
+            "interval": [
+              0.014757,
+              0.081679
+            ]
+          },
+          "difference": {
+            "estimate": -0.22992,
+            "interval": [
+              -0.281101,
+              -0.177866
+            ]
+          },
+          "rise": {
+            "estimate": 0.00127,
+            "interval": [
+              -0.002276,
+              0.00459
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 18,
+          "falls_most": 18
+        },
+        "ioi": {
+          "own": {
+            "estimate": -0.008289,
+            "interval": [
+              -0.032335,
+              0.017717
+            ]
+          },
+          "others": {
+            "estimate": -0.008557,
+            "interval": [
+              -0.028688,
+              0.013124
+            ]
+          },
+          "difference": {
+            "estimate": 0.000268,
+            "interval": [
+              -0.028285,
+              0.030311
+            ]
+          },
+          "rise": {
+            "estimate": 0.016807,
+            "interval": [
+              -0.032181,
+              0.066461
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 14,
+          "falls_most": 6
+        },
+        "factual": {
+          "own": {
+            "estimate": 0.106265,
+            "interval": [
+              0.068824,
+              0.142878
+            ]
+          },
+          "others": {
+            "estimate": 0.15914,
+            "interval": [
+              0.10544,
+              0.209165
+            ]
+          },
+          "difference": {
+            "estimate": -0.052875,
+            "interval": [
+              -0.092465,
+              -0.011403
+            ]
+          },
+          "rise": {
+            "estimate": 0.116708,
+            "interval": [
+              0.104683,
+              0.12647
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 3,
+          "falls_most": 3
+        },
+        "docstring": {
+          "own": {
+            "estimate": 0.184296,
+            "interval": [
+              0.093972,
+              0.276461
+            ]
+          },
+          "others": {
+            "estimate": 0.094977,
+            "interval": [
+              0.070091,
+              0.117517
+            ]
+          },
+          "difference": {
+            "estimate": 0.089319,
+            "interval": [
+              -0.001738,
+              0.17907
+            ]
+          },
+          "rise": {
+            "estimate": 0.102674,
+            "interval": [
+              0.069166,
+              0.136279
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 8,
+          "falls_most": 4
+        }
+      },
+      "-1": {
+        "all": {
+          "own": {
+            "estimate": 0.106196,
+            "interval": [
+              0.077632,
+              0.136354
+            ]
+          },
+          "others": {
+            "estimate": 0.083312,
+            "interval": [
+              0.066262,
+              0.101929
+            ]
+          },
+          "difference": {
+            "estimate": 0.022884,
+            "interval": [
+              -0.015029,
+              0.061092
+            ]
+          },
+          "rise": {
+            "estimate": 0.154156,
+            "interval": [
+              0.125685,
+              0.183903
+            ]
+          },
+          "n": 120,
+          "runs": 24,
+          "falls": 47,
+          "falls_most": 24
+        },
+        "sva4": {
+          "own": {
+            "estimate": 0.387906,
+            "interval": [
+              0.265009,
+              0.516302
+            ]
+          },
+          "others": {
+            "estimate": 0.035368,
+            "interval": [
+              -0.007062,
+              0.074906
+            ]
+          },
+          "difference": {
+            "estimate": 0.352539,
+            "interval": [
+              0.204337,
+              0.512763
+            ]
+          },
+          "rise": {
+            "estimate": 0.381341,
+            "interval": [
+              0.284319,
+              0.485508
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 3,
+          "falls_most": 2
+        },
+        "induction": {
+          "own": {
+            "estimate": 0.25489,
+            "interval": [
+              0.218928,
+              0.29068
+            ]
+          },
+          "others": {
+            "estimate": 0.201739,
+            "interval": [
+              0.159778,
+              0.250193
+            ]
+          },
+          "difference": {
+            "estimate": 0.053151,
+            "interval": [
+              -0.005379,
+              0.107045
+            ]
+          },
+          "rise": {
+            "estimate": 0.009867,
+            "interval": [
+              -0.014983,
+              0.054869
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 4,
+          "falls_most": 2
+        },
+        "ioi": {
+          "own": {
+            "estimate": -0.025014,
+            "interval": [
+              -0.06451,
+              0.016909
+            ]
+          },
+          "others": {
+            "estimate": 0.012524,
+            "interval": [
+              -0.017681,
+              0.044764
+            ]
+          },
+          "difference": {
+            "estimate": -0.037537,
+            "interval": [
+              -0.072457,
+              -0.002583
+            ]
+          },
+          "rise": {
+            "estimate": 0.058164,
+            "interval": [
+              -0.090887,
+              0.210279
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 15,
+          "falls_most": 9
+        },
+        "factual": {
+          "own": {
+            "estimate": 0.033173,
+            "interval": [
+              -0.001576,
+              0.066496
+            ]
+          },
+          "others": {
+            "estimate": 0.137649,
+            "interval": [
+              0.093337,
+              0.183466
+            ]
+          },
+          "difference": {
+            "estimate": -0.104476,
+            "interval": [
+              -0.15087,
+              -0.060681
+            ]
+          },
+          "rise": {
+            "estimate": 0.129648,
+            "interval": [
+              0.113635,
+              0.143074
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 6,
+          "falls_most": 1
+        },
+        "docstring": {
+          "own": {
+            "estimate": -0.119978,
+            "interval": [
+              -0.177445,
+              -0.05501
+            ]
+          },
+          "others": {
+            "estimate": 0.02928,
+            "interval": [
+              0.006561,
+              0.051566
+            ]
+          },
+          "difference": {
+            "estimate": -0.149258,
+            "interval": [
+              -0.213575,
+              -0.081329
+            ]
+          },
+          "rise": {
+            "estimate": 0.191761,
+            "interval": [
+              0.165409,
+              0.217966
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 19,
+          "falls_most": 10
+        }
+      },
+      "0": {
+        "all": {
+          "own": {
+            "estimate": -0.217685,
+            "interval": [
+              -0.23414,
+              -0.20154
+            ]
+          },
+          "others": {
+            "estimate": 0.091288,
+            "interval": [
+              0.072851,
+              0.106391
+            ]
+          },
+          "difference": {
+            "estimate": -0.308973,
+            "interval": [
+              -0.333778,
+              -0.282214
+            ]
+          },
+          "rise": {
+            "estimate": 0.466091,
+            "interval": [
+              0.429321,
+              0.503618
+            ]
+          },
+          "n": 120,
+          "runs": 24,
+          "falls": 105,
+          "falls_most": 71
+        },
+        "sva4": {
+          "own": {
+            "estimate": -0.19553,
+            "interval": [
+              -0.25111,
+              -0.137821
+            ]
+          },
+          "others": {
+            "estimate": 0.097411,
+            "interval": [
+              0.058774,
+              0.132595
+            ]
+          },
+          "difference": {
+            "estimate": -0.292942,
+            "interval": [
+              -0.365814,
+              -0.218448
+            ]
+          },
+          "rise": {
+            "estimate": 0.575838,
+            "interval": [
+              0.482951,
+              0.669634
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 23,
+          "falls_most": 15
+        },
+        "induction": {
+          "own": {
+            "estimate": -0.605531,
+            "interval": [
+              -0.656998,
+              -0.548212
+            ]
+          },
+          "others": {
+            "estimate": 0.249409,
+            "interval": [
+              0.194898,
+              0.298011
+            ]
+          },
+          "difference": {
+            "estimate": -0.85494,
+            "interval": [
+              -0.929019,
+              -0.764127
+            ]
+          },
+          "rise": {
+            "estimate": 0.859638,
+            "interval": [
+              0.824228,
+              0.894877
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 23,
+          "falls_most": 23
+        },
+        "ioi": {
+          "own": {
+            "estimate": -0.10117,
+            "interval": [
+              -0.169549,
+              -0.043452
+            ]
+          },
+          "others": {
+            "estimate": -0.009846,
+            "interval": [
+              -0.032445,
+              0.012369
+            ]
+          },
+          "difference": {
+            "estimate": -0.091324,
+            "interval": [
+              -0.149718,
+              -0.040971
+            ]
+          },
+          "rise": {
+            "estimate": 0.558971,
+            "interval": [
+              0.396048,
+              0.732943
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 20,
+          "falls_most": 11
+        },
+        "factual": {
+          "own": {
+            "estimate": -0.030621,
+            "interval": [
+              -0.051463,
+              -0.01048
+            ]
+          },
+          "others": {
+            "estimate": 0.089397,
+            "interval": [
+              0.061646,
+              0.117125
+            ]
+          },
+          "difference": {
+            "estimate": -0.120018,
+            "interval": [
+              -0.156899,
+              -0.084063
+            ]
+          },
+          "rise": {
+            "estimate": 0.153375,
+            "interval": [
+              0.133411,
+              0.170639
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 17,
+          "falls_most": 7
+        },
+        "docstring": {
+          "own": {
+            "estimate": -0.155572,
+            "interval": [
+              -0.214404,
+              -0.10041
+            ]
+          },
+          "others": {
+            "estimate": 0.030068,
+            "interval": [
+              0.009265,
+              0.049939
+            ]
+          },
+          "difference": {
+            "estimate": -0.18564,
+            "interval": [
+              -0.248563,
+              -0.130082
+            ]
+          },
+          "rise": {
+            "estimate": 0.182633,
+            "interval": [
+              0.151737,
+              0.216486
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 22,
+          "falls_most": 15
+        }
+      },
+      "1": {
+        "all": {
+          "own": {
+            "estimate": 0.043484,
+            "interval": [
+              0.028459,
+              0.059318
+            ]
+          },
+          "others": {
+            "estimate": -0.000292,
+            "interval": [
+              -0.009889,
+              0.010143
+            ]
+          },
+          "difference": {
+            "estimate": 0.043776,
+            "interval": [
+              0.026174,
+              0.062169
+            ]
+          },
+          "rise": {
+            "estimate": 0.034095,
+            "interval": [
+              0.002196,
+              0.063288
+            ]
+          },
+          "n": 120,
+          "runs": 24,
+          "falls": 53,
+          "falls_most": 24
+        },
+        "sva4": {
+          "own": {
+            "estimate": -0.008565,
+            "interval": [
+              -0.06347,
+              0.048328
+            ]
+          },
+          "others": {
+            "estimate": 0.007263,
+            "interval": [
+              -0.011127,
+              0.026093
+            ]
+          },
+          "difference": {
+            "estimate": -0.015828,
+            "interval": [
+              -0.076598,
+              0.048761
+            ]
+          },
+          "rise": {
+            "estimate": 0.058429,
+            "interval": [
+              5e-06,
+              0.11565
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 10,
+          "falls_most": 7
+        },
+        "induction": {
+          "own": {
+            "estimate": 0.305089,
+            "interval": [
+              0.277916,
+              0.332299
+            ]
+          },
+          "others": {
+            "estimate": 0.020279,
+            "interval": [
+              -0.002993,
+              0.042321
+            ]
+          },
+          "difference": {
+            "estimate": 0.28481,
+            "interval": [
+              0.254649,
+              0.31256
+            ]
+          },
+          "rise": {
+            "estimate": 0.066083,
+            "interval": [
+              0.032382,
+              0.099538
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 0,
+          "falls_most": 0
+        },
+        "ioi": {
+          "own": {
+            "estimate": -0.031982,
+            "interval": [
+              -0.084899,
+              0.013778
+            ]
+          },
+          "others": {
+            "estimate": -0.030131,
+            "interval": [
+              -0.062241,
+              -0.002881
+            ]
+          },
+          "difference": {
+            "estimate": -0.001851,
+            "interval": [
+              -0.056718,
+              0.061585
+            ]
+          },
+          "rise": {
+            "estimate": -0.106241,
+            "interval": [
+              -0.276042,
+              0.024298
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 14,
+          "falls_most": 6
+        },
+        "factual": {
+          "own": {
+            "estimate": 0.013417,
+            "interval": [
+              -0.005733,
+              0.031454
+            ]
+          },
+          "others": {
+            "estimate": -0.009728,
+            "interval": [
+              -0.029833,
+              0.011419
+            ]
+          },
+          "difference": {
+            "estimate": 0.023145,
+            "interval": [
+              -0.00386,
+              0.046856
+            ]
+          },
+          "rise": {
+            "estimate": 0.05668,
+            "interval": [
+              0.045846,
+              0.068111
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 10,
+          "falls_most": 1
+        },
+        "docstring": {
+          "own": {
+            "estimate": -0.060539,
+            "interval": [
+              -0.081757,
+              -0.039625
+            ]
+          },
+          "others": {
+            "estimate": 0.010856,
+            "interval": [
+              -0.011174,
+              0.032986
+            ]
+          },
+          "difference": {
+            "estimate": -0.071395,
+            "interval": [
+              -0.10086,
+              -0.042206
+            ]
+          },
+          "rise": {
+            "estimate": 0.095526,
+            "interval": [
+              0.075049,
+              0.116438
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 19,
+          "falls_most": 10
+        }
+      }
+    },
+    "matrix": {
+      "sva4": {
+        "sva4": -0.19553,
+        "induction": 0.25698,
+        "ioi": 0.129648,
+        "factual": -0.019588,
+        "docstring": 0.022604
+      },
+      "induction": {
+        "sva4": 0.548594,
+        "induction": -0.605531,
+        "ioi": 0.140026,
+        "factual": 0.011604,
+        "docstring": 0.297414
+      },
+      "ioi": {
+        "sva4": 0.034287,
+        "induction": -0.033025,
+        "ioi": -0.10117,
+        "factual": -0.01096,
+        "docstring": -0.029686
+      },
+      "factual": {
+        "sva4": -0.065993,
+        "induction": 0.245199,
+        "ioi": 0.143492,
+        "factual": -0.030621,
+        "docstring": 0.03489
+      },
+      "docstring": {
+        "sva4": -0.009437,
+        "induction": 0.070397,
+        "ioi": 0.053261,
+        "factual": 0.006049,
+        "docstring": -0.155572
+      }
+    }
+  },
+  "common": {
+    "paired": {
+      "all": {
+        "own": {
+          "estimate": -0.214168,
+          "interval": [
+            -0.233396,
+            -0.195646
+          ]
+        },
+        "others": {
+          "estimate": 0.094126,
+          "interval": [
+            0.079086,
+            0.106117
+          ]
+        },
+        "difference": {
+          "estimate": -0.308294,
+          "interval": [
+            -0.334051,
+            -0.281209
+          ]
+        },
+        "n": 150,
+        "runs": 30,
+        "falls": 131,
+        "falls_most": 87
+      }
+    }
+  },
+  "scaled": {
+    "last_step": 143000,
+    "raw": {
+      "-2": {
+        "all": {
+          "own": {
+            "estimate": 0.041697,
+            "interval": [
+              0.003424,
+              0.082818
+            ]
+          },
+          "others": {
+            "estimate": 0.084745,
+            "interval": [
+              0.064163,
+              0.102626
+            ]
+          },
+          "difference": {
+            "estimate": -0.043048,
+            "interval": [
+              -0.085912,
+              0.002444
+            ]
+          },
+          "n": 120,
+          "runs": 24,
+          "falls": 53,
+          "falls_most": 41
+        },
+        "sva4": {
+          "own": {
+            "estimate": 0.108436,
+            "interval": [
+              0.009419,
+              0.225569
+            ]
+          },
+          "others": {
+            "estimate": 0.130469,
+            "interval": [
+              0.064288,
+              0.195924
+            ]
+          },
+          "difference": {
+            "estimate": -0.022033,
+            "interval": [
+              -0.161297,
+              0.128634
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 10,
+          "falls_most": 10
+        },
+        "induction": {
+          "own": {
+            "estimate": -0.18222,
+            "interval": [
+              -0.224365,
+              -0.132641
+            ]
+          },
+          "others": {
+            "estimate": 0.0477,
+            "interval": [
+              0.014755,
+              0.081678
+            ]
+          },
+          "difference": {
+            "estimate": -0.22992,
+            "interval": [
+              -0.281101,
+              -0.177868
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 18,
+          "falls_most": 18
+        },
+        "ioi": {
+          "own": {
+            "estimate": -0.008289,
+            "interval": [
+              -0.032335,
+              0.017716
+            ]
+          },
+          "others": {
+            "estimate": -0.008557,
+            "interval": [
+              -0.028688,
+              0.013125
+            ]
+          },
+          "difference": {
+            "estimate": 0.000268,
+            "interval": [
+              -0.028286,
+              0.030311
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 14,
+          "falls_most": 6
+        },
+        "factual": {
+          "own": {
+            "estimate": 0.106262,
+            "interval": [
+              0.068821,
+              0.142875
+            ]
+          },
+          "others": {
+            "estimate": 0.159138,
+            "interval": [
+              0.105433,
+              0.209164
+            ]
+          },
+          "difference": {
+            "estimate": -0.052875,
+            "interval": [
+              -0.092466,
+              -0.011403
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 3,
+          "falls_most": 3
+        },
+        "docstring": {
+          "own": {
+            "estimate": 0.184296,
+            "interval": [
+              0.093974,
+              0.276461
+            ]
+          },
+          "others": {
+            "estimate": 0.094976,
+            "interval": [
+              0.070091,
+              0.117516
+            ]
+          },
+          "difference": {
+            "estimate": 0.08932,
+            "interval": [
+              -0.001736,
+              0.179071
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 8,
+          "falls_most": 4
+        }
+      },
+      "-1": {
+        "all": {
+          "own": {
+            "estimate": 0.106196,
+            "interval": [
+              0.077632,
+              0.136353
+            ]
+          },
+          "others": {
+            "estimate": 0.083311,
+            "interval": [
+              0.066262,
+              0.101928
+            ]
+          },
+          "difference": {
+            "estimate": 0.022884,
+            "interval": [
+              -0.015027,
+              0.061092
+            ]
+          },
+          "n": 120,
+          "runs": 24,
+          "falls": 47,
+          "falls_most": 24
+        },
+        "sva4": {
+          "own": {
+            "estimate": 0.387909,
+            "interval": [
+              0.265014,
+              0.516305
+            ]
+          },
+          "others": {
+            "estimate": 0.035367,
+            "interval": [
+              -0.007062,
+              0.074906
+            ]
+          },
+          "difference": {
+            "estimate": 0.352542,
+            "interval": [
+              0.204341,
+              0.512765
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 3,
+          "falls_most": 2
+        },
+        "induction": {
+          "own": {
+            "estimate": 0.254891,
+            "interval": [
+              0.218928,
+              0.29068
+            ]
+          },
+          "others": {
+            "estimate": 0.201736,
+            "interval": [
+              0.159773,
+              0.250191
+            ]
+          },
+          "difference": {
+            "estimate": 0.053155,
+            "interval": [
+              -0.005373,
+              0.107049
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 4,
+          "falls_most": 2
+        },
+        "ioi": {
+          "own": {
+            "estimate": -0.025013,
+            "interval": [
+              -0.06451,
+              0.016909
+            ]
+          },
+          "others": {
+            "estimate": 0.012525,
+            "interval": [
+              -0.017679,
+              0.044765
+            ]
+          },
+          "difference": {
+            "estimate": -0.037538,
+            "interval": [
+              -0.072458,
+              -0.002584
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 15,
+          "falls_most": 9
+        },
+        "factual": {
+          "own": {
+            "estimate": 0.033172,
+            "interval": [
+              -0.001577,
+              0.066494
+            ]
+          },
+          "others": {
+            "estimate": 0.13765,
+            "interval": [
+              0.093338,
+              0.183468
+            ]
+          },
+          "difference": {
+            "estimate": -0.104478,
+            "interval": [
+              -0.150872,
+              -0.060683
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 6,
+          "falls_most": 1
+        },
+        "docstring": {
+          "own": {
+            "estimate": -0.119979,
+            "interval": [
+              -0.177446,
+              -0.05501
+            ]
+          },
+          "others": {
+            "estimate": 0.029279,
+            "interval": [
+              0.00656,
+              0.051565
+            ]
+          },
+          "difference": {
+            "estimate": -0.149258,
+            "interval": [
+              -0.213576,
+              -0.081328
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 19,
+          "falls_most": 10
+        }
+      },
+      "0": {
+        "all": {
+          "own": {
+            "estimate": -0.217685,
+            "interval": [
+              -0.23414,
+              -0.20154
+            ]
+          },
+          "others": {
+            "estimate": 0.091288,
+            "interval": [
+              0.072851,
+              0.106391
+            ]
+          },
+          "difference": {
+            "estimate": -0.308972,
+            "interval": [
+              -0.333778,
+              -0.282214
+            ]
+          },
+          "n": 120,
+          "runs": 24,
+          "falls": 105,
+          "falls_most": 71
+        },
+        "sva4": {
+          "own": {
+            "estimate": -0.19553,
+            "interval": [
+              -0.25111,
+              -0.137821
+            ]
+          },
+          "others": {
+            "estimate": 0.097411,
+            "interval": [
+              0.058775,
+              0.132595
+            ]
+          },
+          "difference": {
+            "estimate": -0.292942,
+            "interval": [
+              -0.365815,
+              -0.218448
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 23,
+          "falls_most": 15
+        },
+        "induction": {
+          "own": {
+            "estimate": -0.605531,
+            "interval": [
+              -0.656999,
+              -0.548212
+            ]
+          },
+          "others": {
+            "estimate": 0.249408,
+            "interval": [
+              0.194898,
+              0.298009
+            ]
+          },
+          "difference": {
+            "estimate": -0.854939,
+            "interval": [
+              -0.929019,
+              -0.764125
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 23,
+          "falls_most": 23
+        },
+        "ioi": {
+          "own": {
+            "estimate": -0.10117,
+            "interval": [
+              -0.16955,
+              -0.043452
+            ]
+          },
+          "others": {
+            "estimate": -0.009846,
+            "interval": [
+              -0.032444,
+              0.012369
+            ]
+          },
+          "difference": {
+            "estimate": -0.091324,
+            "interval": [
+              -0.149719,
+              -0.04097
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 20,
+          "falls_most": 11
+        },
+        "factual": {
+          "own": {
+            "estimate": -0.030622,
+            "interval": [
+              -0.051463,
+              -0.01048
+            ]
+          },
+          "others": {
+            "estimate": 0.089397,
+            "interval": [
+              0.061646,
+              0.117126
+            ]
+          },
+          "difference": {
+            "estimate": -0.120019,
+            "interval": [
+              -0.156899,
+              -0.084064
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 17,
+          "falls_most": 7
+        },
+        "docstring": {
+          "own": {
+            "estimate": -0.155571,
+            "interval": [
+              -0.214402,
+              -0.10041
+            ]
+          },
+          "others": {
+            "estimate": 0.030068,
+            "interval": [
+              0.009266,
+              0.049939
+            ]
+          },
+          "difference": {
+            "estimate": -0.185639,
+            "interval": [
+              -0.248564,
+              -0.130082
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 22,
+          "falls_most": 15
+        }
+      },
+      "1": {
+        "all": {
+          "own": {
+            "estimate": 0.043484,
+            "interval": [
+              0.028459,
+              0.059319
+            ]
+          },
+          "others": {
+            "estimate": -0.000292,
+            "interval": [
+              -0.009888,
+              0.010144
+            ]
+          },
+          "difference": {
+            "estimate": 0.043776,
+            "interval": [
+              0.026174,
+              0.062168
+            ]
+          },
+          "n": 120,
+          "runs": 24,
+          "falls": 53,
+          "falls_most": 24
+        },
+        "sva4": {
+          "own": {
+            "estimate": -0.008565,
+            "interval": [
+              -0.06347,
+              0.048328
+            ]
+          },
+          "others": {
+            "estimate": 0.007262,
+            "interval": [
+              -0.011128,
+              0.026093
+            ]
+          },
+          "difference": {
+            "estimate": -0.015828,
+            "interval": [
+              -0.076598,
+              0.048761
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 10,
+          "falls_most": 7
+        },
+        "induction": {
+          "own": {
+            "estimate": 0.305089,
+            "interval": [
+              0.277916,
+              0.332299
+            ]
+          },
+          "others": {
+            "estimate": 0.020279,
+            "interval": [
+              -0.002992,
+              0.042321
+            ]
+          },
+          "difference": {
+            "estimate": 0.28481,
+            "interval": [
+              0.254648,
+              0.312559
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 0,
+          "falls_most": 0
+        },
+        "ioi": {
+          "own": {
+            "estimate": -0.031981,
+            "interval": [
+              -0.084899,
+              0.013778
+            ]
+          },
+          "others": {
+            "estimate": -0.030129,
+            "interval": [
+              -0.062236,
+              -0.00288
+            ]
+          },
+          "difference": {
+            "estimate": -0.001852,
+            "interval": [
+              -0.056717,
+              0.061582
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 14,
+          "falls_most": 6
+        },
+        "factual": {
+          "own": {
+            "estimate": 0.013417,
+            "interval": [
+              -0.005732,
+              0.031453
+            ]
+          },
+          "others": {
+            "estimate": -0.009729,
+            "interval": [
+              -0.029835,
+              0.011418
+            ]
+          },
+          "difference": {
+            "estimate": 0.023146,
+            "interval": [
+              -0.003859,
+              0.046856
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 10,
+          "falls_most": 1
+        },
+        "docstring": {
+          "own": {
+            "estimate": -0.060539,
+            "interval": [
+              -0.081757,
+              -0.039625
+            ]
+          },
+          "others": {
+            "estimate": 0.010856,
+            "interval": [
+              -0.011174,
+              0.032987
+            ]
+          },
+          "difference": {
+            "estimate": -0.071395,
+            "interval": [
+              -0.10086,
+              -0.042207
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 19,
+          "falls_most": 10
+        }
+      }
+    },
+    "unit": {
+      "-2": {
+        "all": {
+          "own": {
+            "estimate": 0.029007,
+            "interval": [
+              0.004622,
+              0.054025
+            ]
+          },
+          "others": {
+            "estimate": 0.02322,
+            "interval": [
+              0.008051,
+              0.037146
+            ]
+          },
+          "difference": {
+            "estimate": 0.005787,
+            "interval": [
+              -0.023594,
+              0.035823
+            ]
+          },
+          "n": 120,
+          "runs": 24,
+          "falls": 65,
+          "falls_most": 20
+        },
+        "sva4": {
+          "own": {
+            "estimate": 0.064337,
+            "interval": [
+              -0.036389,
+              0.173139
+            ]
+          },
+          "others": {
+            "estimate": 0.046752,
+            "interval": [
+              0.002592,
+              0.092792
+            ]
+          },
+          "difference": {
+            "estimate": 0.017585,
+            "interval": [
+              -0.062606,
+              0.102108
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 9,
+          "falls_most": 1
+        },
+        "induction": {
+          "own": {
+            "estimate": -0.045383,
+            "interval": [
+              -0.059449,
+              -0.031927
+            ]
+          },
+          "others": {
+            "estimate": -0.074772,
+            "interval": [
+              -0.09746,
+              -0.04845
+            ]
+          },
+          "difference": {
+            "estimate": 0.029389,
+            "interval": [
+              0.003158,
+              0.054096
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 21,
+          "falls_most": 0
+        },
+        "ioi": {
+          "own": {
+            "estimate": -0.022636,
+            "interval": [
+              -0.053139,
+              0.007791
+            ]
+          },
+          "others": {
+            "estimate": -0.013438,
+            "interval": [
+              -0.033176,
+              0.004201
+            ]
+          },
+          "difference": {
+            "estimate": -0.009198,
+            "interval": [
+              -0.034289,
+              0.01736
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 15,
+          "falls_most": 4
+        },
+        "factual": {
+          "own": {
+            "estimate": 0.006949,
+            "interval": [
+              -0.061543,
+              0.076255
+            ]
+          },
+          "others": {
+            "estimate": 0.125176,
+            "interval": [
+              0.064429,
+              0.183806
+            ]
+          },
+          "difference": {
+            "estimate": -0.118226,
+            "interval": [
+              -0.210664,
+              -0.020813
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 12,
+          "falls_most": 11
+        },
+        "docstring": {
+          "own": {
+            "estimate": 0.141768,
+            "interval": [
+              0.083813,
+              0.200153
+            ]
+          },
+          "others": {
+            "estimate": 0.032384,
+            "interval": [
+              -0.01662,
+              0.080094
+            ]
+          },
+          "difference": {
+            "estimate": 0.109384,
+            "interval": [
+              0.025962,
+              0.199501
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 8,
+          "falls_most": 4
+        }
+      },
+      "-1": {
+        "all": {
+          "own": {
+            "estimate": 0.018508,
+            "interval": [
+              -0.004887,
+              0.040956
+            ]
+          },
+          "others": {
+            "estimate": 0.02778,
+            "interval": [
+              0.009318,
+              0.046738
+            ]
+          },
+          "difference": {
+            "estimate": -0.009272,
+            "interval": [
+              -0.040093,
+              0.019782
+            ]
+          },
+          "n": 120,
+          "runs": 24,
+          "falls": 57,
+          "falls_most": 20
+        },
+        "sva4": {
+          "own": {
+            "estimate": -0.00776,
+            "interval": [
+              -0.091362,
+              0.079751
+            ]
+          },
+          "others": {
+            "estimate": -0.033602,
+            "interval": [
+              -0.063797,
+              -0.003453
+            ]
+          },
+          "difference": {
+            "estimate": 0.025842,
+            "interval": [
+              -0.050688,
+              0.104278
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 14,
+          "falls_most": 2
+        },
+        "induction": {
+          "own": {
+            "estimate": 0.000889,
+            "interval": [
+              -0.027734,
+              0.022432
+            ]
+          },
+          "others": {
+            "estimate": 0.208628,
+            "interval": [
+              0.175866,
+              0.240776
+            ]
+          },
+          "difference": {
+            "estimate": -0.207738,
+            "interval": [
+              -0.259342,
+              -0.165607
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 11,
+          "falls_most": 11
+        },
+        "ioi": {
+          "own": {
+            "estimate": 0.004463,
+            "interval": [
+              -0.037913,
+              0.048487
+            ]
+          },
+          "others": {
+            "estimate": 0.0001,
+            "interval": [
+              -0.029255,
+              0.035071
+            ]
+          },
+          "difference": {
+            "estimate": 0.004363,
+            "interval": [
+              -0.034904,
+              0.04169
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 13,
+          "falls_most": 4
+        },
+        "factual": {
+          "own": {
+            "estimate": 0.040987,
+            "interval": [
+              -0.01504,
+              0.098301
+            ]
+          },
+          "others": {
+            "estimate": -0.066114,
+            "interval": [
+              -0.117189,
+              -0.007479
+            ]
+          },
+          "difference": {
+            "estimate": 0.107101,
+            "interval": [
+              0.034256,
+              0.181023
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 9,
+          "falls_most": 0
+        },
+        "docstring": {
+          "own": {
+            "estimate": 0.053961,
+            "interval": [
+              0.015895,
+              0.091892
+            ]
+          },
+          "others": {
+            "estimate": 0.029889,
+            "interval": [
+              -0.011874,
+              0.071863
+            ]
+          },
+          "difference": {
+            "estimate": 0.024071,
+            "interval": [
+              -0.023754,
+              0.0735
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 10,
+          "falls_most": 3
+        }
+      },
+      "0": {
+        "all": {
+          "own": {
+            "estimate": -0.089435,
+            "interval": [
+              -0.112665,
+              -0.066354
+            ]
+          },
+          "others": {
+            "estimate": 0.039672,
+            "interval": [
+              0.027078,
+              0.051467
+            ]
+          },
+          "difference": {
+            "estimate": -0.129107,
+            "interval": [
+              -0.152661,
+              -0.104912
+            ]
+          },
+          "n": 120,
+          "runs": 24,
+          "falls": 64,
+          "falls_most": 49
+        },
+        "sva4": {
+          "own": {
+            "estimate": 0.156132,
+            "interval": [
+              0.083703,
+              0.224869
+            ]
+          },
+          "others": {
+            "estimate": 0.053415,
+            "interval": [
+              0.015985,
+              0.085937
+            ]
+          },
+          "difference": {
+            "estimate": 0.102717,
+            "interval": [
+              0.040805,
+              0.162136
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 4,
+          "falls_most": 0
+        },
+        "induction": {
+          "own": {
+            "estimate": -0.488724,
+            "interval": [
+              -0.57055,
+              -0.402405
+            ]
+          },
+          "others": {
+            "estimate": 0.034483,
+            "interval": [
+              0.004564,
+              0.064964
+            ]
+          },
+          "difference": {
+            "estimate": -0.523207,
+            "interval": [
+              -0.607177,
+              -0.438724
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 23,
+          "falls_most": 20
+        },
+        "ioi": {
+          "own": {
+            "estimate": -0.057701,
+            "interval": [
+              -0.108873,
+              -0.006551
+            ]
+          },
+          "others": {
+            "estimate": -0.026749,
+            "interval": [
+              -0.046857,
+              -0.007083
+            ]
+          },
+          "difference": {
+            "estimate": -0.030952,
+            "interval": [
+              -0.081487,
+              0.021182
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 15,
+          "falls_most": 7
+        },
+        "factual": {
+          "own": {
+            "estimate": -0.028343,
+            "interval": [
+              -0.074459,
+              0.014258
+            ]
+          },
+          "others": {
+            "estimate": 0.126565,
+            "interval": [
+              0.094134,
+              0.158498
+            ]
+          },
+          "difference": {
+            "estimate": -0.154908,
+            "interval": [
+              -0.217307,
+              -0.091792
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 10,
+          "falls_most": 14
+        },
+        "docstring": {
+          "own": {
+            "estimate": -0.028537,
+            "interval": [
+              -0.061747,
+              0.006817
+            ]
+          },
+          "others": {
+            "estimate": 0.010648,
+            "interval": [
+              -0.012956,
+              0.033212
+            ]
+          },
+          "difference": {
+            "estimate": -0.039185,
+            "interval": [
+              -0.079828,
+              0.00337
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 12,
+          "falls_most": 8
+        }
+      },
+      "1": {
+        "all": {
+          "own": {
+            "estimate": -0.010313,
+            "interval": [
+              -0.026434,
+              0.006081
+            ]
+          },
+          "others": {
+            "estimate": 0.000337,
+            "interval": [
+              -0.014008,
+              0.013337
+            ]
+          },
+          "difference": {
+            "estimate": -0.01065,
+            "interval": [
+              -0.032569,
+              0.0128
+            ]
+          },
+          "n": 120,
+          "runs": 24,
+          "falls": 63,
+          "falls_most": 26
+        },
+        "sva4": {
+          "own": {
+            "estimate": 0.058155,
+            "interval": [
+              0.012971,
+              0.105012
+            ]
+          },
+          "others": {
+            "estimate": -0.050708,
+            "interval": [
+              -0.073226,
+              -0.027628
+            ]
+          },
+          "difference": {
+            "estimate": 0.108864,
+            "interval": [
+              0.061056,
+              0.160226
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 7,
+          "falls_most": 2
+        },
+        "induction": {
+          "own": {
+            "estimate": 0.10518,
+            "interval": [
+              0.061892,
+              0.149656
+            ]
+          },
+          "others": {
+            "estimate": 0.08432,
+            "interval": [
+              0.055344,
+              0.112491
+            ]
+          },
+          "difference": {
+            "estimate": 0.02086,
+            "interval": [
+              -0.019737,
+              0.063781
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 7,
+          "falls_most": 3
+        },
+        "ioi": {
+          "own": {
+            "estimate": -0.032653,
+            "interval": [
+              -0.071373,
+              0.009271
+            ]
+          },
+          "others": {
+            "estimate": -0.028375,
+            "interval": [
+              -0.067255,
+              0.008339
+            ]
+          },
+          "difference": {
+            "estimate": -0.004278,
+            "interval": [
+              -0.044708,
+              0.037411
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 16,
+          "falls_most": 5
+        },
+        "factual": {
+          "own": {
+            "estimate": -0.182017,
+            "interval": [
+              -0.238208,
+              -0.125478
+            ]
+          },
+          "others": {
+            "estimate": -0.007653,
+            "interval": [
+              -0.028628,
+              0.013048
+            ]
+          },
+          "difference": {
+            "estimate": -0.174364,
+            "interval": [
+              -0.231225,
+              -0.117497
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 22,
+          "falls_most": 13
+        },
+        "docstring": {
+          "own": {
+            "estimate": -0.00023,
+            "interval": [
+              -0.027868,
+              0.026985
+            ]
+          },
+          "others": {
+            "estimate": 0.0041,
+            "interval": [
+              -0.017394,
+              0.026567
+            ]
+          },
+          "difference": {
+            "estimate": -0.00433,
+            "interval": [
+              -0.035502,
+              0.027424
+            ]
+          },
+          "n": 24,
+          "runs": 24,
+          "falls": 11,
+          "falls_most": 3
+        }
+      }
+    }
+  },
+  "facts": {
+    "trough": {
+      "steps": {
+        "16": 1,
+        "32": 10,
+        "64": 46,
+        "128": 57,
+        "256": 18,
+        "512": 4,
+        "1000": 4
+      },
+      "is_minimum": 96,
+      "by_task": {
+        "sva4": {
+          "n": 27,
+          "first": 16,
+          "last": 512
+        },
+        "induction": {
+          "n": 29,
+          "first": 32,
+          "last": 1000
+        },
+        "ioi": {
+          "n": 29,
+          "first": 64,
+          "last": 512
+        },
+        "factual": {
+          "n": 29,
+          "first": 128,
+          "last": 128
+        },
+        "docstring": {
+          "n": 26,
+          "first": 64,
+          "last": 256
+        }
+      }
+    },
+    "leading": {
+      "share": {
+        "0": 0.449092,
+        "16": 0.503644,
+        "64": 0.730941
+      },
+      "share_by_size": {
+        "pythia-70m": {
+          "0": 0.558765,
+          "64": 0.732037
+        },
+        "pythia-160m": {
+          "0": 0.441533,
+          "64": 0.713462
+        },
+        "pythia-410m": {
+          "0": 0.360968,
+          "64": 0.733835
+        }
+      },
+      "rises": 136,
+      "rank_correlation": {
+        "median": -0.965156,
+        "below_minus_0.9": 100
+      }
+    },
+    "negative_final": {
+      "n": 13
+    }
+  },
+  "py0": {
+    "paired": {
+      "all": {
+        "own": {
+          "estimate": -0.215634,
+          "interval": null
+        },
+        "others": {
+          "estimate": 0.085915,
+          "interval": null
+        },
+        "difference": {
+          "estimate": -0.301548,
+          "interval": null
+        },
+        "n": 15,
+        "runs": 3,
+        "falls": 15,
+        "falls_most": 9
+      }
+    }
+  },
+  "py3": {
+    "paired": {
+      "all": {
+        "own": {
+          "estimate": -0.155782,
+          "interval": null
+        },
+        "others": {
+          "estimate": 0.061547,
+          "interval": null
+        },
+        "difference": {
+          "estimate": -0.217329,
+          "interval": null
+        },
+        "n": 15,
+        "runs": 3,
+        "falls": 13,
+        "falls_most": 5
+      }
+    }
+  },
+  "py4": {
+    "paired": {
+      "all": {
+        "own": {
+          "estimate": -0.174928,
+          "interval": null
+        },
+        "others": {
+          "estimate": 0.087694,
+          "interval": null
+        },
+        "difference": {
+          "estimate": -0.262622,
+          "interval": null
+        },
+        "n": 15,
+        "runs": 3,
+        "falls": 11,
+        "falls_most": 7
+      }
+    }
+  }
+}

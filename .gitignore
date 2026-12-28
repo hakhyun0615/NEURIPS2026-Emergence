@@ -1,0 +1,43 @@
+# Local configuration and Python environments
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.claude/
+.vscode/
+.idea/
+wandb/
+
+# Training runs, checkpoints and distribution archives
+/outputs/
+/output/
+/tmp/
+/runs/
+/deck/
+/docker/
+*.zip
+*.tar.gz
+*.npy
+*.npz
+*.pt
+*.safetensors
+*.log
+
+# LaTeX build products. Source figures are versioned in paper/source/figures/.
+/paper/source/build/
+/paper/source/*.pdf
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc

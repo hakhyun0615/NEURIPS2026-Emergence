@@ -1,0 +1,74 @@
+{
+  "pythia-160m-0": {
+    "revision": "0cf035e7d55e9b2fbec7f2db0c0c32670146b9b1",
+    "pytorch_model.bin": "0c2ad874cecb84a220f168e686c24688b041611672455b0fa6b23587c8a3821b",
+    "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "config.json": "76eb275107220e450d31258f792a2efcbee109d8b62ae0088260057dec06362f"
+  },
+  "pythia-160m-1000": {
+    "revision": "f711eaa4e5158955f6fcdff84a2145158b739f77",
+    "pytorch_model.bin": "e6b135ad44d9d39038289b25a34405f47b51fcc46c4ad07b3f273d954e630a69",
+    "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "config.json": "76eb275107220e450d31258f792a2efcbee109d8b62ae0088260057dec06362f"
+  },
+  "pythia-160m-143000": {
+    "revision": "b56d9bee36300031aeea723b73c4d62ac7fa71a2",
+    "pytorch_model.bin": "8d856725c4a8266f10568cc1269948fc851e2aed1fb230036af2eac68e9df072",
+    "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "config.json": "76eb275107220e450d31258f792a2efcbee109d8b62ae0088260057dec06362f"
+  },
+  "pythia-160m-512": {
+    "revision": "700e8c2b860f97ff8fc55b237e75e92ada629553",
+    "pytorch_model.bin": "2c17e5d4fa3194e28419925e7fc3d56d87780a6bd33711507030906e91cebe3f",
+    "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "config.json": "76eb275107220e450d31258f792a2efcbee109d8b62ae0088260057dec06362f"
+  },
+  "pythia-410m-0": {
+    "revision": "8bba10b3d3588a20deaaeacca9efc46a680ca91d",
+    "pytorch_model.bin": "37a3f5545f346f8869e6391a092510b16de2c79ea8e823bdddee81225183bc34",
+    "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "config.json": "d4c11e84a59c8af4d88446bba53b718f7aef740daa070ded08fd6a9a3aca4fc6"
+  },
+  "pythia-410m-1000": {
+    "revision": "1091939841611a37efe2bdfdf2bfd4f7778b0b0c",
+    "pytorch_model.bin": "f2b606b7506ddae25598b2773142797c9b3bf85a465e425e4ac6d956ffedac5f",
+    "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "config.json": "d4c11e84a59c8af4d88446bba53b718f7aef740daa070ded08fd6a9a3aca4fc6"
+  },
+  "pythia-410m-143000": {
+    "revision": "bba6a464f54bbf08fc174cfb351d9794d58af21d",
+    "pytorch_model.bin": "786bd9bcde112a970e1614807cbb23999482de65fc05c3e0795198719b5e1543",
+    "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "config.json": "d4c11e84a59c8af4d88446bba53b718f7aef740daa070ded08fd6a9a3aca4fc6"
+  },
+  "pythia-410m-512": {
+    "revision": "c34decdeaf02e4b2afd98c6bfd9ab2b094964c27",
+    "pytorch_model.bin": "969ed205e4da1dd0b94b033fc745e43080a926c7de46450392177d114fb88e22",
+    "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "config.json": "d4c11e84a59c8af4d88446bba53b718f7aef740daa070ded08fd6a9a3aca4fc6"
+  },
+  "pythia-70m-0": {
+    "revision": "87c8ac0ba129db9b084502d341c6ca8dec0fa01f",
+    "pytorch_model.bin": "c4ef9210537ba503a9d4dac42fcc41ec9316f047bdcb2be59c1ce4341056d5ed",
+    "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "config.json": "002050231a9b1ec3ac77aa6b9b3bbdc4d923f4068a7dd33b8da72a9bd6ad9a43"
+  },
+  "pythia-70m-1000": {
+    "revision": "0fa739a8417c3c7d2a98ed3b283cacec67fd61df",
+    "pytorch_model.bin": "71c57e35247b68602f0580905c634784570fb80142ccd3efb66ecda7f24c3a43",
+    "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "config.json": "002050231a9b1ec3ac77aa6b9b3bbdc4d923f4068a7dd33b8da72a9bd6ad9a43"
+  },
+  "pythia-70m-143000": {
+    "revision": "de3e4e2d6cbb3b1a51f90fe153ea51fcd8c7c852",
+    "pytorch_model.bin": "f629437d6fe950ffda3ef94f6a956a1bb63a2e79e03c296c92fe208999aeb092",
+    "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "config.json": "002050231a9b1ec3ac77aa6b9b3bbdc4d923f4068a7dd33b8da72a9bd6ad9a43"
+  },
+  "pythia-70m-512": {
+    "revision": "8c6e2534e332a9122404629fdb4bac11bf68689c",
+    "pytorch_model.bin": "b7526aa283bb0e73ee5afad78a3ee5e608577d8ad20095c103d22d58bf4a77d0",
+    "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "config.json": "002050231a9b1ec3ac77aa6b9b3bbdc4d923f4068a7dd33b8da72a9bd6ad9a43"
+  }
+}

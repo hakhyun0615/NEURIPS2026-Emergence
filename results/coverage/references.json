@@ -1,0 +1,451 @@
+{
+  "early": {
+    "pythia-410m/docstring/seed4": {
+      "0": [
+        48.86209029915417,
+        -0.03600289419293404
+      ],
+      "1": [
+        48.86209029915417,
+        -0.03600289419293404
+      ],
+      "128": [
+        34.08050854975834,
+        0.11186530441045761
+      ],
+      "16": [
+        45.31303856493475,
+        0.03147913832217455
+      ],
+      "2": [
+        48.852142527778284,
+        -0.03616374835371971
+      ],
+      "256": [
+        32.65018665613072,
+        0.07608315840363503
+      ],
+      "32": [
+        39.956394616570115,
+        0.05136272508651018
+      ],
+      "4": [
+        48.43950891557775,
+        -0.04340339209884405
+      ],
+      "512": [
+        32.19487381032451,
+        0.18485664553940295
+      ],
+      "64": [
+        34.63066235261928,
+        0.06664758130908012
+      ],
+      "8": [
+        47.19470310274588,
+        -0.06908814987167716
+      ]
+    },
+    "pythia-410m/docstring/seed5": {
+      "0": [
+        47.854710022522625,
+        -0.08603035464882851
+      ],
+      "1": [
+        47.854710022522625,
+        -0.08603035464882851
+      ],
+      "128": [
+        34.92408275306338,
+        0.12337696425616741
+      ],
+      "16": [
+        45.475424105096735,
+        -0.024465248584747315
+      ],
+      "2": [
+        47.84457950160902,
+        -0.08694749146699905
+      ],
+      "256": [
+        30.66017474602823,
+        0.1903375481814146
+      ],
+      "32": [
+        39.03044281277855,
+        -0.001292264014482498
+      ],
+      "4": [
+        47.438409162779664,
+        -0.12227665647864341
+      ],
+      "512": [
+        34.383585954465396,
+        0.18994761891663076
+      ],
+      "64": [
+        31.319504389442244,
+        0.023383607119321824
+      ],
+      "8": [
+        46.33481539907694,
+        -0.2078869178518653
+      ]
+    },
+    "pythia-410m/docstring/seed8": {
+      "0": [
+        49.26422706045139,
+        0.12891149666160345
+      ],
+      "1": [
+        49.26422706045139,
+        0.12891149666160345
+      ],
+      "128": [
+        38.68368439029988,
+        0.11814825244247913
+      ],
+      "16": [
+        46.13110342671307,
+        0.048266455829143524
+      ],
+      "2": [
+        49.26637653512647,
+        0.12848124232143163
+      ],
+      "256": [
+        30.32453933995434,
+        0.16008887492120266
+      ],
+      "32": [
+        41.349208897041876,
+        0.04942707653157413
+      ],
+      "4": [
+        49.30438956571849,
+        0.1115952968597412
+      ],
+      "512": [
+        34.755080996669975,
+        -0.026756365299224854
+      ],
+      "64": [
+        37.42621651414597,
+        0.007346493899822235
+      ],
+      "8": [
+        48.763296598640736,
+        0.06523353274911642
+      ]
+    },
+    "pythia-70m/sva4/seed1234": {
+      "0": [
+        17.79769740907179,
+        0.05098436865024269
+      ],
+      "1": [
+        17.79769740907179,
+        0.05098436865024269
+      ],
+      "128": [
+        14.154147982377452,
+        0.08420364379882812
+      ],
+      "16": [
+        16.639922391724795,
+        0.22198698341846465
+      ],
+      "2": [
+        17.79538920262209,
+        0.051178288795053956
+      ],
+      "256": [
+        14.022382490849074,
+        -0.664862551689148
+      ],
+      "32": [
+        17.96936383598828,
+        0.18615259110927582
+      ],
+      "4": [
+        17.749342899388186,
+        0.05476007163524628
+      ],
+      "512": [
+        11.720891552938408,
+        -1.9179648447036743
+      ],
+      "64": [
+        17.69789576683298,
+        0.11182190835475922
+      ],
+      "8": [
+        17.211322718580647,
+        0.09830703642219304
+      ]
+    },
+    "pythia-70m/sva4/seed5": {
+      "0": [
+        20.867172947759627,
+        0.2231073334813118
+      ],
+      "1": [
+        20.867172947759627,
+        0.2231073334813118
+      ],
+      "128": [
+        13.535923571368235,
+        0.31617581129074096
+      ],
+      "16": [
+        20.470587220625728,
+        0.3003104213811457
+      ],
+      "2": [
+        20.867869476425508,
+        0.22320828024297953
+      ],
+      "256": [
+        13.763806336253145,
+        -0.7982551670074463
+      ],
+      "32": [
+        17.83077069148152,
+        0.2956795871257782
+      ],
+      "4": [
+        20.88079927812282,
+        0.2250502308830619
+      ],
+      "512": [
+        15.592959466860592,
+        -1.8504080486297607
+      ],
+      "64": [
+        16.77684155234094,
+        0.3049492931365967
+      ],
+      "8": [
+        20.990446020828053,
+        0.24778404206037521
+      ]
+    }
+  },
+  "independent_clean": {
+    "causal_multiseed": {
+      "100000": 10.582526999413966,
+      "110000": 10.579176768660545,
+      "120000": 10.234358813613653,
+      "143000": 10.506314395815133,
+      "50000": 10.638457885831594,
+      "60000": 10.020145060494542,
+      "70000": 10.7936630615592,
+      "80000": 10.840584493130445
+    },
+    "causal_random_control": {
+      "100000": 10.582518061101437,
+      "110000": 10.579252989515663,
+      "120000": 10.234349353462457,
+      "143000": 10.506352855116129,
+      "50000": 10.6384660166502,
+      "60000": 10.02014532327652,
+      "70000": 10.793651739060879,
+      "80000": 10.840593142211437
+    }
+  },
+  "revisions": {
+    "410m-4-10000": "10405c1946e8e1f5dbeefefb758ab94095782d50",
+    "410m-4-60000": "0a81df2f4bcdc2591ce0c5788d4384721839e9af",
+    "410m-8": "b3d0ef9e3205c5f235e44c7b8e8791ce04301452",
+    "410m-8-0": "6be88d243ca1e96a1f4929e0a40c9b42a1585684",
+    "410m-8-1": "f1f98d72d2a4d00f1e6e34c8900a8601c49fee38",
+    "410m-8-1000": "1c364736251e17e5d002e18d51c30e86e7a22419",
+    "410m-8-10000": "a42f96e0a950f141befb967f0b568fae007e9a6c",
+    "410m-8-100000": "85982b217b421b76c824a215abb9d0ff51948771",
+    "410m-8-110000": "79db26f7d6ab8a0cd0adc77bc6617e1544a079ad",
+    "410m-8-120000": "d22443e41616cc1df156f492d0ba122f430b242a",
+    "410m-8-128": "7350961670fa594c161d4bd1422d1feacb7a4d70",
+    "410m-8-130000": "93fe00d6c21e6535186f12574a6340dd070cec17",
+    "410m-8-16": "d490cfabd15f40b0cc8eec4068192ce052e6300a",
+    "410m-8-2": "867578d936918f279b7276c7a1e53f39f651ba77",
+    "410m-8-2000": "94b271874266a258bd614f4eda7c3143f90061f8",
+    "410m-8-20000": "08b2a59565752fa2261cca53c9524d6d04c3a130",
+    "410m-8-256": "fbe3bfa20633aaa7c303aa404ef446136d5c0edf",
+    "410m-8-3000": "8e6e17b067ec284d7b91cfe454e4cf0366e4120f",
+    "410m-8-30000": "12a7771d817caef2d6ba47c4e088ff0370de4bb7",
+    "410m-8-32": "48058329ea74338c13aeb8ddc1b9e54a915e310f",
+    "410m-8-4": "c143bd7cb30a99dc4bd75315a784d68dfbf8ce5e",
+    "410m-8-4000": "6b11249eb8c6d4bc9b620b8e8ae5870483d316ea",
+    "410m-8-40000": "f4e1aacd19d47a943643265519a3e5548c2938c1",
+    "410m-8-5000": "a1716b082db2cc25b9093c9596aaa46f123d8ae9",
+    "410m-8-50000": "7bc3a96d64755a7318be7c98b1cc6e9348492b80",
+    "410m-8-512": "f755db32d1da997050c9bd3957ef909cc5b48b93",
+    "410m-8-6000": "8370d2bac867179104e733d8a94b43a6b29ebe03",
+    "410m-8-60000": "e6e9aac086c364f00d7ed438f3f81c504bf9c393",
+    "410m-8-64": "569bc3fd9c38174c843ff8ecb120249b8209cc59",
+    "410m-8-7000": "fabf06d6b9b17f247310c0810474552441a21851",
+    "410m-8-70000": "72d49aa5d0fffa6504df079946e0e7272e88834b",
+    "410m-8-8": "f474f5439f0c19325d8e8377d8096d839e11c17e",
+    "410m-8-8000": "c0a681d034306234d6d838013110d2e6acb3a77a",
+    "410m-8-80000": "0fefdc32c9a262aa0e54d24d22ab5939eef96ad1",
+    "410m-8-9000": "c12cfd0922ddd8d49efbcea030d9df6393a51516",
+    "410m-8-90000": "5afe343d9960b1dbcec737c3d6dedddf6435ae97"
+  },
+  "summary_models": {
+    "pythia-160m/docstring/seed1": "pythia-160m-seed1",
+    "pythia-160m/docstring/seed1234": "pythia-160m",
+    "pythia-160m/docstring/seed2": "pythia-160m-seed2",
+    "pythia-160m/docstring/seed3": "pythia-160m-seed3",
+    "pythia-160m/docstring/seed4": "pythia-160m-seed4",
+    "pythia-160m/docstring/seed5": "pythia-160m-seed5",
+    "pythia-160m/docstring/seed6": "pythia-160m-seed6",
+    "pythia-160m/docstring/seed7": "pythia-160m-seed7",
+    "pythia-160m/docstring/seed8": "pythia-160m-seed8",
+    "pythia-160m/docstring/seed9": "pythia-160m-seed9",
+    "pythia-160m/factual/seed1": "pythia-160m-seed1",
+    "pythia-160m/factual/seed1234": "pythia-160m",
+    "pythia-160m/factual/seed2": "pythia-160m-seed2",
+    "pythia-160m/factual/seed3": "pythia-160m-seed3",
+    "pythia-160m/factual/seed4": "pythia-160m-seed4",
+    "pythia-160m/factual/seed5": "pythia-160m-seed5",
+    "pythia-160m/factual/seed6": "pythia-160m-seed6",
+    "pythia-160m/factual/seed7": "pythia-160m-seed7",
+    "pythia-160m/factual/seed8": "pythia-160m-seed8",
+    "pythia-160m/factual/seed9": "pythia-160m-seed9",
+    "pythia-160m/induction/seed1": "pythia-160m-seed1",
+    "pythia-160m/induction/seed1234": "pythia-160m",
+    "pythia-160m/induction/seed2": "pythia-160m-seed2",
+    "pythia-160m/induction/seed3": "pythia-160m-seed3",
+    "pythia-160m/induction/seed4": "pythia-160m-seed4",
+    "pythia-160m/induction/seed5": "pythia-160m-seed5",
+    "pythia-160m/induction/seed6": "pythia-160m-seed6",
+    "pythia-160m/induction/seed7": "pythia-160m-seed7",
+    "pythia-160m/induction/seed8": "pythia-160m-seed8",
+    "pythia-160m/induction/seed9": "pythia-160m-seed9",
+    "pythia-160m/ioi/seed1234": "pythia-160m",
+    "pythia-160m/ioi/seed4": "pythia-160m-seed4",
+    "pythia-160m/ioi/seed5": "pythia-160m-seed5",
+    "pythia-160m/ioi/seed6": "pythia-160m-seed6",
+    "pythia-160m/ioi/seed7": "pythia-160m-seed7",
+    "pythia-160m/ioi/seed8": "pythia-160m-seed8",
+    "pythia-160m/ioi/seed9": "pythia-160m-seed9",
+    "pythia-160m/sva4/seed1": "pythia-160m-seed1",
+    "pythia-160m/sva4/seed1234": "pythia-160m",
+    "pythia-160m/sva4/seed2": "pythia-160m-seed2",
+    "pythia-160m/sva4/seed3": "pythia-160m-seed3",
+    "pythia-160m/sva4/seed4": "pythia-160m-seed4",
+    "pythia-160m/sva4/seed5": "pythia-160m-seed5",
+    "pythia-160m/sva4/seed6": "pythia-160m-seed6",
+    "pythia-160m/sva4/seed7": "pythia-160m-seed7",
+    "pythia-160m/sva4/seed8": "pythia-160m-seed8",
+    "pythia-160m/sva4/seed9": "pythia-160m-seed9",
+    "pythia-410m/docstring/seed1": "pythia-410m-seed1",
+    "pythia-410m/docstring/seed1234": "pythia-410m",
+    "pythia-410m/docstring/seed2": "pythia-410m-seed2",
+    "pythia-410m/docstring/seed3": "pythia-410m-seed3",
+    "pythia-410m/docstring/seed4": "pythia-410m-seed4",
+    "pythia-410m/docstring/seed5": "pythia-410m-seed5",
+    "pythia-410m/docstring/seed6": "pythia-410m-seed6",
+    "pythia-410m/docstring/seed7": "pythia-410m-seed7",
+    "pythia-410m/docstring/seed8": "pythia-410m",
+    "pythia-410m/docstring/seed9": "pythia-410m-seed9",
+    "pythia-410m/factual/seed3": "pythia-410m-seed3",
+    "pythia-410m/factual/seed7": "pythia-410m-seed7",
+    "pythia-410m/factual/seed8": "pythia-410m-seed8",
+    "pythia-410m/factual/seed9": "pythia-410m-seed9",
+    "pythia-410m/induction/seed1234": "pythia-410m",
+    "pythia-410m/induction/seed6": "pythia-410m-seed6",
+    "pythia-410m/induction/seed7": "pythia-410m-seed7",
+    "pythia-410m/induction/seed8": "pythia-410m-seed8",
+    "pythia-410m/induction/seed9": "pythia-410m-seed9",
+    "pythia-410m/ioi/seed1234": "pythia-410m",
+    "pythia-410m/ioi/seed6": "pythia-410m-seed6",
+    "pythia-410m/ioi/seed8": "pythia-410m-seed8",
+    "pythia-410m/sva4/seed1": "pythia-410m-seed1",
+    "pythia-410m/sva4/seed1234": "pythia-410m",
+    "pythia-410m/sva4/seed2": "pythia-410m-seed2",
+    "pythia-410m/sva4/seed3": "pythia-410m-seed3",
+    "pythia-410m/sva4/seed4": "pythia-410m-seed4",
+    "pythia-410m/sva4/seed5": "pythia-410m-seed5",
+    "pythia-410m/sva4/seed6": "pythia-410m-seed6",
+    "pythia-410m/sva4/seed7": "pythia-410m-seed7",
+    "pythia-410m/sva4/seed8": "pythia-410m-seed8",
+    "pythia-410m/sva4/seed9": "pythia-410m-seed9",
+    "pythia-70m/docstring/seed1": "pythia-70m-seed1",
+    "pythia-70m/docstring/seed1234": "pythia-70m",
+    "pythia-70m/docstring/seed2": "pythia-70m-seed2",
+    "pythia-70m/docstring/seed3": "pythia-70m-seed3",
+    "pythia-70m/docstring/seed4": "pythia-70m-seed4",
+    "pythia-70m/docstring/seed5": "pythia-70m-seed5",
+    "pythia-70m/docstring/seed6": "pythia-70m-seed6",
+    "pythia-70m/docstring/seed7": "pythia-70m-seed7",
+    "pythia-70m/docstring/seed8": "pythia-70m-seed8",
+    "pythia-70m/docstring/seed9": "pythia-70m-seed9",
+    "pythia-70m/factual/seed1": "pythia-70m-seed1",
+    "pythia-70m/factual/seed2": "pythia-70m-seed2",
+    "pythia-70m/factual/seed3": "pythia-70m-seed3",
+    "pythia-70m/induction/seed1": "pythia-70m-seed1",
+    "pythia-70m/induction/seed2": "pythia-70m-seed2",
+    "pythia-70m/induction/seed3": "pythia-70m-seed3",
+    "pythia-70m/ioi/seed1": "pythia-70m-seed1",
+    "pythia-70m/ioi/seed2": "pythia-70m-seed2",
+    "pythia-70m/ioi/seed3": "pythia-70m-seed3",
+    "pythia-70m/sva4/seed1": "pythia-70m-seed1",
+    "pythia-70m/sva4/seed1234": "pythia-70m",
+    "pythia-70m/sva4/seed2": "pythia-70m-seed2",
+    "pythia-70m/sva4/seed3": "pythia-70m-seed3",
+    "pythia-70m/sva4/seed4": "pythia-70m-seed4",
+    "pythia-70m/sva4/seed5": "pythia-70m-seed5",
+    "pythia-70m/sva4/seed6": "pythia-70m-seed6",
+    "pythia-70m/sva4/seed7": "pythia-70m-seed7",
+    "pythia-70m/sva4/seed8": "pythia-70m-seed8",
+    "pythia-70m/sva4/seed9": "pythia-70m-seed9"
+  },
+  "unavailable": {
+    "files": [
+      ".gitattributes",
+      "special_tokens_map.json",
+      "tokenizer_config.json"
+    ],
+    "repo": "EleutherAI/pythia-410m-seed9",
+    "revision": "db4323e5d96ae607d64df2a06154076cda03f5f7"
+  },
+  "window_seed8": {
+    "1000": [
+      44.4116408119534,
+      0.1701353101991117
+    ],
+    "2000": [
+      47.95532150150233,
+      2.7259696801006794
+    ],
+    "3000": [
+      40.13462880716562,
+      6.1346404156088825
+    ],
+    "4000": [
+      36.12104563712125,
+      8.707033616602422
+    ],
+    "5000": [
+      38.31401856931716,
+      8.611681572198869
+    ],
+    "6000": [
+      40.27360750987909,
+      9.027877915799618
+    ],
+    "7000": [
+      40.10104666336687,
+      9.361778845787049
+    ],
+    "8000": [
+      38.642461520932756,
+      9.240687729343772
+    ],
+    "9000": [
+      39.51856054203031,
+      9.119243918806314
+    ]
+  }
+}

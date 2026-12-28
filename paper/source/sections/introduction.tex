@@ -1,0 +1,22 @@
+\section{Introduction}
+
+A language model can learn to complete a repeated pattern long before it can identify the recipient of a gift in a sentence. Both skills develop in the same network through the same sequence of updates. Which changes inside that network do the tasks share, and which track progress on a particular task?
+
+Suppose a model's predictions start to depend heavily on a few components while its score is still flat. On a single task, this might look like an early sign of learning that skill. Learning token frequencies could also change which components matter across many tasks~\cite{belrose2024statistics}. Tracking several tasks at the same checkpoints lets us see whether this shift recurs across tasks and whether they come to rely on the same components.
+
+When the computation is known, it can guide the choice of a progress measure, as in modular addition~\cite{nanda2023progress}. Studies of language models have also traced how circuits change across tasks~\cite{tigges2024circuits} and which attention patterns explain a jump in performance~\cite{baherwani2026emergent}. We want to compare tasks even when we do not know in advance which components to follow or when performance will improve.
+
+We follow five tasks at \MainCheckpoints{} checkpoints in Pythia~\cite{biderman2023pythia,vanderwal2025polypythias}. For each task we record how its score changes over training (\emph{behavioral dynamics}) and how its dependence on model components changes (\emph{internal dynamics}). At each checkpoint we replace the output of one attention head or feedforward network (MLP) at a time by its mean. We summarize the resulting score changes by their effective rank, which falls as fewer patterns of effects dominate. This gives us a score curve and a rank curve for each task. We return to the individual effects to identify which components matter.
+
+We ask three questions.
+
+\paragraph{Does rank fall before the scores rise?}
+Rank falls early on all five tasks, although the scores reach their midpoints at widely different steps. Within a run, the latest of the five ranks starts to fall a median \SpreadRankStart{} times as many steps into training as the earliest, whereas this factor is \SpreadScoreStart{} for the scores. The start, middle and end of the fall each precede those of the score's rise in at least \MatchedLow{} of \MainTrajectories{} trajectories, and the rank curves of other tasks lead as often (Section~\ref{sec:checkpoint-result}). The fall is thus a change that the five tasks share. It arises because the effects of a few MLPs in early layers grow much larger than the rest (Section~\ref{sec:scale-result}).
+
+\paragraph{What changes when a task improves?}
+For each task we locate the checkpoint interval in which its score first reaches its midpoint. Over that interval the task's own rank falls on average, and the ranks of the other four tasks rise. The contrast varies across tasks and depends on how we scale the component effects. It is strongest for pattern completion (Induction, Section~\ref{sec:coincidence-result}). Later in training the rank rises again as the effects spread to other components, and many scores fall from their highest values (Section~\ref{sec:later-result}).
+
+\paragraph{Which components matter to each task?}
+Two tasks can have similar ranks while depending on different components. Early in training the tasks select the same MLPs in early layers. Between steps 512 and 2{,}000 attention heads enter the selections, in different layers for different tasks (Sections~\ref{sec:shared-result} to~\ref{sec:layers-result}). We test the selections in the final model, where we leave shared components active and replace only those unique to one selection. Averaged over the selections from step 1{,}000 to the end of training, replacing a task's own unique components lowers its final score more than replacing the other task's. The early selections through step 512 show no clear advantage (Section~\ref{sec:own-result}).
+
+Section~\ref{sec:transfer} repeats the main comparisons with other prompts and on all 30 runs. The accompanying repository provides the measurements and analysis code.

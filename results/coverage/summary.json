@@ -1,0 +1,116 @@
+{
+  "sha256": {
+    "curves.csv": "3b408464a63dd58d6059d87bcf24a234d827d90f805899a8b80ebd18d04be474",
+    "references.json": "cf73b2a37848e91a27ca0b830f983f9ac91ea06e24596ab72bc8ab66dc653208"
+  },
+  "provenance": {
+    "n": 5095,
+    "sources": {
+      "canonical": 3712,
+      "window": 1341,
+      "recovered": 6,
+      "remeasured": 36
+    },
+    "summaries": 108,
+    "mismatches": {
+      "pythia-410m/docstring/seed8": "pythia-410m"
+    }
+  },
+  "early": {
+    "pythia-410m/docstring/seed4": {
+      "n": 9,
+      "max_rank": 4.062710790009305e-05,
+      "max_score": 1.743808388521284e-07
+    },
+    "pythia-410m/docstring/seed5": {
+      "n": 10,
+      "max_rank": 6.845666283794571e-05,
+      "max_score": 2.912804484278553e-07
+    },
+    "pythia-410m/docstring/seed8": {
+      "n": 9,
+      "max_rank": 4.85455782352372,
+      "max_score": 0.2730474168807268
+    },
+    "pythia-70m/sva4/seed1234": {
+      "n": 10,
+      "max_rank": 6.426356780764308e-05,
+      "max_score": 3.194808959605666e-07
+    },
+    "pythia-70m/sva4/seed5": {
+      "n": 9,
+      "max_rank": 2.799939844067012e-05,
+      "max_score": 4.291534423384036e-07
+    },
+    "remeasured_vs_original": {
+      "n": 20,
+      "max_rank": 8.102503263301902,
+      "max_score": 1.576335354447366
+    },
+    "remeasured_vs_later_archive": {
+      "n": 20,
+      "max_rank": 6.039504367549853e-05,
+      "max_score": 1.2363493429035088e-06
+    }
+  },
+  "clean": {
+    "before": 1192,
+    "after": 1195,
+    "after_max_error": 0.0006398832798009124,
+    "independent_max_error": {
+      "causal_multiseed": 6.233304738856305e-05,
+      "causal_random_control": 5.3394734859324444e-05
+    },
+    "flagged": [
+      {
+        "step": 10000,
+        "original": 10.711688164919615,
+        "intervention": 9.819813000559806,
+        "remeasured": 9.819812130928039,
+        "abs_difference": 8.69631767486112e-07
+      },
+      {
+        "step": 40000,
+        "original": 11.064128341078758,
+        "intervention": 10.520343836396933,
+        "remeasured": 10.520342693328857,
+        "abs_difference": 1.143068075748488e-06
+      },
+      {
+        "step": 60000,
+        "original": 11.489369069039821,
+        "intervention": 10.020145879983902,
+        "remeasured": 10.020151147842407,
+        "abs_difference": 5.267858504964806e-06
+      },
+      {
+        "step": 80000,
+        "original": 11.61536382444203,
+        "intervention": 10.840622252076864,
+        "remeasured": 10.840580997467042,
+        "abs_difference": 4.1254609822516386e-05
+      },
+      {
+        "step": 100000,
+        "original": 11.199955936521292,
+        "intervention": 10.582491083145142,
+        "remeasured": 10.582464666366578,
+        "abs_difference": 2.6416778563742582e-05
+      },
+      {
+        "step": 120000,
+        "original": 11.810676894783974,
+        "intervention": 10.23433621495962,
+        "remeasured": 10.234341540336608,
+        "abs_difference": 5.325376987386221e-06
+      },
+      {
+        "step": 143000,
+        "original": 11.33071282967925,
+        "intervention": 10.50632781162858,
+        "remeasured": 10.506357593536377,
+        "abs_difference": 2.9781907796788687e-05
+      }
+    ]
+  }
+}

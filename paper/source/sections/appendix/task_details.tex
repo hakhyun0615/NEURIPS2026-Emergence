@@ -1,0 +1,28 @@
+\section{Task prompts and scores}
+\label{app:tasks}
+
+We track behavioral dynamics with the target logit minus the reference in Table~\ref{tab:task-guide}. The same difference scores each intervention. We select components on seed 0 and evaluate them both on that batch and, where possible, on held-out prompts from seed 3 (Appendix~\ref{app:types}).
+
+\paragraph{SVA.}
+We use the template ``The \{subject\} \{PP$_1$\} \{PP$_2$\} \{PP$_3$\} \{PP$_4$\} \_\_'', where each prepositional phrase contains an attractor noun of the opposite number from the subject \cite{linzen2016assessing}. One example is ``The keys to the cabinet behind the door near the table beside the chair \_\_'', with target \texttt{are}.
+
+\paragraph{Induction.}
+We insert $[A,B]$ at a random early position in a random 50-token sequence, repeat $A$ at the end and score $B$~\cite{elhage2021mathematical, olsson2022incontext}. In prompt 16 (Figure~\ref{fig:overview}B), tokens 7, 8 and 50 are \texttt{planet}, \texttt{Past} and \texttt{planet}, each with a leading space.
+
+\paragraph{IOI.}
+For indirect object identification we use ``When \{name1\} and \{name2\} went to the \{location\}, \{name2\} gave a \{object\} to \_\_''. Names, locations, and objects follow the IOI benchmark \cite{wang2023ioi}. The target is \{name1\} and the distractor is \{name2\}.
+
+\paragraph{Factual.}
+The factual-recall task samples with replacement from a fixed list of 20 factual prompt--answer pairs, retaining answers that tokenize to a single token. Examples include ``The capital of Japan is \_\_'' with target ``Tokyo'' and ``The Eiffel Tower is in the city of \_\_'' with target ``Paris''. With the Pythia tokenizer, 16 facts meet this criterion, so the 100 prompts include repetitions.
+We use a vocabulary baseline because factual recall does not define a stable prompt-specific distractor analogous to the wrong verb in SVA or the subject token in IOI.
+
+\paragraph{Docstring.}
+The Docstring task is inspired by prior docstring-circuit work \cite{heimersheim2023docstring}. It presents a four-argument function signature followed by documentation entries for the first three arguments. The model predicts the remaining argument name, such as \texttt{delta} in this example.
+\begin{quote}\small\ttfamily
+def func(alpha, beta, gamma, delta):\\
+\hspace*{1em}\textquotesingle\textquotesingle\textquotesingle alpha: the input\\
+\hspace*{1em}beta: a parameter\\
+\hspace*{1em}gamma: the value\\
+\hspace*{1em}\_\_\_
+\end{quote}
+Argument names are sampled without replacement from a fixed list, and generic descriptions are sampled independently. The readout compares the first token of the target argument name with that of an unrelated argument name. This probes argument-name completion in a structured context.

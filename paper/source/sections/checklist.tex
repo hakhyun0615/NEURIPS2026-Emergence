@@ -1,0 +1,84 @@
+\section*{NeurIPS Paper Checklist}
+
+\begin{enumerate}
+
+\item {\bf Claims}
+    \item[] Question: Do the main claims made in the abstract and introduction accurately reflect the paper's contributions and scope?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: The abstract and introduction distinguish changes shared across tasks from those associated with a particular score. The primary sample is \MainTrajectories{} trajectories from \MainRuns{} Pythia runs, and the comparison of all five ranks at a score's midpoint uses the \SwapRuns{} runs that have all five tasks. The rank change at the behavioral midpoint is strongest for Induction. Section~\ref{sec:own-result} reports the pooled advantage for selections from step 1{,}000 on and finds none through step 512. Section~\ref{sec:transfer} reports other prompt batches and all 30 runs separately.
+
+\item {\bf Limitations}
+    \item[] Question: Does the paper discuss the limitations of the work performed by the authors?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: Section~\ref{sec:limitations} discusses the range of model sizes and tasks, the behavioral midpoint, the unit of replacement and the unequal checkpoint intervals. At the rank landmarks, the contrast depends on one task, the component type and the selection time. At common checkpoints, we measure the contrast only in the final model and only for complete runs. We do not intervene during training.
+
+\item {\bf Theory assumptions and proofs}
+    \item[] Question: For each theoretical result, does the paper provide the full set of assumptions and a complete (and correct) proof?
+    \item[] Answer: \answerNA{}
+    \item[] Justification: The paper has no theoretical results. All results are empirical measurements and descriptive comparisons.
+
+\item {\bf Experimental result reproducibility}
+    \item[] Question: Does the paper fully disclose all the information needed to reproduce the main experimental results of the paper to the extent that it affects the main claims and/or conclusions of the paper (regardless of whether the code and data are provided or not)?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: Section~\ref{sec:method} defines the task scores, the effect matrix, effective rank, timing events and component selection, and gives the training runs, the \MainCheckpoints{}-checkpoint grid and the 100 prompts per task. Appendix~\ref{app:tasks} gives the prompt templates and the scores, Appendix~\ref{app:coverage} the sample and the grids, and Appendix~\ref{app:reproduction} the software versions, the replacement sites and the numerical precision. The accompanying repository contains the measurements and the code behind every reported number.
+
+\item {\bf Open access to data and code}
+    \item[] Question: Does the paper provide open access to the data and code, with sufficient instructions to faithfully reproduce the main experimental results, as described in supplemental material?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: The analysis code, the saved measurements and the manuscript sources are public at \url{https://github.com/hakhyun0615/NEURIPS2026-Emergence}. Appendix~\ref{app:reproduction} gives the commands that reproduce and verify the reported numbers on CPU. The model checkpoints are public on the Hugging Face Hub. The repository does not contain the full prompt-level matrices.
+
+\item {\bf Experimental setting/details}
+    \item[] Question: Does the paper specify all the training and test details (e.g., data splits, hyperparameters, how they were chosen, type of optimizer) necessary to understand the results?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: The analysis evaluates released checkpoints and trains no model. Section~\ref{sec:method} gives the runs, the tasks, the checkpoint grid, the prompt batches and the trajectories that enter each comparison.
+
+\item {\bf Experiment statistical significance}
+    \item[] Question: Does the paper report error bars suitably and correctly defined or other appropriate information about the statistical significance of the experiments?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: We report 95\% bootstrap intervals from 10{,}000 draws that resample whole runs within model size, so that the tasks of a run stay together (Section~\ref{sec:joint-design} and Appendix~\ref{app:cross}). We present the intervals as descriptions of variation across runs and not as tests, and we do not adjust them for multiple comparisons.
+
+\item {\bf Experiments compute resources}
+    \item[] Question: For each experiment, does the paper provide sufficient information on the computer resources (type of compute workers, memory, time of execution) needed to reproduce the experiments?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: Appendix~\ref{app:reproduction} names the GPUs and their memory and gives the GPU time of each measurement (Table~\ref{tab:compute}), 33 GPU-hours in all. The analyses of the saved measurements take about two minutes on a laptop.
+
+\item {\bf Code of ethics}
+    \item[] Question: Does the research conducted in the paper conform, in every respect, with the NeurIPS Code of Ethics \url{https://neurips.cc/public/EthicsGuidelines}?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: The research analyzes publicly available training checkpoints (Pythia and PolyPythias). It involves no human subjects and no private data. The method is diagnostic and adds no model capability.
+
+\item {\bf Broader impacts}
+    \item[] Question: Does the paper discuss both potential positive societal impacts and negative societal impacts of the work performed?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: Section~\ref{sec:limitations} states both. Comparisons across tasks can show which checkpoints to inspect for a skill. An early internal change could be misread as a sign that one skill is about to appear, although Section~\ref{sec:checkpoint-result} shows that all five tasks share it.
+
+\item {\bf Safeguards}
+    \item[] Question: Does the paper describe safeguards that have been put in place for responsible release of data or models that have a high risk for misuse (e.g., pre-trained language models, image generators, or scraped datasets)?
+    \item[] Answer: \answerNA{}
+    \item[] Justification: The paper releases no pretrained model and no scraped dataset with a high risk of misuse. It analyzes public checkpoints, and its own artifacts are measurements and analysis code.
+
+\item {\bf Licenses for existing assets}
+    \item[] Question: Are the creators or original owners of assets (e.g., code, data, models), used in the paper, properly credited and are the license and terms of use explicitly mentioned and properly respected?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: Appendix~\ref{app:reproduction} names the license of every asset we use: the 30 model repositories (Apache 2.0), the WikiText-103 sample (CC BY-SA 3.0 and GFDL) and the pinned software libraries (MIT, Apache 2.0 and BSD). The paper cites their creators, and Appendix~\ref{app:tasks} credits the task designs. We evaluate public checkpoints and redistribute no model weights and no dataset text.
+
+\item {\bf New assets}
+    \item[] Question: Are new assets introduced in the paper well documented and is the documentation provided alongside the assets?
+    \item[] Answer: \answerYes{}
+    \item[] Justification: The new assets are the measurements and the analysis code. The accompanying repository documents them with a README for the repository and for each folder, the commands that reproduce and verify the reported numbers, and an index of the data files.
+
+\item {\bf Crowdsourcing and research with human subjects}
+    \item[] Question: For crowdsourcing experiments and research with human subjects, does the paper include the full text of instructions given to participants and screenshots, if applicable, as well as details about compensation (if any)?
+    \item[] Answer: \answerNA{}
+    \item[] Justification: The paper involves no crowdsourcing and no research with human subjects.
+
+\item {\bf Institutional review board (IRB) approvals or equivalent for research with human subjects}
+    \item[] Question: Does the paper describe potential risks incurred by study participants, whether such risks were disclosed to the subjects, and whether Institutional Review Board (IRB) approvals (or an equivalent approval/review based on the requirements of your country or institution) were obtained?
+    \item[] Answer: \answerNA{}
+    \item[] Justification: The paper involves no research with human subjects.
+
+\item {\bf Declaration of LLM usage}
+    \item[] Question: Does the paper describe the usage of LLMs if it is an important, original, or non-standard component of the core methods in this research? Note that if the LLM is used only for writing, editing, or formatting purposes and does \emph{not} impact the core methodology, scientific rigor, or originality of the research, declaration is not required.
+    \item[] Answer: \answerNA{}
+    \item[] Justification: LLMs are not a component of the core methods. The paper studies pretrained language models as objects of measurement, and no LLM-generated labels or judgments enter the evaluation.
+\end{enumerate}

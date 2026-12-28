@@ -1,0 +1,284 @@
+{
+  "primary": {
+    "bottom": {
+      "five": {
+        "different": {
+          "n": 232,
+          "runs": 16,
+          "estimate": 0.121221962,
+          "interval": [
+            0.040387186,
+            0.190801433
+          ]
+        },
+        "whole_different": {
+          "n": 232,
+          "runs": 16,
+          "estimate": 0.002320765,
+          "interval": [
+            -0.008738929,
+            0.013334416
+          ]
+        },
+        "exact_subset": {
+          "n": 6,
+          "runs": 3,
+          "estimate": 0.147070561,
+          "interval": [
+            0.113470928,
+            0.174602554
+          ]
+        },
+        "identical": 232
+      },
+      "four": {
+        "different": {
+          "n": 148,
+          "runs": 16,
+          "estimate": 0.144771522,
+          "interval": [
+            0.047017948,
+            0.23475901
+          ]
+        },
+        "whole_different": {
+          "n": 148,
+          "runs": 16,
+          "estimate": 0.005186242,
+          "interval": [
+            -0.008495124,
+            0.018059289
+          ]
+        },
+        "exact_subset": {
+          "n": 6,
+          "runs": 3,
+          "estimate": 0.147070561,
+          "interval": [
+            0.113470928,
+            0.174602554
+          ]
+        },
+        "identical": 128
+      },
+      "fresh": {
+        "different": {
+          "n": 148,
+          "runs": 16,
+          "estimate": 0.130074678,
+          "interval": [
+            0.033632335,
+            0.219248049
+          ]
+        },
+        "whole_different": {
+          "n": 148,
+          "runs": 16,
+          "estimate": -0.00223247,
+          "interval": [
+            -0.008950674,
+            0.004300155
+          ]
+        },
+        "exact_subset": {
+          "n": 6,
+          "runs": 3,
+          "estimate": 0.139581616,
+          "interval": [
+            0.128043931,
+            0.155626213
+          ]
+        },
+        "identical": 128
+      }
+    },
+    "half": {
+      "five": {
+        "different": {
+          "n": 156,
+          "runs": 11,
+          "estimate": -0.007655346,
+          "interval": [
+            -0.060975834,
+            0.048373985
+          ]
+        },
+        "whole_different": {
+          "n": 156,
+          "runs": 11,
+          "estimate": 0.004265443,
+          "interval": [
+            -0.00442432,
+            0.012758598
+          ]
+        },
+        "exact_subset": {
+          "n": 0,
+          "runs": 0,
+          "estimate": null,
+          "interval": null
+        },
+        "identical": 324
+      },
+      "four": {
+        "different": {
+          "n": 92,
+          "runs": 10,
+          "estimate": -0.021619591,
+          "interval": [
+            -0.072861223,
+            0.029008703
+          ]
+        },
+        "whole_different": {
+          "n": 92,
+          "runs": 10,
+          "estimate": 0.008620608,
+          "interval": [
+            -2.0747e-05,
+            0.018592536
+          ]
+        },
+        "exact_subset": {
+          "n": 0,
+          "runs": 0,
+          "estimate": null,
+          "interval": null
+        },
+        "identical": 196
+      },
+      "fresh": {
+        "different": {
+          "n": 92,
+          "runs": 10,
+          "estimate": -0.008966981,
+          "interval": [
+            -0.049379161,
+            0.034990573
+          ]
+        },
+        "whole_different": {
+          "n": 92,
+          "runs": 10,
+          "estimate": -0.004897321,
+          "interval": [
+            -0.014003925,
+            0.004101668
+          ]
+        },
+        "exact_subset": {
+          "n": 0,
+          "runs": 0,
+          "estimate": null,
+          "interval": null
+        },
+        "identical": 196
+      }
+    },
+    "half_minus_bottom": {
+      "five": {
+        "different": {
+          "n": 138,
+          "runs": 11,
+          "estimate": -0.055126355,
+          "interval": [
+            -0.182832444,
+            0.091251104
+          ]
+        },
+        "support": {
+          "bottom_only": {
+            "n": 94,
+            "runs": 16,
+            "estimate": 0.215915982,
+            "interval": [
+              0.144335927,
+              0.283109987
+            ]
+          },
+          "half_only": {
+            "n": 18,
+            "runs": 5,
+            "estimate": -0.078566111,
+            "interval": [
+              -0.30508929,
+              0.150968981
+            ]
+          },
+          "shared_bottom": {
+            "n": 138,
+            "runs": 11,
+            "estimate": 0.056720239,
+            "interval": [
+              -0.048511052,
+              0.149392604
+            ]
+          },
+          "shared_half": {
+            "n": 138,
+            "runs": 11,
+            "estimate": 0.001593884,
+            "interval": [
+              -0.048026412,
+              0.052845056
+            ]
+          }
+        }
+      }
+    },
+    "selection": {
+      "step_changed": 117,
+      "set_changed": 51,
+      "replaced": 96
+    },
+    "earlier_selection": {
+      "step_changed": 48,
+      "set_changed": 26,
+      "replaced": 52
+    }
+  },
+  "layer_omissions": {
+    "early": {
+      "mlps": {
+        "later": 96,
+        "same": 42,
+        "never": 2
+      },
+      "heads": {
+        "same": 137.416667,
+        "earlier": 2.583333
+      }
+    },
+    "late": {
+      "mlps": {
+        "same": 130,
+        "earlier": 10
+      },
+      "heads": {
+        "same": 137.5625,
+        "later": 2.4375
+      }
+    },
+    "all": {
+      "mlps": {
+        "later": 90,
+        "same": 20,
+        "never": 28,
+        "earlier": 2
+      },
+      "heads": {
+        "same": 136.979167,
+        "later": 1.0,
+        "earlier": 2.020833
+      }
+    }
+  },
+  "checks": {
+    "post": 3248,
+    "max_abs_difference": {
+      "clean": 0.0005902566015718591,
+      "cross": 0.00039125442504861496,
+      "own": 0.00039125442504861496
+    }
+  }
+}

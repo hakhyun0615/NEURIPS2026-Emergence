@@ -1,0 +1,5027 @@
+{
+  "late_step": 512,
+  "heads": {
+    "primary": {
+      "bottom": {
+        "slots": 490,
+        "heads": 39,
+        "by_task": {
+          "sva4": 2,
+          "induction": 31,
+          "ioi": 3,
+          "factual": 0,
+          "docstring": 3
+        },
+        "sets_with_heads": {
+          "sva4": 2,
+          "induction": 14,
+          "ioi": 3,
+          "factual": 0,
+          "docstring": 1
+        },
+        "sets": 24,
+        "by_stratum": {
+          "160m": 11,
+          "410m": 28,
+          "70m": 0
+        },
+        "late": {
+          "n": 40,
+          "with_heads": 20
+        },
+        "early": {
+          "n": 80,
+          "with_heads": 0
+        }
+      },
+      "half": {
+        "slots": 490,
+        "heads": 0,
+        "by_task": {
+          "sva4": 0,
+          "induction": 0,
+          "ioi": 0,
+          "factual": 0,
+          "docstring": 0
+        },
+        "sets_with_heads": {
+          "sva4": 0,
+          "induction": 0,
+          "ioi": 0,
+          "factual": 0,
+          "docstring": 0
+        },
+        "sets": 24,
+        "by_stratum": {
+          "160m": 0,
+          "410m": 0,
+          "70m": 0
+        },
+        "late": {
+          "n": 6,
+          "with_heads": 0
+        },
+        "early": {
+          "n": 114,
+          "with_heads": 0
+        }
+      }
+    },
+    "common": {
+      "bottom": {
+        "slots": 700,
+        "heads": 57,
+        "by_task": {
+          "sva4": 2,
+          "induction": 45,
+          "ioi": 7,
+          "factual": 0,
+          "docstring": 3
+        },
+        "sets_with_heads": {
+          "sva4": 2,
+          "induction": 18,
+          "ioi": 5,
+          "factual": 0,
+          "docstring": 1
+        },
+        "sets": 30,
+        "by_stratum": {
+          "160m": 11,
+          "410m": 46,
+          "70m": 0
+        },
+        "late": {
+          "n": 53,
+          "with_heads": 26
+        },
+        "early": {
+          "n": 97,
+          "with_heads": 0
+        }
+      },
+      "half": {
+        "slots": 700,
+        "heads": 0,
+        "by_task": {
+          "sva4": 0,
+          "induction": 0,
+          "ioi": 0,
+          "factual": 0,
+          "docstring": 0
+        },
+        "sets_with_heads": {
+          "sva4": 0,
+          "induction": 0,
+          "ioi": 0,
+          "factual": 0,
+          "docstring": 0
+        },
+        "sets": 30,
+        "by_stratum": {
+          "160m": 0,
+          "410m": 0,
+          "70m": 0
+        },
+        "late": {
+          "n": 6,
+          "with_heads": 0
+        },
+        "early": {
+          "n": 144,
+          "with_heads": 0
+        }
+      }
+    },
+    "full": {
+      "bottom": {
+        "slots": 650,
+        "heads": 51,
+        "by_task": {
+          "sva4": 2,
+          "induction": 42,
+          "ioi": 4,
+          "factual": 0,
+          "docstring": 3
+        },
+        "sets_with_heads": {
+          "sva4": 2,
+          "induction": 17,
+          "ioi": 4,
+          "factual": 0,
+          "docstring": 1
+        },
+        "sets": 29,
+        "by_stratum": {
+          "160m": 11,
+          "410m": 40,
+          "70m": 0
+        },
+        "late": {
+          "n": 50,
+          "with_heads": 24
+        },
+        "early": {
+          "n": 95,
+          "with_heads": 0
+        }
+      },
+      "half": {
+        "slots": 650,
+        "heads": 0,
+        "by_task": {
+          "sva4": 0,
+          "induction": 0,
+          "ioi": 0,
+          "factual": 0,
+          "docstring": 0
+        },
+        "sets_with_heads": {
+          "sva4": 0,
+          "induction": 0,
+          "ioi": 0,
+          "factual": 0,
+          "docstring": 0
+        },
+        "sets": 29,
+        "by_stratum": {
+          "160m": 0,
+          "410m": 0,
+          "70m": 0
+        },
+        "late": {
+          "n": 6,
+          "with_heads": 0
+        },
+        "early": {
+          "n": 139,
+          "with_heads": 0
+        }
+      }
+    }
+  },
+  "primary": {
+    "bottom": {
+      "five": {
+        "all": {
+          "n": 232,
+          "runs": 16,
+          "estimate": 0.121221962,
+          "interval": [
+            0.040387186,
+            0.190801433
+          ],
+          "own": 0.525829027,
+          "other": 0.404607065
+        },
+        "mlp": {
+          "n": 86,
+          "runs": 11,
+          "estimate": 0.015499204,
+          "interval": [
+            -0.048461248,
+            0.067382884
+          ],
+          "own": 0.374054699,
+          "other": 0.358555495
+        },
+        "head": {
+          "n": 146,
+          "runs": 14,
+          "estimate": 0.183497012,
+          "interval": [
+            0.085633325,
+            0.277538267
+          ],
+          "own": 0.615230343,
+          "other": 0.431733332
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 46,
+              "runs": 5,
+              "estimate": 0.087407206,
+              "interval": [
+                0.041283188,
+                0.143376759
+              ],
+              "own": 0.636034093,
+              "other": 0.548626886
+            },
+            "head": {
+              "n": 70,
+              "runs": 8,
+              "estimate": 0.288425026,
+              "interval": [
+                0.213182407,
+                0.375838732
+              ],
+              "own": 0.742292434,
+              "other": 0.453867408
+            },
+            "with_induction": {
+              "n": 64,
+              "runs": 8,
+              "estimate": 0.298583886,
+              "interval": [
+                0.214593761,
+                0.387677649
+              ],
+              "own": 0.678957764,
+              "other": 0.380373878
+            },
+            "without_induction": {
+              "n": 52,
+              "runs": 6,
+              "estimate": 0.098098358,
+              "interval": [
+                0.051614525,
+                0.152329497
+              ],
+              "own": 0.726245035,
+              "other": 0.628146676
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 40,
+              "runs": 6,
+              "estimate": -0.067194999,
+              "interval": [
+                -0.220950942,
+                0.012517874
+              ],
+              "own": 0.072778396,
+              "other": 0.139973395
+            },
+            "head": {
+              "n": 76,
+              "runs": 6,
+              "estimate": 0.086852788,
+              "interval": [
+                -0.089022843,
+                0.248500926
+              ],
+              "own": 0.49819947,
+              "other": 0.411346682
+            },
+            "with_induction": {
+              "n": 48,
+              "runs": 6,
+              "estimate": 0.169703107,
+              "interval": [
+                0.01438736,
+                0.310275133
+              ],
+              "own": 0.428428973,
+              "other": 0.258725866
+            },
+            "without_induction": {
+              "n": 68,
+              "runs": 6,
+              "estimate": -0.062246135,
+              "interval": [
+                -0.199439627,
+                0.057838042
+              ],
+              "own": 0.297201542,
+              "other": 0.359447677
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "head": {
+              "n": 112,
+              "runs": 14,
+              "estimate": 0.243349266,
+              "interval": [
+                0.161416036,
+                0.324366539
+              ],
+              "own": 0.571588282,
+              "other": 0.328239016
+            },
+            "all": {
+              "n": 112,
+              "runs": 14,
+              "estimate": 0.243349266,
+              "interval": [
+                0.161416036,
+                0.324366539
+              ],
+              "own": 0.571588282,
+              "other": 0.328239016
+            },
+            "head_by_side": {
+              "target": {
+                "n": 56,
+                "runs": 14,
+                "estimate": 0.215169567,
+                "interval": [
+                  -0.044437411,
+                  0.432438457
+                ],
+                "own": 0.611499499,
+                "other": 0.396329932
+              },
+              "source": {
+                "n": 56,
+                "runs": 14,
+                "estimate": 0.271528966,
+                "interval": [
+                  0.075389172,
+                  0.483041694
+                ],
+                "own": 0.531677064,
+                "other": 0.260148099
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 86,
+              "runs": 11,
+              "estimate": 0.015499204,
+              "interval": [
+                -0.048461248,
+                0.067382884
+              ],
+              "own": 0.374054699,
+              "other": 0.358555495
+            },
+            "head": {
+              "n": 34,
+              "runs": 5,
+              "estimate": -0.013663355,
+              "interval": [
+                -0.239392565,
+                0.164543916
+              ],
+              "own": 0.758992429,
+              "other": 0.772655784
+            },
+            "all": {
+              "n": 120,
+              "runs": 12,
+              "estimate": 0.007236479,
+              "interval": [
+                -0.076315483,
+                0.081708623
+              ],
+              "own": 0.483120389,
+              "other": 0.47588391
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 66,
+            "runs": 14,
+            "estimate": 0.005505763,
+            "interval": [
+              -0.177439002,
+              0.216481059
+            ],
+            "own": 0.586022651,
+            "other": 0.580516888
+          },
+          "source": {
+            "n": 66,
+            "runs": 14,
+            "estimate": 0.354149521,
+            "interval": [
+              0.158433541,
+              0.535764319
+            ],
+            "own": 0.620344447,
+            "other": 0.266194926
+          },
+          "both": {
+            "n": 14,
+            "runs": 5,
+            "estimate": 0.21809393,
+            "interval": [
+              -0.204768833,
+              0.406618259
+            ],
+            "own": 0.728814406,
+            "other": 0.510720476
+          }
+        }
+      },
+      "four": {
+        "all": {
+          "n": 148,
+          "runs": 16,
+          "estimate": 0.144771522,
+          "interval": [
+            0.047017948,
+            0.23475901
+          ],
+          "own": 0.589932268,
+          "other": 0.445160746
+        },
+        "mlp": {
+          "n": 42,
+          "runs": 10,
+          "estimate": 0.014796545,
+          "interval": [
+            -0.079525987,
+            0.100680257
+          ],
+          "own": 0.436301241,
+          "other": 0.421504696
+        },
+        "head": {
+          "n": 106,
+          "runs": 14,
+          "estimate": 0.196271042,
+          "interval": [
+            0.083575127,
+            0.304903742
+          ],
+          "own": 0.65080494,
+          "other": 0.454533898
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 26,
+              "runs": 5,
+              "estimate": 0.092788756,
+              "interval": [
+                -0.01594941,
+                0.201622109
+              ],
+              "own": 0.67523571,
+              "other": 0.582446954
+            },
+            "head": {
+              "n": 52,
+              "runs": 8,
+              "estimate": 0.290745225,
+              "interval": [
+                0.198829894,
+                0.390478018
+              ],
+              "own": 0.766670107,
+              "other": 0.475924883
+            },
+            "with_induction": {
+              "n": 48,
+              "runs": 8,
+              "estimate": 0.30419622,
+              "interval": [
+                0.20207287,
+                0.408213584
+              ],
+              "own": 0.709924873,
+              "other": 0.405728653
+            },
+            "without_induction": {
+              "n": 30,
+              "runs": 6,
+              "estimate": 0.097661359,
+              "interval": [
+                -0.000687814,
+                0.19050075
+              ],
+              "own": 0.778219338,
+              "other": 0.680557979
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 16,
+              "runs": 5,
+              "estimate": -0.111940799,
+              "interval": [
+                -0.375677098,
+                0.041005474
+              ],
+              "own": 0.048032728,
+              "other": 0.159973527
+            },
+            "head": {
+              "n": 54,
+              "runs": 6,
+              "estimate": 0.105295903,
+              "interval": [
+                -0.096157676,
+                0.293271783
+              ],
+              "own": 0.539231075,
+              "other": 0.433935172
+            },
+            "with_induction": {
+              "n": 36,
+              "runs": 6,
+              "estimate": 0.12776344,
+              "interval": [
+                -0.03054271,
+                0.278972679
+              ],
+              "own": 0.436596406,
+              "other": 0.308832965
+            },
+            "without_induction": {
+              "n": 34,
+              "runs": 6,
+              "estimate": -0.020722291,
+              "interval": [
+                -0.249766076,
+                0.184851789
+              ],
+              "own": 0.416750914,
+              "other": 0.437473205
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "head": {
+              "n": 84,
+              "runs": 14,
+              "estimate": 0.228582172,
+              "interval": [
+                0.138384297,
+                0.319045623
+              ],
+              "own": 0.592784101,
+              "other": 0.36420193
+            },
+            "all": {
+              "n": 84,
+              "runs": 14,
+              "estimate": 0.228582172,
+              "interval": [
+                0.138384297,
+                0.319045623
+              ],
+              "own": 0.592784101,
+              "other": 0.36420193
+            },
+            "head_by_side": {
+              "target": {
+                "n": 42,
+                "runs": 14,
+                "estimate": 0.229637769,
+                "interval": [
+                  -0.024955262,
+                  0.441397413
+                ],
+                "own": 0.616598563,
+                "other": 0.386960794
+              },
+              "source": {
+                "n": 42,
+                "runs": 14,
+                "estimate": 0.227526575,
+                "interval": [
+                  -0.001066874,
+                  0.468894097
+                ],
+                "own": 0.56896964,
+                "other": 0.341443065
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 42,
+              "runs": 10,
+              "estimate": 0.014796545,
+              "interval": [
+                -0.079525987,
+                0.100680257
+              ],
+              "own": 0.436301241,
+              "other": 0.421504696
+            },
+            "head": {
+              "n": 22,
+              "runs": 5,
+              "estimate": 0.072901272,
+              "interval": [
+                -0.200898551,
+                0.301067792
+              ],
+              "own": 0.87233905,
+              "other": 0.799437777
+            },
+            "all": {
+              "n": 64,
+              "runs": 12,
+              "estimate": 0.034770045,
+              "interval": [
+                -0.088267009,
+                0.159930723
+              ],
+              "own": 0.586189238,
+              "other": 0.551419193
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 46,
+            "runs": 14,
+            "estimate": 0.066701278,
+            "interval": [
+              -0.108768839,
+              0.25589404
+            ],
+            "own": 0.621242688,
+            "other": 0.55454141
+          },
+          "source": {
+            "n": 46,
+            "runs": 14,
+            "estimate": 0.319199056,
+            "interval": [
+              0.067895177,
+              0.561917625
+            ],
+            "own": 0.65662518,
+            "other": 0.337426123
+          },
+          "both": {
+            "n": 14,
+            "runs": 5,
+            "estimate": 0.21809393,
+            "interval": [
+              -0.204768833,
+              0.406618259
+            ],
+            "own": 0.728814406,
+            "other": 0.510720476
+          }
+        }
+      },
+      "fresh": {
+        "all": {
+          "n": 148,
+          "runs": 16,
+          "estimate": 0.130074678,
+          "interval": [
+            0.033632335,
+            0.219248049
+          ],
+          "own": 0.525982955,
+          "other": 0.395908277
+        },
+        "mlp": {
+          "n": 42,
+          "runs": 10,
+          "estimate": 0.017361069,
+          "interval": [
+            -0.087754947,
+            0.116370043
+          ],
+          "own": 0.442231097,
+          "other": 0.424870028
+        },
+        "head": {
+          "n": 106,
+          "runs": 14,
+          "estimate": 0.174734787,
+          "interval": [
+            0.064578913,
+            0.282595903
+          ],
+          "own": 0.559167654,
+          "other": 0.384432867
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 26,
+              "runs": 5,
+              "estimate": 0.09793956,
+              "interval": [
+                -0.04944699,
+                0.258261089
+              ],
+              "own": 0.67636957,
+              "other": 0.578430009
+            },
+            "head": {
+              "n": 52,
+              "runs": 8,
+              "estimate": 0.271013349,
+              "interval": [
+                0.172242765,
+                0.375619296
+              ],
+              "own": 0.595925111,
+              "other": 0.324911763
+            },
+            "with_induction": {
+              "n": 48,
+              "runs": 8,
+              "estimate": 0.288094873,
+              "interval": [
+                0.178793026,
+                0.395569152
+              ],
+              "own": 0.536157584,
+              "other": 0.24806271
+            },
+            "without_induction": {
+              "n": 30,
+              "runs": 6,
+              "estimate": 0.093685626,
+              "interval": [
+                -0.032486107,
+                0.228687853
+              ],
+              "own": 0.761271686,
+              "other": 0.66758606
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 16,
+              "runs": 5,
+              "estimate": -0.11357898,
+              "interval": [
+                -0.343089626,
+                0.029296318
+              ],
+              "own": 0.061756078,
+              "other": 0.175335058
+            },
+            "head": {
+              "n": 54,
+              "runs": 6,
+              "estimate": 0.082022099,
+              "interval": [
+                -0.111499832,
+                0.265694804
+              ],
+              "own": 0.523771584,
+              "other": 0.441749485
+            },
+            "with_induction": {
+              "n": 36,
+              "runs": 6,
+              "estimate": 0.106219102,
+              "interval": [
+                -0.044254215,
+                0.260731374
+              ],
+              "own": 0.424506564,
+              "other": 0.318287462
+            },
+            "without_induction": {
+              "n": 34,
+              "runs": 6,
+              "estimate": -0.035645824,
+              "interval": [
+                -0.24518657,
+                0.154646091
+              ],
+              "own": 0.411456661,
+              "other": 0.447102485
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "head": {
+              "n": 84,
+              "runs": 14,
+              "estimate": 0.210148114,
+              "interval": [
+                0.119379057,
+                0.300132778
+              ],
+              "own": 0.488307147,
+              "other": 0.278159033
+            },
+            "all": {
+              "n": 84,
+              "runs": 14,
+              "estimate": 0.210148114,
+              "interval": [
+                0.119379057,
+                0.300132778
+              ],
+              "own": 0.488307147,
+              "other": 0.278159033
+            },
+            "head_by_side": {
+              "target": {
+                "n": 42,
+                "runs": 14,
+                "estimate": 0.187581038,
+                "interval": [
+                  -0.040340873,
+                  0.371463589
+                ],
+                "own": 0.415687865,
+                "other": 0.228106827
+              },
+              "source": {
+                "n": 42,
+                "runs": 14,
+                "estimate": 0.232715191,
+                "interval": [
+                  0.009211396,
+                  0.468667245
+                ],
+                "own": 0.560926428,
+                "other": 0.328211238
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 42,
+              "runs": 10,
+              "estimate": 0.017361069,
+              "interval": [
+                -0.087754947,
+                0.116370043
+              ],
+              "own": 0.442231097,
+              "other": 0.424870028
+            },
+            "head": {
+              "n": 22,
+              "runs": 5,
+              "estimate": 0.039520267,
+              "interval": [
+                -0.2173414,
+                0.253571656
+              ],
+              "own": 0.829725954,
+              "other": 0.790205687
+            },
+            "all": {
+              "n": 64,
+              "runs": 12,
+              "estimate": 0.024978293,
+              "interval": [
+                -0.096232685,
+                0.146883482
+              ],
+              "own": 0.575432454,
+              "other": 0.550454161
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 46,
+            "runs": 14,
+            "estimate": 0.024199344,
+            "interval": [
+              -0.128315939,
+              0.191789113
+            ],
+            "own": 0.430623586,
+            "other": 0.406424243
+          },
+          "source": {
+            "n": 46,
+            "runs": 14,
+            "estimate": 0.329169003,
+            "interval": [
+              0.078935161,
+              0.570550564
+            ],
+            "own": 0.652005544,
+            "other": 0.322836541
+          },
+          "both": {
+            "n": 14,
+            "runs": 5,
+            "estimate": 0.161924537,
+            "interval": [
+              -0.264652213,
+              0.35719669
+            ],
+            "own": 0.676487952,
+            "other": 0.514563414
+          }
+        }
+      }
+    },
+    "half": {
+      "five": {
+        "all": {
+          "n": 156,
+          "runs": 11,
+          "estimate": -0.007655346,
+          "interval": [
+            -0.060975834,
+            0.048373985
+          ],
+          "own": 0.245420782,
+          "other": 0.253076128
+        },
+        "mlp": {
+          "n": 156,
+          "runs": 11,
+          "estimate": -0.007655346,
+          "interval": [
+            -0.060975834,
+            0.048373985
+          ],
+          "own": 0.245420782,
+          "other": 0.253076128
+        },
+        "head": {
+          "n": 0,
+          "runs": 0,
+          "estimate": null,
+          "interval": null
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 52,
+              "runs": 5,
+              "estimate": -0.021249631,
+              "interval": [
+                -0.112152066,
+                0.085051183
+              ],
+              "own": 0.586282261,
+              "other": 0.607531893
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 18,
+              "runs": 5,
+              "estimate": -0.059264979,
+              "interval": [
+                -0.277816527,
+                0.188372413
+              ],
+              "own": 0.469949394,
+              "other": 0.529214372
+            },
+            "without_induction": {
+              "n": 34,
+              "runs": 5,
+              "estimate": -0.001123859,
+              "interval": [
+                -0.102393337,
+                0.09981115
+              ],
+              "own": 0.64787025,
+              "other": 0.648994109
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 104,
+              "runs": 6,
+              "estimate": -0.000858204,
+              "interval": [
+                -0.067622261,
+                0.065430096
+              ],
+              "own": 0.074990042,
+              "other": 0.075848245
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 36,
+              "runs": 6,
+              "estimate": -0.039623995,
+              "interval": [
+                -0.102549575,
+                0.025781811
+              ],
+              "own": 0.014740396,
+              "other": 0.054364391
+            },
+            "without_induction": {
+              "n": 68,
+              "runs": 6,
+              "estimate": 0.019664862,
+              "interval": [
+                -0.066483695,
+                0.119256298
+              ],
+              "own": 0.106886913,
+              "other": 0.087222051
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 54,
+              "runs": 11,
+              "estimate": -0.046170989,
+              "interval": [
+                -0.12701352,
+                0.037678882
+              ],
+              "own": 0.166476728,
+              "other": 0.212647718
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 54,
+              "runs": 11,
+              "estimate": -0.046170989,
+              "interval": [
+                -0.12701352,
+                0.037678882
+              ],
+              "own": 0.166476728,
+              "other": 0.212647718
+            },
+            "head_by_side": {
+              "target": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              },
+              "source": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 102,
+              "runs": 11,
+              "estimate": 0.012735288,
+              "interval": [
+                -0.055082238,
+                0.086565894
+              ],
+              "own": 0.287214692,
+              "other": 0.274479404
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 102,
+              "runs": 11,
+              "estimate": 0.012735288,
+              "interval": [
+                -0.055082238,
+                0.086565894
+              ],
+              "own": 0.287214692,
+              "other": 0.274479404
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "source": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "both": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          }
+        }
+      },
+      "four": {
+        "all": {
+          "n": 92,
+          "runs": 10,
+          "estimate": -0.021619591,
+          "interval": [
+            -0.072861223,
+            0.029008703
+          ],
+          "own": 0.203439339,
+          "other": 0.22505893
+        },
+        "mlp": {
+          "n": 92,
+          "runs": 10,
+          "estimate": -0.021619591,
+          "interval": [
+            -0.072861223,
+            0.029008703
+          ],
+          "own": 0.203439339,
+          "other": 0.22505893
+        },
+        "head": {
+          "n": 0,
+          "runs": 0,
+          "estimate": null,
+          "interval": null
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 30,
+              "runs": 4,
+              "estimate": -0.038429456,
+              "interval": [
+                -0.151412331,
+                0.070812305
+              ],
+              "own": 0.557154988,
+              "other": 0.595584445
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 14,
+              "runs": 4,
+              "estimate": -0.024973568,
+              "interval": [
+                -0.285723533,
+                0.299103199
+              ],
+              "own": 0.514657542,
+              "other": 0.53963111
+            },
+            "without_induction": {
+              "n": 16,
+              "runs": 4,
+              "estimate": -0.050203358,
+              "interval": [
+                -0.222014212,
+                0.086142236
+              ],
+              "own": 0.594340254,
+              "other": 0.644543612
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 62,
+              "runs": 6,
+              "estimate": -0.013485785,
+              "interval": [
+                -0.067290305,
+                0.040146051
+              ],
+              "own": 0.032286606,
+              "other": 0.045772391
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 28,
+              "runs": 6,
+              "estimate": -0.061869059,
+              "interval": [
+                -0.156963541,
+                0.032235242
+              ],
+              "own": -0.025934138,
+              "other": 0.035934921
+            },
+            "without_induction": {
+              "n": 34,
+              "runs": 6,
+              "estimate": 0.026359265,
+              "interval": [
+                -0.058445558,
+                0.138074105
+              ],
+              "own": 0.080233101,
+              "other": 0.053873837
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 42,
+              "runs": 10,
+              "estimate": -0.049570562,
+              "interval": [
+                -0.158330517,
+                0.058361955
+              ],
+              "own": 0.154263088,
+              "other": 0.203833651
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 42,
+              "runs": 10,
+              "estimate": -0.049570562,
+              "interval": [
+                -0.158330517,
+                0.058361955
+              ],
+              "own": 0.154263088,
+              "other": 0.203833651
+            },
+            "head_by_side": {
+              "target": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              },
+              "source": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 50,
+              "runs": 10,
+              "estimate": 0.001859225,
+              "interval": [
+                -0.079204994,
+                0.092199201
+              ],
+              "own": 0.24474739,
+              "other": 0.242888165
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 50,
+              "runs": 10,
+              "estimate": 0.001859225,
+              "interval": [
+                -0.079204994,
+                0.092199201
+              ],
+              "own": 0.24474739,
+              "other": 0.242888165
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "source": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "both": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          }
+        }
+      },
+      "fresh": {
+        "all": {
+          "n": 92,
+          "runs": 10,
+          "estimate": -0.008966981,
+          "interval": [
+            -0.049379161,
+            0.034990573
+          ],
+          "own": 0.177279097,
+          "other": 0.186246078
+        },
+        "mlp": {
+          "n": 92,
+          "runs": 10,
+          "estimate": -0.008966981,
+          "interval": [
+            -0.049379161,
+            0.034990573
+          ],
+          "own": 0.177279097,
+          "other": 0.186246078
+        },
+        "head": {
+          "n": 0,
+          "runs": 0,
+          "estimate": null,
+          "interval": null
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 30,
+              "runs": 4,
+              "estimate": -0.035833734,
+              "interval": [
+                -0.119436477,
+                0.058111067
+              ],
+              "own": 0.453282497,
+              "other": 0.489116231
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 14,
+              "runs": 4,
+              "estimate": 0.042918991,
+              "interval": [
+                -0.058619018,
+                0.198232424
+              ],
+              "own": 0.398075615,
+              "other": 0.355156624
+            },
+            "without_induction": {
+              "n": 16,
+              "runs": 4,
+              "estimate": -0.104742368,
+              "interval": [
+                -0.317979541,
+                0.068836029
+              ],
+              "own": 0.501588519,
+              "other": 0.606330887
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 62,
+              "runs": 6,
+              "estimate": 0.00403306,
+              "interval": [
+                -0.038586749,
+                0.050057315
+              ],
+              "own": 0.043729064,
+              "other": 0.039696004
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 28,
+              "runs": 6,
+              "estimate": -0.045086308,
+              "interval": [
+                -0.140317556,
+                0.042876324
+              ],
+              "own": -0.01186485,
+              "other": 0.033221458
+            },
+            "without_induction": {
+              "n": 34,
+              "runs": 6,
+              "estimate": 0.044484304,
+              "interval": [
+                -0.030555793,
+                0.148724021
+              ],
+              "own": 0.089512288,
+              "other": 0.045027983
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 42,
+              "runs": 10,
+              "estimate": -0.015751208,
+              "interval": [
+                -0.083491444,
+                0.056951861
+              ],
+              "own": 0.124781972,
+              "other": 0.14053318
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 42,
+              "runs": 10,
+              "estimate": -0.015751208,
+              "interval": [
+                -0.083491444,
+                0.056951861
+              ],
+              "own": 0.124781972,
+              "other": 0.14053318
+            },
+            "head_by_side": {
+              "target": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              },
+              "source": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 50,
+              "runs": 10,
+              "estimate": -0.003268231,
+              "interval": [
+                -0.089151102,
+                0.086078549
+              ],
+              "own": 0.221376682,
+              "other": 0.224644912
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 50,
+              "runs": 10,
+              "estimate": -0.003268231,
+              "interval": [
+                -0.089151102,
+                0.086078549
+              ],
+              "own": 0.221376682,
+              "other": 0.224644912
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "source": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "both": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          }
+        }
+      }
+    },
+    "support": {
+      "five": {
+        "head": {
+          "bottom_only": 68,
+          "both_rules": 78
+        },
+        "mlp": {
+          "bottom_only": 26,
+          "both_rules": 60
+        }
+      },
+      "four": {
+        "head": {
+          "bottom_only": 50,
+          "both_rules": 56
+        },
+        "mlp": {
+          "bottom_only": 18,
+          "both_rules": 24
+        }
+      },
+      "fresh": {
+        "head": {
+          "bottom_only": 50,
+          "both_rules": 56
+        },
+        "mlp": {
+          "bottom_only": 18,
+          "both_rules": 24
+        }
+      }
+    },
+    "earlier_rule": {
+      "five": {
+        "all": {
+          "n": 224,
+          "runs": 16,
+          "estimate": 0.13875792,
+          "interval": [
+            0.079473126,
+            0.193661738
+          ],
+          "own": 0.518406844,
+          "other": 0.379648924
+        },
+        "mlp": {
+          "n": 86,
+          "runs": 10,
+          "estimate": 0.000408424,
+          "interval": [
+            -0.050311233,
+            0.052958482
+          ],
+          "own": 0.212711208,
+          "other": 0.212302784
+        },
+        "head": {
+          "n": 138,
+          "runs": 15,
+          "estimate": 0.224975723,
+          "interval": [
+            0.142994388,
+            0.302600768
+          ],
+          "own": 0.708912821,
+          "other": 0.483937098
+        }
+      },
+      "four": {
+        "all": {
+          "n": 144,
+          "runs": 16,
+          "estimate": 0.171006225,
+          "interval": [
+            0.092389581,
+            0.247011131
+          ],
+          "own": 0.578678471,
+          "other": 0.407672245
+        },
+        "mlp": {
+          "n": 42,
+          "runs": 9,
+          "estimate": 0.032815011,
+          "interval": [
+            -0.048481478,
+            0.135314481
+          ],
+          "own": 0.189762464,
+          "other": 0.156947453
+        },
+        "head": {
+          "n": 102,
+          "runs": 15,
+          "estimate": 0.22790849,
+          "interval": [
+            0.139996908,
+            0.31466559
+          ],
+          "own": 0.738820356,
+          "other": 0.510911866
+        }
+      },
+      "fresh": {
+        "all": {
+          "n": 144,
+          "runs": 16,
+          "estimate": 0.150058085,
+          "interval": [
+            0.069685254,
+            0.22996697
+          ],
+          "own": 0.370727481,
+          "other": 0.220669396
+        },
+        "mlp": {
+          "n": 42,
+          "runs": 9,
+          "estimate": 0.033940006,
+          "interval": [
+            -0.048863102,
+            0.132554181
+          ],
+          "own": 0.189366463,
+          "other": 0.155426458
+        },
+        "head": {
+          "n": 102,
+          "runs": 15,
+          "estimate": 0.197871412,
+          "interval": [
+            0.103740408,
+            0.290916765
+          ],
+          "own": 0.445405547,
+          "other": 0.247534135
+        }
+      }
+    }
+  },
+  "common": {
+    "bottom": {
+      "five": {
+        "all": {
+          "n": 318,
+          "runs": 21,
+          "estimate": 0.105012352,
+          "interval": [
+            0.033643548,
+            0.171672723
+          ],
+          "own": 0.5139677,
+          "other": 0.408955349
+        },
+        "mlp": {
+          "n": 128,
+          "runs": 16,
+          "estimate": 0.018393805,
+          "interval": [
+            -0.034756357,
+            0.067005736
+          ],
+          "own": 0.421163682,
+          "other": 0.402769877
+        },
+        "head": {
+          "n": 190,
+          "runs": 18,
+          "estimate": 0.163365899,
+          "interval": [
+            0.072490492,
+            0.259934383
+          ],
+          "own": 0.576488302,
+          "other": 0.413122403
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 46,
+              "runs": 5,
+              "estimate": 0.087407206,
+              "interval": [
+                0.041283188,
+                0.143376759
+              ],
+              "own": 0.636034093,
+              "other": 0.548626886
+            },
+            "head": {
+              "n": 70,
+              "runs": 8,
+              "estimate": 0.288425026,
+              "interval": [
+                0.213182407,
+                0.375838732
+              ],
+              "own": 0.742292434,
+              "other": 0.453867408
+            },
+            "with_induction": {
+              "n": 64,
+              "runs": 8,
+              "estimate": 0.298583886,
+              "interval": [
+                0.214593761,
+                0.387677649
+              ],
+              "own": 0.678957764,
+              "other": 0.380373878
+            },
+            "without_induction": {
+              "n": 52,
+              "runs": 6,
+              "estimate": 0.098098358,
+              "interval": [
+                0.051614525,
+                0.152329497
+              ],
+              "own": 0.726245035,
+              "other": 0.628146676
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 74,
+              "runs": 10,
+              "estimate": -0.091314724,
+              "interval": [
+                -0.193152377,
+                -0.012532644
+              ],
+              "own": 0.20682008,
+              "other": 0.298134805
+            },
+            "head": {
+              "n": 120,
+              "runs": 10,
+              "estimate": 0.090414741,
+              "interval": [
+                -0.040266808,
+                0.234391773
+              ],
+              "own": 0.479769225,
+              "other": 0.389354483
+            },
+            "with_induction": {
+              "n": 80,
+              "runs": 10,
+              "estimate": 0.1536932,
+              "interval": [
+                0.009498695,
+                0.306997822
+              ],
+              "own": 0.455180777,
+              "other": 0.301487578
+            },
+            "without_induction": {
+              "n": 114,
+              "runs": 10,
+              "estimate": -0.071955935,
+              "interval": [
+                -0.163702373,
+                0.012987129
+              ],
+              "own": 0.319846761,
+              "other": 0.391802696
+            }
+          },
+          "70m": {
+            "mlp": {
+              "n": 8,
+              "runs": 1,
+              "estimate": 0.636370646,
+              "interval": null,
+              "own": 1.168337142,
+              "other": 0.531966496
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 2,
+              "runs": 1,
+              "estimate": 1.26857565,
+              "interval": null,
+              "own": 2.288319573,
+              "other": 1.019743923
+            },
+            "without_induction": {
+              "n": 6,
+              "runs": 1,
+              "estimate": 0.425635645,
+              "interval": null,
+              "own": 0.795009665,
+              "other": 0.369374021
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 2,
+              "runs": 1,
+              "estimate": 1.26857565,
+              "interval": null,
+              "own": 2.288319573,
+              "other": 1.019743923
+            },
+            "head": {
+              "n": 144,
+              "runs": 18,
+              "estimate": 0.21808906,
+              "interval": [
+                0.128460877,
+                0.310039405
+              ],
+              "own": 0.554637216,
+              "other": 0.336548155
+            },
+            "all": {
+              "n": 146,
+              "runs": 19,
+              "estimate": 0.232479287,
+              "interval": [
+                0.144078887,
+                0.323170038
+              ],
+              "own": 0.578386289,
+              "other": 0.345907002
+            },
+            "head_by_side": {
+              "target": {
+                "n": 72,
+                "runs": 18,
+                "estimate": 0.191180587,
+                "interval": [
+                  -0.04985627,
+                  0.407022058
+                ],
+                "own": 0.590077291,
+                "other": 0.398896704
+              },
+              "source": {
+                "n": 72,
+                "runs": 18,
+                "estimate": 0.244997534,
+                "interval": [
+                  0.056054085,
+                  0.440858357
+                ],
+                "own": 0.51919714,
+                "other": 0.274199607
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 126,
+              "runs": 16,
+              "estimate": -0.001450351,
+              "interval": [
+                -0.056254592,
+                0.047894027
+              ],
+              "own": 0.391526287,
+              "other": 0.392976638
+            },
+            "head": {
+              "n": 46,
+              "runs": 7,
+              "estimate": -0.007941388,
+              "interval": [
+                -0.168631589,
+                0.120943364
+              ],
+              "own": 0.644891702,
+              "other": 0.652833091
+            },
+            "all": {
+              "n": 172,
+              "runs": 17,
+              "estimate": -0.003186326,
+              "interval": [
+                -0.065761359,
+                0.053145042
+              ],
+              "own": 0.459286805,
+              "other": 0.462473131
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 86,
+            "runs": 18,
+            "estimate": -0.020059751,
+            "interval": [
+              -0.179387795,
+              0.162281108
+            ],
+            "own": 0.531680696,
+            "other": 0.551740447
+          },
+          "source": {
+            "n": 86,
+            "runs": 18,
+            "estimate": 0.374559093,
+            "interval": [
+              0.218669832,
+              0.516171934
+            ],
+            "own": 0.627171225,
+            "other": 0.252612132
+          },
+          "both": {
+            "n": 18,
+            "runs": 7,
+            "estimate": 0.030698741,
+            "interval": [
+              -0.397081697,
+              0.309665997
+            ],
+            "own": 0.548417338,
+            "other": 0.517718598
+          }
+        }
+      },
+      "four": {
+        "all": {
+          "n": 202,
+          "runs": 21,
+          "estimate": 0.133664932,
+          "interval": [
+            0.046117302,
+            0.218037071
+          ],
+          "own": 0.579878587,
+          "other": 0.446213655
+        },
+        "mlp": {
+          "n": 64,
+          "runs": 15,
+          "estimate": 0.04577051,
+          "interval": [
+            -0.028993778,
+            0.118393692
+          ],
+          "own": 0.522082308,
+          "other": 0.476311797
+        },
+        "head": {
+          "n": 138,
+          "runs": 18,
+          "estimate": 0.174427563,
+          "interval": [
+            0.070440001,
+            0.283023233
+          ],
+          "own": 0.606682659,
+          "other": 0.432255096
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 26,
+              "runs": 5,
+              "estimate": 0.092788756,
+              "interval": [
+                -0.01594941,
+                0.201622109
+              ],
+              "own": 0.67523571,
+              "other": 0.582446954
+            },
+            "head": {
+              "n": 52,
+              "runs": 8,
+              "estimate": 0.290745225,
+              "interval": [
+                0.198829894,
+                0.390478018
+              ],
+              "own": 0.766670107,
+              "other": 0.475924883
+            },
+            "with_induction": {
+              "n": 48,
+              "runs": 8,
+              "estimate": 0.30419622,
+              "interval": [
+                0.20207287,
+                0.408213584
+              ],
+              "own": 0.709924873,
+              "other": 0.405728653
+            },
+            "without_induction": {
+              "n": 30,
+              "runs": 6,
+              "estimate": 0.097661359,
+              "interval": [
+                -0.000687814,
+                0.19050075
+              ],
+              "own": 0.778219338,
+              "other": 0.680557979
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 32,
+              "runs": 9,
+              "estimate": -0.121359003,
+              "interval": [
+                -0.27486115,
+                0.001232584
+              ],
+              "own": 0.26326009,
+              "other": 0.384619093
+            },
+            "head": {
+              "n": 86,
+              "runs": 10,
+              "estimate": 0.104095954,
+              "interval": [
+                -0.046628745,
+                0.269582906
+              ],
+              "own": 0.509946063,
+              "other": 0.405850109
+            },
+            "with_induction": {
+              "n": 60,
+              "runs": 10,
+              "estimate": 0.120745122,
+              "interval": [
+                -0.034101101,
+                0.293779903
+              ],
+              "own": 0.453797998,
+              "other": 0.333052876
+            },
+            "without_induction": {
+              "n": 58,
+              "runs": 10,
+              "estimate": -0.037516266,
+              "interval": [
+                -0.176203429,
+                0.103880623
+              ],
+              "own": 0.431927662,
+              "other": 0.469443927
+            }
+          },
+          "70m": {
+            "mlp": {
+              "n": 6,
+              "runs": 1,
+              "estimate": 0.733382183,
+              "interval": null,
+              "own": 1.238802724,
+              "other": 0.505420541
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 2,
+              "runs": 1,
+              "estimate": 1.26857565,
+              "interval": null,
+              "own": 2.288319573,
+              "other": 1.019743923
+            },
+            "without_induction": {
+              "n": 4,
+              "runs": 1,
+              "estimate": 0.465785449,
+              "interval": null,
+              "own": 0.7140443,
+              "other": 0.248258851
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 2,
+              "runs": 1,
+              "estimate": 1.26857565,
+              "interval": null,
+              "own": 2.288319573,
+              "other": 1.019743923
+            },
+            "head": {
+              "n": 108,
+              "runs": 18,
+              "estimate": 0.202278944,
+              "interval": [
+                0.104921469,
+                0.307195192
+              ],
+              "own": 0.567632165,
+              "other": 0.365353221
+            },
+            "all": {
+              "n": 110,
+              "runs": 19,
+              "estimate": 0.221666156,
+              "interval": [
+                0.126078818,
+                0.324674837
+              ],
+              "own": 0.59891739,
+              "other": 0.377251234
+            },
+            "head_by_side": {
+              "target": {
+                "n": 54,
+                "runs": 18,
+                "estimate": 0.209973116,
+                "interval": [
+                  -0.023674204,
+                  0.421347461
+                ],
+                "own": 0.592151576,
+                "other": 0.38217846
+              },
+              "source": {
+                "n": 54,
+                "runs": 18,
+                "estimate": 0.194584771,
+                "interval": [
+                  -0.025577129,
+                  0.421470541
+                ],
+                "own": 0.543112754,
+                "other": 0.348527982
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 62,
+              "runs": 15,
+              "estimate": 0.006325183,
+              "interval": [
+                -0.071318674,
+                0.081018119
+              ],
+              "own": 0.465106912,
+              "other": 0.458781729
+            },
+            "head": {
+              "n": 30,
+              "runs": 7,
+              "estimate": 0.074162593,
+              "interval": [
+                -0.121318615,
+                0.24520865
+              ],
+              "own": 0.747264439,
+              "other": 0.673101845
+            },
+            "all": {
+              "n": 92,
+              "runs": 17,
+              "estimate": 0.028446078,
+              "interval": [
+                -0.063524527,
+                0.119729641
+              ],
+              "own": 0.557114801,
+              "other": 0.528668723
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 60,
+            "runs": 18,
+            "estimate": 0.038878452,
+            "interval": [
+              -0.114469697,
+              0.208688688
+            ],
+            "own": 0.562374078,
+            "other": 0.523495625
+          },
+          "source": {
+            "n": 60,
+            "runs": 18,
+            "estimate": 0.35309532,
+            "interval": [
+              0.152023717,
+              0.542183026
+            ],
+            "own": 0.668470837,
+            "other": 0.315375516
+          },
+          "both": {
+            "n": 18,
+            "runs": 7,
+            "estimate": 0.030698741,
+            "interval": [
+              -0.397081697,
+              0.309665997
+            ],
+            "own": 0.548417338,
+            "other": 0.517718598
+          }
+        }
+      },
+      "fresh": {
+        "all": {
+          "n": 202,
+          "runs": 21,
+          "estimate": 0.119902541,
+          "interval": [
+            0.036804602,
+            0.200984921
+          ],
+          "own": 0.520655016,
+          "other": 0.400752475
+        },
+        "mlp": {
+          "n": 64,
+          "runs": 15,
+          "estimate": 0.023293543,
+          "interval": [
+            -0.057879768,
+            0.101106414
+          ],
+          "own": 0.48864334,
+          "other": 0.465349796
+        },
+        "head": {
+          "n": 138,
+          "runs": 18,
+          "estimate": 0.164706714,
+          "interval": [
+            0.064327209,
+            0.270844813
+          ],
+          "own": 0.53550101,
+          "other": 0.370794297
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 26,
+              "runs": 5,
+              "estimate": 0.09793956,
+              "interval": [
+                -0.04944699,
+                0.258261089
+              ],
+              "own": 0.67636957,
+              "other": 0.578430009
+            },
+            "head": {
+              "n": 52,
+              "runs": 8,
+              "estimate": 0.271013349,
+              "interval": [
+                0.172242765,
+                0.375619296
+              ],
+              "own": 0.595925111,
+              "other": 0.324911763
+            },
+            "with_induction": {
+              "n": 48,
+              "runs": 8,
+              "estimate": 0.288094873,
+              "interval": [
+                0.178793026,
+                0.395569152
+              ],
+              "own": 0.536157584,
+              "other": 0.24806271
+            },
+            "without_induction": {
+              "n": 30,
+              "runs": 6,
+              "estimate": 0.093685626,
+              "interval": [
+                -0.032486107,
+                0.228687853
+              ],
+              "own": 0.761271686,
+              "other": 0.66758606
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 32,
+              "runs": 9,
+              "estimate": -0.111647293,
+              "interval": [
+                -0.259674157,
+                0.008364221
+              ],
+              "own": 0.274486684,
+              "other": 0.386133976
+            },
+            "head": {
+              "n": 86,
+              "runs": 10,
+              "estimate": 0.100428284,
+              "interval": [
+                -0.042513663,
+                0.258866223
+              ],
+              "own": 0.498965507,
+              "other": 0.398537224
+            },
+            "with_induction": {
+              "n": 60,
+              "runs": 10,
+              "estimate": 0.114283893,
+              "interval": [
+                -0.033077412,
+                0.285198318
+              ],
+              "own": 0.442814949,
+              "other": 0.328531056
+            },
+            "without_induction": {
+              "n": 58,
+              "runs": 10,
+              "estimate": -0.03091232,
+              "interval": [
+                -0.162332531,
+                0.094211147
+              ],
+              "own": 0.433201906,
+              "other": 0.464114227
+            }
+          },
+          "70m": {
+            "mlp": {
+              "n": 6,
+              "runs": 1,
+              "estimate": 0.419511929,
+              "interval": null,
+              "own": 0.817331841,
+              "other": 0.397819913
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 2,
+              "runs": 1,
+              "estimate": 0.335217667,
+              "interval": null,
+              "own": 0.939524996,
+              "other": 0.604307329
+            },
+            "without_induction": {
+              "n": 4,
+              "runs": 1,
+              "estimate": 0.461659059,
+              "interval": null,
+              "own": 0.756235264,
+              "other": 0.294576205
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 2,
+              "runs": 1,
+              "estimate": 0.335217667,
+              "interval": null,
+              "own": 0.939524996,
+              "other": 0.604307329
+            },
+            "head": {
+              "n": 108,
+              "runs": 18,
+              "estimate": 0.191533218,
+              "interval": [
+                0.095715122,
+                0.297093034
+              ],
+              "own": 0.484300564,
+              "other": 0.292767347
+            },
+            "all": {
+              "n": 110,
+              "runs": 19,
+              "estimate": 0.194145662,
+              "interval": [
+                0.100069714,
+                0.297786209
+              ],
+              "own": 0.492577372,
+              "other": 0.29843171
+            },
+            "head_by_side": {
+              "target": {
+                "n": 54,
+                "runs": 18,
+                "estimate": 0.173917127,
+                "interval": [
+                  -0.039306788,
+                  0.362861896
+                ],
+                "own": 0.428128456,
+                "other": 0.254211328
+              },
+              "source": {
+                "n": 54,
+                "runs": 18,
+                "estimate": 0.209149308,
+                "interval": [
+                  -0.011239497,
+                  0.430821882
+                ],
+                "own": 0.540472673,
+                "other": 0.331323365
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 62,
+              "runs": 15,
+              "estimate": 0.013231475,
+              "interval": [
+                -0.070806466,
+                0.093573909
+              ],
+              "own": 0.47409877,
+              "other": 0.460867295
+            },
+            "head": {
+              "n": 30,
+              "runs": 7,
+              "estimate": 0.0681313,
+              "interval": [
+                -0.127536277,
+                0.226881653
+              ],
+              "own": 0.719822616,
+              "other": 0.651691316
+            },
+            "all": {
+              "n": 92,
+              "runs": 17,
+              "estimate": 0.031133592,
+              "interval": [
+                -0.058747094,
+                0.119596919
+              ],
+              "own": 0.554226111,
+              "other": 0.523092519
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 60,
+            "runs": 18,
+            "estimate": 0.014979333,
+            "interval": [
+              -0.121536439,
+              0.167256075
+            ],
+            "own": 0.413846217,
+            "other": 0.398866884
+          },
+          "source": {
+            "n": 60,
+            "runs": 18,
+            "estimate": 0.362901378,
+            "interval": [
+              0.162640547,
+              0.550099543
+            ],
+            "own": 0.666889384,
+            "other": 0.303988006
+          },
+          "both": {
+            "n": 18,
+            "runs": 7,
+            "estimate": 0.003149102,
+            "interval": [
+              -0.385569898,
+              0.259857639
+            ],
+            "own": 0.503055741,
+            "other": 0.499906639
+          }
+        }
+      }
+    },
+    "half": {
+      "five": {
+        "all": {
+          "n": 230,
+          "runs": 15,
+          "estimate": -0.006786148,
+          "interval": [
+            -0.047390242,
+            0.035271915
+          ],
+          "own": 0.215439008,
+          "other": 0.222225156
+        },
+        "mlp": {
+          "n": 230,
+          "runs": 15,
+          "estimate": -0.006786148,
+          "interval": [
+            -0.047390242,
+            0.035271915
+          ],
+          "own": 0.215439008,
+          "other": 0.222225156
+        },
+        "head": {
+          "n": 0,
+          "runs": 0,
+          "estimate": null,
+          "interval": null
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 52,
+              "runs": 5,
+              "estimate": -0.021249631,
+              "interval": [
+                -0.112152066,
+                0.085051183
+              ],
+              "own": 0.586282261,
+              "other": 0.607531893
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 18,
+              "runs": 5,
+              "estimate": -0.059264979,
+              "interval": [
+                -0.277816527,
+                0.188372413
+              ],
+              "own": 0.469949394,
+              "other": 0.529214372
+            },
+            "without_induction": {
+              "n": 34,
+              "runs": 5,
+              "estimate": -0.001123859,
+              "interval": [
+                -0.102393337,
+                0.09981115
+              ],
+              "own": 0.64787025,
+              "other": 0.648994109
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 178,
+              "runs": 10,
+              "estimate": -0.002560861,
+              "interval": [
+                -0.047038344,
+                0.044432902
+              ],
+              "own": 0.107102776,
+              "other": 0.109663637
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 64,
+              "runs": 10,
+              "estimate": -0.040416363,
+              "interval": [
+                -0.100463277,
+                0.022291712
+              ],
+              "own": 0.049941003,
+              "other": 0.090357365
+            },
+            "without_induction": {
+              "n": 114,
+              "runs": 10,
+              "estimate": 0.018691351,
+              "interval": [
+                -0.041770945,
+                0.08437085
+              ],
+              "own": 0.139193597,
+              "other": 0.120502246
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 82,
+              "runs": 15,
+              "estimate": -0.044553864,
+              "interval": [
+                -0.109928478,
+                0.022995868
+              ],
+              "own": 0.142137966,
+              "other": 0.18669183
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 82,
+              "runs": 15,
+              "estimate": -0.044553864,
+              "interval": [
+                -0.109928478,
+                0.022995868
+              ],
+              "own": 0.142137966,
+              "other": 0.18669183
+            },
+            "head_by_side": {
+              "target": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              },
+              "source": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 148,
+              "runs": 15,
+              "estimate": 0.014139208,
+              "interval": [
+                -0.03789426,
+                0.069902545
+              ],
+              "own": 0.256051747,
+              "other": 0.241912539
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 148,
+              "runs": 15,
+              "estimate": 0.014139208,
+              "interval": [
+                -0.03789426,
+                0.069902545
+              ],
+              "own": 0.256051747,
+              "other": 0.241912539
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "source": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "both": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          }
+        }
+      },
+      "four": {
+        "all": {
+          "n": 136,
+          "runs": 14,
+          "estimate": -0.02348648,
+          "interval": [
+            -0.071098898,
+            0.026577057
+          ],
+          "own": 0.177363443,
+          "other": 0.200849923
+        },
+        "mlp": {
+          "n": 136,
+          "runs": 14,
+          "estimate": -0.02348648,
+          "interval": [
+            -0.071098898,
+            0.026577057
+          ],
+          "own": 0.177363443,
+          "other": 0.200849923
+        },
+        "head": {
+          "n": 0,
+          "runs": 0,
+          "estimate": null,
+          "interval": null
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 30,
+              "runs": 4,
+              "estimate": -0.038429456,
+              "interval": [
+                -0.151412331,
+                0.070812305
+              ],
+              "own": 0.557154988,
+              "other": 0.595584445
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 14,
+              "runs": 4,
+              "estimate": -0.024973568,
+              "interval": [
+                -0.285723533,
+                0.299103199
+              ],
+              "own": 0.514657542,
+              "other": 0.53963111
+            },
+            "without_induction": {
+              "n": 16,
+              "runs": 4,
+              "estimate": -0.050203358,
+              "interval": [
+                -0.222014212,
+                0.086142236
+              ],
+              "own": 0.594340254,
+              "other": 0.644543612
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 106,
+              "runs": 10,
+              "estimate": -0.019257335,
+              "interval": [
+                -0.071843427,
+                0.039240417
+              ],
+              "own": 0.06987527,
+              "other": 0.089132606
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 48,
+              "runs": 10,
+              "estimate": -0.070382133,
+              "interval": [
+                -0.146293726,
+                0.00854968
+              ],
+              "own": 0.004745615,
+              "other": 0.075127748
+            },
+            "without_induction": {
+              "n": 58,
+              "runs": 10,
+              "estimate": 0.023052842,
+              "interval": [
+                -0.047466586,
+                0.106434012
+              ],
+              "own": 0.123775674,
+              "other": 0.100722833
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 62,
+              "runs": 14,
+              "estimate": -0.060128586,
+              "interval": [
+                -0.143756412,
+                0.023084837
+              ],
+              "own": 0.119887018,
+              "other": 0.180015604
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 62,
+              "runs": 14,
+              "estimate": -0.060128586,
+              "interval": [
+                -0.143756412,
+                0.023084837
+              ],
+              "own": 0.119887018,
+              "other": 0.180015604
+            },
+            "head_by_side": {
+              "target": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              },
+              "source": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 74,
+              "runs": 14,
+              "estimate": 0.007213663,
+              "interval": [
+                -0.059425518,
+                0.078937644
+              ],
+              "own": 0.225519367,
+              "other": 0.218305704
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 74,
+              "runs": 14,
+              "estimate": 0.007213663,
+              "interval": [
+                -0.059425518,
+                0.078937644
+              ],
+              "own": 0.225519367,
+              "other": 0.218305704
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "source": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "both": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          }
+        }
+      },
+      "fresh": {
+        "all": {
+          "n": 136,
+          "runs": 14,
+          "estimate": -0.011364009,
+          "interval": [
+            -0.059049148,
+            0.037312612
+          ],
+          "own": 0.163240599,
+          "other": 0.174604608
+        },
+        "mlp": {
+          "n": 136,
+          "runs": 14,
+          "estimate": -0.011364009,
+          "interval": [
+            -0.059049148,
+            0.037312612
+          ],
+          "own": 0.163240599,
+          "other": 0.174604608
+        },
+        "head": {
+          "n": 0,
+          "runs": 0,
+          "estimate": null,
+          "interval": null
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 30,
+              "runs": 4,
+              "estimate": -0.035833734,
+              "interval": [
+                -0.119436477,
+                0.058111067
+              ],
+              "own": 0.453282497,
+              "other": 0.489116231
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 14,
+              "runs": 4,
+              "estimate": 0.042918991,
+              "interval": [
+                -0.058619018,
+                0.198232424
+              ],
+              "own": 0.398075615,
+              "other": 0.355156624
+            },
+            "without_induction": {
+              "n": 16,
+              "runs": 4,
+              "estimate": -0.104742368,
+              "interval": [
+                -0.317979541,
+                0.068836029
+              ],
+              "own": 0.501588519,
+              "other": 0.606330887
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 106,
+              "runs": 10,
+              "estimate": -0.004438615,
+              "interval": [
+                -0.060162866,
+                0.054625561
+              ],
+              "own": 0.081153269,
+              "other": 0.085591884
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 48,
+              "runs": 10,
+              "estimate": -0.058421537,
+              "interval": [
+                -0.143973982,
+                0.02297754
+              ],
+              "own": 0.01765642,
+              "other": 0.076077957
+            },
+            "without_induction": {
+              "n": 58,
+              "runs": 10,
+              "estimate": 0.040236906,
+              "interval": [
+                -0.027727656,
+                0.12175212
+              ],
+              "own": 0.133702386,
+              "other": 0.09346548
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 62,
+              "runs": 14,
+              "estimate": -0.035538192,
+              "interval": [
+                -0.105229935,
+                0.032378008
+              ],
+              "own": 0.103557528,
+              "other": 0.13909572
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 62,
+              "runs": 14,
+              "estimate": -0.035538192,
+              "interval": [
+                -0.105229935,
+                0.032378008
+              ],
+              "own": 0.103557528,
+              "other": 0.13909572
+            },
+            "head_by_side": {
+              "target": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              },
+              "source": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 74,
+              "runs": 14,
+              "estimate": 0.008890036,
+              "interval": [
+                -0.062315239,
+                0.082656775
+              ],
+              "own": 0.213245334,
+              "other": 0.204355297
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 74,
+              "runs": 14,
+              "estimate": 0.008890036,
+              "interval": [
+                -0.062315239,
+                0.082656775
+              ],
+              "own": 0.213245334,
+              "other": 0.204355297
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "source": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "both": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          }
+        }
+      }
+    },
+    "support": {
+      "five": {
+        "head": {
+          "bottom_only": 72,
+          "both_rules": 118
+        },
+        "mlp": {
+          "bottom_only": 36,
+          "both_rules": 92
+        }
+      },
+      "four": {
+        "head": {
+          "bottom_only": 54,
+          "both_rules": 84
+        },
+        "mlp": {
+          "bottom_only": 24,
+          "both_rules": 40
+        }
+      },
+      "fresh": {
+        "head": {
+          "bottom_only": 54,
+          "both_rules": 84
+        },
+        "mlp": {
+          "bottom_only": 24,
+          "both_rules": 40
+        }
+      }
+    },
+    "earlier_rule": {
+      "five": {
+        "all": {
+          "n": 302,
+          "runs": 20,
+          "estimate": 0.10656365,
+          "interval": [
+            0.044098689,
+            0.16639768
+          ],
+          "own": 0.476178061,
+          "other": 0.369614412
+        },
+        "mlp": {
+          "n": 140,
+          "runs": 14,
+          "estimate": -0.022795146,
+          "interval": [
+            -0.084341039,
+            0.03159122
+          ],
+          "own": 0.254059706,
+          "other": 0.276854852
+        },
+        "head": {
+          "n": 162,
+          "runs": 18,
+          "estimate": 0.218355202,
+          "interval": [
+            0.13219234,
+            0.308623411
+          ],
+          "own": 0.668132196,
+          "other": 0.449776994
+        }
+      },
+      "four": {
+        "all": {
+          "n": 192,
+          "runs": 20,
+          "estimate": 0.137270679,
+          "interval": [
+            0.058707037,
+            0.215327528
+          ],
+          "own": 0.53373875,
+          "other": 0.396468071
+        },
+        "mlp": {
+          "n": 72,
+          "runs": 13,
+          "estimate": -0.006066099,
+          "interval": [
+            -0.088801909,
+            0.084421582
+          ],
+          "own": 0.263416876,
+          "other": 0.269482975
+        },
+        "head": {
+          "n": 120,
+          "runs": 18,
+          "estimate": 0.223272745,
+          "interval": [
+            0.128569558,
+            0.323722331
+          ],
+          "own": 0.695931874,
+          "other": 0.472659129
+        }
+      },
+      "fresh": {
+        "all": {
+          "n": 192,
+          "runs": 20,
+          "estimate": 0.122390004,
+          "interval": [
+            0.043984976,
+            0.203532146
+          ],
+          "own": 0.374865651,
+          "other": 0.252475647
+        },
+        "mlp": {
+          "n": 72,
+          "runs": 13,
+          "estimate": 0.000509071,
+          "interval": [
+            -0.079236054,
+            0.088554384
+          ],
+          "own": 0.264985801,
+          "other": 0.26447673
+        },
+        "head": {
+          "n": 120,
+          "runs": 18,
+          "estimate": 0.195518563,
+          "interval": [
+            0.096861082,
+            0.301445805
+          ],
+          "own": 0.440793561,
+          "other": 0.245274998
+        }
+      }
+    }
+  },
+  "full": {
+    "bottom": {
+      "five": {
+        "all": {
+          "n": 298,
+          "runs": 20,
+          "estimate": 0.11144065,
+          "interval": [
+            0.037939888,
+            0.182385893
+          ],
+          "own": 0.52435774,
+          "other": 0.41291709
+        },
+        "mlp": {
+          "n": 122,
+          "runs": 15,
+          "estimate": 0.026963489,
+          "interval": [
+            -0.029625124,
+            0.07841553
+          ],
+          "own": 0.441711477,
+          "other": 0.414747988
+        },
+        "head": {
+          "n": 176,
+          "runs": 17,
+          "estimate": 0.169998682,
+          "interval": [
+            0.070064558,
+            0.273624461
+          ],
+          "own": 0.581646626,
+          "other": 0.411647944
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 46,
+              "runs": 5,
+              "estimate": 0.087407206,
+              "interval": [
+                0.041283188,
+                0.143376759
+              ],
+              "own": 0.636034093,
+              "other": 0.548626886
+            },
+            "head": {
+              "n": 70,
+              "runs": 8,
+              "estimate": 0.288425026,
+              "interval": [
+                0.213182407,
+                0.375838732
+              ],
+              "own": 0.742292434,
+              "other": 0.453867408
+            },
+            "with_induction": {
+              "n": 64,
+              "runs": 8,
+              "estimate": 0.298583886,
+              "interval": [
+                0.214593761,
+                0.387677649
+              ],
+              "own": 0.678957764,
+              "other": 0.380373878
+            },
+            "without_induction": {
+              "n": 52,
+              "runs": 6,
+              "estimate": 0.098098358,
+              "interval": [
+                0.051614525,
+                0.152329497
+              ],
+              "own": 0.726245035,
+              "other": 0.628146676
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 68,
+              "runs": 9,
+              "estimate": -0.085619868,
+              "interval": [
+                -0.195926266,
+                -0.001192775
+              ],
+              "own": 0.22477257,
+              "other": 0.310392438
+            },
+            "head": {
+              "n": 106,
+              "runs": 9,
+              "estimate": 0.091792605,
+              "interval": [
+                -0.062398883,
+                0.253140647
+              ],
+              "own": 0.475559772,
+              "other": 0.383767166
+            },
+            "with_induction": {
+              "n": 72,
+              "runs": 9,
+              "estimate": 0.158982544,
+              "interval": [
+                -0.004900652,
+                0.324541499
+              ],
+              "own": 0.467944967,
+              "other": 0.308962423
+            },
+            "without_induction": {
+              "n": 102,
+              "runs": 9,
+              "estimate": -0.073910569,
+              "interval": [
+                -0.178212919,
+                0.021500944
+              ],
+              "own": 0.31374346,
+              "other": 0.387654029
+            }
+          },
+          "70m": {
+            "mlp": {
+              "n": 8,
+              "runs": 1,
+              "estimate": 0.636370646,
+              "interval": null,
+              "own": 1.168337142,
+              "other": 0.531966496
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 2,
+              "runs": 1,
+              "estimate": 1.26857565,
+              "interval": null,
+              "own": 2.288319573,
+              "other": 1.019743923
+            },
+            "without_induction": {
+              "n": 6,
+              "runs": 1,
+              "estimate": 0.425635645,
+              "interval": null,
+              "own": 0.795009665,
+              "other": 0.369374021
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 2,
+              "runs": 1,
+              "estimate": 1.26857565,
+              "interval": null,
+              "own": 2.288319573,
+              "other": 1.019743923
+            },
+            "head": {
+              "n": 136,
+              "runs": 17,
+              "estimate": 0.224677293,
+              "interval": [
+                0.127178072,
+                0.321271727
+              ],
+              "own": 0.567245107,
+              "other": 0.342567814
+            },
+            "all": {
+              "n": 138,
+              "runs": 18,
+              "estimate": 0.239806255,
+              "interval": [
+                0.143720065,
+                0.335000769
+              ],
+              "own": 0.592188215,
+              "other": 0.35238196
+            },
+            "head_by_side": {
+              "target": {
+                "n": 68,
+                "runs": 17,
+                "estimate": 0.156929852,
+                "interval": [
+                  -0.085387888,
+                  0.375048002
+                ],
+                "own": 0.578978325,
+                "other": 0.422048473
+              },
+              "source": {
+                "n": 68,
+                "runs": 17,
+                "estimate": 0.292424734,
+                "interval": [
+                  0.111444966,
+                  0.47373284
+                ],
+                "own": 0.555511889,
+                "other": 0.263087154
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 120,
+              "runs": 15,
+              "estimate": 0.006269953,
+              "interval": [
+                -0.052306049,
+                0.058249283
+              ],
+              "own": 0.410934675,
+              "other": 0.404664723
+            },
+            "head": {
+              "n": 40,
+              "runs": 6,
+              "estimate": -0.015908597,
+              "interval": [
+                -0.204265743,
+                0.138201795
+              ],
+              "own": 0.630611792,
+              "other": 0.646520389
+            },
+            "all": {
+              "n": 160,
+              "runs": 16,
+              "estimate": 0.000725315,
+              "interval": [
+                -0.067359985,
+                0.063522482
+              ],
+              "own": 0.465853955,
+              "other": 0.465128639
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 80,
+            "runs": 17,
+            "estimate": -0.012772693,
+            "interval": [
+              -0.185587659,
+              0.179382401
+            ],
+            "own": 0.533958524,
+            "other": 0.546731217
+          },
+          "source": {
+            "n": 80,
+            "runs": 17,
+            "estimate": 0.37167632,
+            "interval": [
+              0.204516683,
+              0.522225358
+            ],
+            "own": 0.628003799,
+            "other": 0.256327478
+          },
+          "both": {
+            "n": 16,
+            "runs": 6,
+            "estimate": 0.075467363,
+            "interval": [
+              -0.423749496,
+              0.357911787
+            ],
+            "own": 0.588301276,
+            "other": 0.512833913
+          }
+        }
+      },
+      "four": {
+        "all": {
+          "n": 190,
+          "runs": 20,
+          "estimate": 0.141739908,
+          "interval": [
+            0.051122108,
+            0.231806262
+          ],
+          "own": 0.588313677,
+          "other": 0.446573769
+        },
+        "mlp": {
+          "n": 62,
+          "runs": 14,
+          "estimate": 0.055286184,
+          "interval": [
+            -0.022006074,
+            0.130023306
+          ],
+          "own": 0.538582115,
+          "other": 0.483295932
+        },
+        "head": {
+          "n": 128,
+          "runs": 17,
+          "estimate": 0.183615931,
+          "interval": [
+            0.071591641,
+            0.299101192
+          ],
+          "own": 0.612402402,
+          "other": 0.428786471
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 26,
+              "runs": 5,
+              "estimate": 0.092788756,
+              "interval": [
+                -0.01594941,
+                0.201622109
+              ],
+              "own": 0.67523571,
+              "other": 0.582446954
+            },
+            "head": {
+              "n": 52,
+              "runs": 8,
+              "estimate": 0.290745225,
+              "interval": [
+                0.198829894,
+                0.390478018
+              ],
+              "own": 0.766670107,
+              "other": 0.475924883
+            },
+            "with_induction": {
+              "n": 48,
+              "runs": 8,
+              "estimate": 0.30419622,
+              "interval": [
+                0.20207287,
+                0.408213584
+              ],
+              "own": 0.709924873,
+              "other": 0.405728653
+            },
+            "without_induction": {
+              "n": 30,
+              "runs": 6,
+              "estimate": 0.097661359,
+              "interval": [
+                -0.000687814,
+                0.19050075
+              ],
+              "own": 0.778219338,
+              "other": 0.680557979
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 30,
+              "runs": 8,
+              "estimate": -0.112835245,
+              "interval": [
+                -0.280800437,
+                0.014638136
+              ],
+              "own": 0.280104878,
+              "other": 0.392940124
+            },
+            "head": {
+              "n": 76,
+              "runs": 9,
+              "estimate": 0.110316941,
+              "interval": [
+                -0.064153377,
+                0.295224934
+              ],
+              "own": 0.506850814,
+              "other": 0.396533873
+            },
+            "with_induction": {
+              "n": 54,
+              "runs": 9,
+              "estimate": 0.135655706,
+              "interval": [
+                -0.040308687,
+                0.319047241
+              ],
+              "own": 0.471682746,
+              "other": 0.33602704
+            },
+            "without_induction": {
+              "n": 52,
+              "runs": 9,
+              "estimate": -0.044738038,
+              "interval": [
+                -0.202207863,
+                0.113941675
+              ],
+              "own": 0.412556538,
+              "other": 0.457294576
+            }
+          },
+          "70m": {
+            "mlp": {
+              "n": 6,
+              "runs": 1,
+              "estimate": 0.733382183,
+              "interval": null,
+              "own": 1.238802724,
+              "other": 0.505420541
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 2,
+              "runs": 1,
+              "estimate": 1.26857565,
+              "interval": null,
+              "own": 2.288319573,
+              "other": 1.019743923
+            },
+            "without_induction": {
+              "n": 4,
+              "runs": 1,
+              "estimate": 0.465785449,
+              "interval": null,
+              "own": 0.7140443,
+              "other": 0.248258851
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 2,
+              "runs": 1,
+              "estimate": 1.26857565,
+              "interval": null,
+              "own": 2.288319573,
+              "other": 1.019743923
+            },
+            "head": {
+              "n": 102,
+              "runs": 17,
+              "estimate": 0.214968889,
+              "interval": [
+                0.110426083,
+                0.322669314
+              ],
+              "own": 0.583796688,
+              "other": 0.368827799
+            },
+            "all": {
+              "n": 104,
+              "runs": 18,
+              "estimate": 0.235230557,
+              "interval": [
+                0.13269819,
+                0.34085982
+              ],
+              "own": 0.616575974,
+              "other": 0.381345417
+            },
+            "head_by_side": {
+              "target": {
+                "n": 51,
+                "runs": 17,
+                "estimate": 0.177262215,
+                "interval": [
+                  -0.057282374,
+                  0.388400166
+                ],
+                "own": 0.581951222,
+                "other": 0.404689007
+              },
+              "source": {
+                "n": 51,
+                "runs": 17,
+                "estimate": 0.252675563,
+                "interval": [
+                  0.041342912,
+                  0.46576173
+                ],
+                "own": 0.585642154,
+                "other": 0.332966591
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 60,
+              "runs": 14,
+              "estimate": 0.014843202,
+              "interval": [
+                -0.066090121,
+                0.090549473
+              ],
+              "own": 0.480257534,
+              "other": 0.465414332
+            },
+            "head": {
+              "n": 26,
+              "runs": 6,
+              "estimate": 0.060615866,
+              "interval": [
+                -0.168574437,
+                0.257064697
+              ],
+              "own": 0.724624819,
+              "other": 0.664008953
+            },
+            "all": {
+              "n": 86,
+              "runs": 16,
+              "estimate": 0.028681449,
+              "interval": [
+                -0.06912001,
+                0.130711235
+              ],
+              "own": 0.554136015,
+              "other": 0.525454566
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 56,
+            "runs": 17,
+            "estimate": 0.048311672,
+            "interval": [
+              -0.119511827,
+              0.227271658
+            ],
+            "own": 0.565096253,
+            "other": 0.516784581
+          },
+          "source": {
+            "n": 56,
+            "runs": 17,
+            "estimate": 0.349819781,
+            "interval": [
+              0.131578657,
+              0.550880506
+            ],
+            "own": 0.666594587,
+            "other": 0.316774806
+          },
+          "both": {
+            "n": 16,
+            "runs": 6,
+            "estimate": 0.075467363,
+            "interval": [
+              -0.423749496,
+              0.357911787
+            ],
+            "own": 0.588301276,
+            "other": 0.512833913
+          }
+        }
+      },
+      "fresh": {
+        "all": {
+          "n": 190,
+          "runs": 20,
+          "estimate": 0.126946948,
+          "interval": [
+            0.039566374,
+            0.214064456
+          ],
+          "own": 0.526397614,
+          "other": 0.399450666
+        },
+        "mlp": {
+          "n": 62,
+          "runs": 14,
+          "estimate": 0.031257728,
+          "interval": [
+            -0.052039034,
+            0.111632915
+          ],
+          "own": 0.503681658,
+          "other": 0.47242393
+        },
+        "head": {
+          "n": 128,
+          "runs": 17,
+          "estimate": 0.173296414,
+          "interval": [
+            0.064743126,
+            0.286251177
+          ],
+          "own": 0.537400655,
+          "other": 0.364104241
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 26,
+              "runs": 5,
+              "estimate": 0.09793956,
+              "interval": [
+                -0.04944699,
+                0.258261089
+              ],
+              "own": 0.67636957,
+              "other": 0.578430009
+            },
+            "head": {
+              "n": 52,
+              "runs": 8,
+              "estimate": 0.271013349,
+              "interval": [
+                0.172242765,
+                0.375619296
+              ],
+              "own": 0.595925111,
+              "other": 0.324911763
+            },
+            "with_induction": {
+              "n": 48,
+              "runs": 8,
+              "estimate": 0.288094873,
+              "interval": [
+                0.178793026,
+                0.395569152
+              ],
+              "own": 0.536157584,
+              "other": 0.24806271
+            },
+            "without_induction": {
+              "n": 30,
+              "runs": 6,
+              "estimate": 0.093685626,
+              "interval": [
+                -0.032486107,
+                0.228687853
+              ],
+              "own": 0.761271686,
+              "other": 0.66758606
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 30,
+              "runs": 8,
+              "estimate": -0.104184034,
+              "interval": [
+                -0.265889722,
+                0.019594962
+              ],
+              "own": 0.291288764,
+              "other": 0.395472798
+            },
+            "head": {
+              "n": 76,
+              "runs": 9,
+              "estimate": 0.106437459,
+              "interval": [
+                -0.058713437,
+                0.284218835
+              ],
+              "own": 0.497357606,
+              "other": 0.390920147
+            },
+            "with_induction": {
+              "n": 54,
+              "runs": 9,
+              "estimate": 0.131408057,
+              "interval": [
+                -0.035722283,
+                0.314152697
+              ],
+              "own": 0.462601218,
+              "other": 0.331193161
+            },
+            "without_induction": {
+              "n": 52,
+              "runs": 9,
+              "estimate": -0.041005946,
+              "interval": [
+                -0.18923832,
+                0.103471168
+              ],
+              "own": 0.414564908,
+              "other": 0.455570854
+            }
+          },
+          "70m": {
+            "mlp": {
+              "n": 6,
+              "runs": 1,
+              "estimate": 0.419511929,
+              "interval": null,
+              "own": 0.817331841,
+              "other": 0.397819913
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 2,
+              "runs": 1,
+              "estimate": 0.335217667,
+              "interval": null,
+              "own": 0.939524996,
+              "other": 0.604307329
+            },
+            "without_induction": {
+              "n": 4,
+              "runs": 1,
+              "estimate": 0.461659059,
+              "interval": null,
+              "own": 0.756235264,
+              "other": 0.294576205
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 2,
+              "runs": 1,
+              "estimate": 0.335217667,
+              "interval": null,
+              "own": 0.939524996,
+              "other": 0.604307329
+            },
+            "head": {
+              "n": 102,
+              "runs": 17,
+              "estimate": 0.205143029,
+              "interval": [
+                0.10212259,
+                0.312064886
+              ],
+              "own": 0.497215978,
+              "other": 0.292072949
+            },
+            "all": {
+              "n": 104,
+              "runs": 18,
+              "estimate": 0.207644465,
+              "interval": [
+                0.106605187,
+                0.312510131
+              ],
+              "own": 0.505721921,
+              "other": 0.298077456
+            },
+            "head_by_side": {
+              "target": {
+                "n": 51,
+                "runs": 17,
+                "estimate": 0.144986737,
+                "interval": [
+                  -0.069818994,
+                  0.336276349
+                ],
+                "own": 0.410979303,
+                "other": 0.265992565
+              },
+              "source": {
+                "n": 51,
+                "runs": 17,
+                "estimate": 0.265299321,
+                "interval": [
+                  0.055109808,
+                  0.473499158
+                ],
+                "own": 0.583452654,
+                "other": 0.318153333
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 60,
+              "runs": 14,
+              "estimate": 0.02112573,
+              "interval": [
+                -0.06525251,
+                0.103773471
+              ],
+              "own": 0.489153547,
+              "other": 0.468027817
+            },
+            "head": {
+              "n": 26,
+              "runs": 6,
+              "estimate": 0.048359692,
+              "interval": [
+                -0.170061301,
+                0.231200924
+              ],
+              "own": 0.695048233,
+              "other": 0.646688541
+            },
+            "all": {
+              "n": 86,
+              "runs": 16,
+              "estimate": 0.029359254,
+              "interval": [
+                -0.068002569,
+                0.12595945
+              ],
+              "own": 0.551400778,
+              "other": 0.522041524
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 56,
+            "runs": 17,
+            "estimate": 0.022454676,
+            "interval": [
+              -0.126555266,
+              0.183441311
+            ],
+            "own": 0.407621086,
+            "other": 0.38516641
+          },
+          "source": {
+            "n": 56,
+            "runs": 17,
+            "estimate": 0.36242022,
+            "interval": [
+              0.146884002,
+              0.560951319
+            ],
+            "own": 0.667325487,
+            "other": 0.304905267
+          },
+          "both": {
+            "n": 16,
+            "runs": 6,
+            "estimate": 0.039309176,
+            "interval": [
+              -0.407280759,
+              0.304136783
+            ],
+            "own": 0.536892237,
+            "other": 0.497583061
+          }
+        }
+      }
+    },
+    "half": {
+      "five": {
+        "all": {
+          "n": 212,
+          "runs": 14,
+          "estimate": -0.016011907,
+          "interval": [
+            -0.055466266,
+            0.027443109
+          ],
+          "own": 0.232980812,
+          "other": 0.248992719
+        },
+        "mlp": {
+          "n": 212,
+          "runs": 14,
+          "estimate": -0.016011907,
+          "interval": [
+            -0.055466266,
+            0.027443109
+          ],
+          "own": 0.232980812,
+          "other": 0.248992719
+        },
+        "head": {
+          "n": 0,
+          "runs": 0,
+          "estimate": null,
+          "interval": null
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 52,
+              "runs": 5,
+              "estimate": -0.021249631,
+              "interval": [
+                -0.112152066,
+                0.085051183
+              ],
+              "own": 0.586282261,
+              "other": 0.607531893
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 18,
+              "runs": 5,
+              "estimate": -0.059264979,
+              "interval": [
+                -0.277816527,
+                0.188372413
+              ],
+              "own": 0.469949394,
+              "other": 0.529214372
+            },
+            "without_induction": {
+              "n": 34,
+              "runs": 5,
+              "estimate": -0.001123859,
+              "interval": [
+                -0.102393337,
+                0.09981115
+              ],
+              "own": 0.64787025,
+              "other": 0.648994109
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 160,
+              "runs": 9,
+              "estimate": -0.014309646,
+              "interval": [
+                -0.056567185,
+                0.032918321
+              ],
+              "own": 0.118157841,
+              "other": 0.132467487
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 58,
+              "runs": 9,
+              "estimate": -0.052398846,
+              "interval": [
+                -0.111271929,
+                0.013141072
+              ],
+              "own": 0.052450936,
+              "other": 0.104849782
+            },
+            "without_induction": {
+              "n": 102,
+              "runs": 9,
+              "estimate": 0.007348918,
+              "interval": [
+                -0.052853041,
+                0.080324462
+              ],
+              "own": 0.155520591,
+              "other": 0.148171672
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 76,
+              "runs": 14,
+              "estimate": -0.054025035,
+              "interval": [
+                -0.120706376,
+                0.016273899
+              ],
+              "own": 0.151332149,
+              "other": 0.205357185
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 76,
+              "runs": 14,
+              "estimate": -0.054025035,
+              "interval": [
+                -0.120706376,
+                0.016273899
+              ],
+              "own": 0.151332149,
+              "other": 0.205357185
+            },
+            "head_by_side": {
+              "target": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              },
+              "source": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 136,
+              "runs": 14,
+              "estimate": 0.005230724,
+              "interval": [
+                -0.048044419,
+                0.065201707
+              ],
+              "own": 0.278608006,
+              "other": 0.273377282
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 136,
+              "runs": 14,
+              "estimate": 0.005230724,
+              "interval": [
+                -0.048044419,
+                0.065201707
+              ],
+              "own": 0.278608006,
+              "other": 0.273377282
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "source": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "both": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          }
+        }
+      },
+      "four": {
+        "all": {
+          "n": 126,
+          "runs": 13,
+          "estimate": -0.03807563,
+          "interval": [
+            -0.080042387,
+            0.006201747
+          ],
+          "own": 0.191889001,
+          "other": 0.229964631
+        },
+        "mlp": {
+          "n": 126,
+          "runs": 13,
+          "estimate": -0.03807563,
+          "interval": [
+            -0.080042387,
+            0.006201747
+          ],
+          "own": 0.191889001,
+          "other": 0.229964631
+        },
+        "head": {
+          "n": 0,
+          "runs": 0,
+          "estimate": null,
+          "interval": null
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 30,
+              "runs": 4,
+              "estimate": -0.038429456,
+              "interval": [
+                -0.151412331,
+                0.070812305
+              ],
+              "own": 0.557154988,
+              "other": 0.595584445
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 14,
+              "runs": 4,
+              "estimate": -0.024973568,
+              "interval": [
+                -0.285723533,
+                0.299103199
+              ],
+              "own": 0.514657542,
+              "other": 0.53963111
+            },
+            "without_induction": {
+              "n": 16,
+              "runs": 4,
+              "estimate": -0.050203358,
+              "interval": [
+                -0.222014212,
+                0.086142236
+              ],
+              "own": 0.594340254,
+              "other": 0.644543612
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 96,
+              "runs": 9,
+              "estimate": -0.03796506,
+              "interval": [
+                -0.080565658,
+                0.0104258
+              ],
+              "own": 0.077743379,
+              "other": 0.115708439
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 44,
+              "runs": 9,
+              "estimate": -0.08306288,
+              "interval": [
+                -0.160816691,
+                -0.002697697
+              ],
+              "own": 0.00624163,
+              "other": 0.089304509
+            },
+            "without_induction": {
+              "n": 52,
+              "runs": 9,
+              "estimate": 0.000194634,
+              "interval": [
+                -0.06004693,
+                0.083949929
+              ],
+              "own": 0.13824486,
+              "other": 0.138050227
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 58,
+              "runs": 13,
+              "estimate": -0.069041322,
+              "interval": [
+                -0.157322323,
+                0.019678589
+              ],
+              "own": 0.128962712,
+              "other": 0.198004034
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 58,
+              "runs": 13,
+              "estimate": -0.069041322,
+              "interval": [
+                -0.157322323,
+                0.019678589
+              ],
+              "own": 0.128962712,
+              "other": 0.198004034
+            },
+            "head_by_side": {
+              "target": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              },
+              "source": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 68,
+              "runs": 13,
+              "estimate": -0.011663717,
+              "interval": [
+                -0.074098941,
+                0.058668341
+              ],
+              "own": 0.245561423,
+              "other": 0.257225141
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 68,
+              "runs": 13,
+              "estimate": -0.011663717,
+              "interval": [
+                -0.074098941,
+                0.058668341
+              ],
+              "own": 0.245561423,
+              "other": 0.257225141
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "source": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "both": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          }
+        }
+      },
+      "fresh": {
+        "all": {
+          "n": 126,
+          "runs": 13,
+          "estimate": -0.026899713,
+          "interval": [
+            -0.068831609,
+            0.014834739
+          ],
+          "own": 0.175542673,
+          "other": 0.202442386
+        },
+        "mlp": {
+          "n": 126,
+          "runs": 13,
+          "estimate": -0.026899713,
+          "interval": [
+            -0.068831609,
+            0.014834739
+          ],
+          "own": 0.175542673,
+          "other": 0.202442386
+        },
+        "head": {
+          "n": 0,
+          "runs": 0,
+          "estimate": null,
+          "interval": null
+        },
+        "by_stratum": {
+          "160m": {
+            "mlp": {
+              "n": 30,
+              "runs": 4,
+              "estimate": -0.035833734,
+              "interval": [
+                -0.119436477,
+                0.058111067
+              ],
+              "own": 0.453282497,
+              "other": 0.489116231
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 14,
+              "runs": 4,
+              "estimate": 0.042918991,
+              "interval": [
+                -0.058619018,
+                0.198232424
+              ],
+              "own": 0.398075615,
+              "other": 0.355156624
+            },
+            "without_induction": {
+              "n": 16,
+              "runs": 4,
+              "estimate": -0.104742368,
+              "interval": [
+                -0.317979541,
+                0.068836029
+              ],
+              "own": 0.501588519,
+              "other": 0.606330887
+            }
+          },
+          "410m": {
+            "mlp": {
+              "n": 96,
+              "runs": 9,
+              "estimate": -0.024107831,
+              "interval": [
+                -0.070312552,
+                0.022638077
+              ],
+              "own": 0.088748978,
+              "other": 0.112856809
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "with_induction": {
+              "n": 44,
+              "runs": 9,
+              "estimate": -0.071483465,
+              "interval": [
+                -0.159231839,
+                0.01158142
+              ],
+              "own": 0.01899912,
+              "other": 0.090482585
+            },
+            "without_induction": {
+              "n": 52,
+              "runs": 9,
+              "estimate": 0.015979243,
+              "interval": [
+                -0.038500989,
+                0.092727591
+              ],
+              "own": 0.147768088,
+              "other": 0.131788844
+            }
+          }
+        },
+        "induction": {
+          "with": {
+            "mlp": {
+              "n": 58,
+              "runs": 13,
+              "estimate": -0.043869079,
+              "interval": [
+                -0.114157881,
+                0.026926517
+              ],
+              "own": 0.110500343,
+              "other": 0.154369422
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 58,
+              "runs": 13,
+              "estimate": -0.043869079,
+              "interval": [
+                -0.114157881,
+                0.026926517
+              ],
+              "own": 0.110500343,
+              "other": 0.154369422
+            },
+            "head_by_side": {
+              "target": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              },
+              "source": {
+                "n": 0,
+                "runs": 0,
+                "estimate": null,
+                "interval": null
+              }
+            }
+          },
+          "without": {
+            "mlp": {
+              "n": 68,
+              "runs": 13,
+              "estimate": -0.012425842,
+              "interval": [
+                -0.07849094,
+                0.05772045
+              ],
+              "own": 0.231019954,
+              "other": 0.243445796
+            },
+            "head": {
+              "n": 0,
+              "runs": 0,
+              "estimate": null,
+              "interval": null
+            },
+            "all": {
+              "n": 68,
+              "runs": 13,
+              "estimate": -0.012425842,
+              "interval": [
+                -0.07849094,
+                0.05772045
+              ],
+              "own": 0.231019954,
+              "other": 0.243445796
+            }
+          }
+        },
+        "side": {
+          "target": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "source": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          },
+          "both": {
+            "n": 0,
+            "runs": 0,
+            "estimate": null,
+            "interval": null
+          }
+        }
+      }
+    },
+    "support": {
+      "five": {
+        "head": {
+          "bottom_only": 70,
+          "both_rules": 106
+        },
+        "mlp": {
+          "bottom_only": 36,
+          "both_rules": 86
+        }
+      },
+      "four": {
+        "head": {
+          "bottom_only": 52,
+          "both_rules": 76
+        },
+        "mlp": {
+          "bottom_only": 24,
+          "both_rules": 38
+        }
+      },
+      "fresh": {
+        "head": {
+          "bottom_only": 52,
+          "both_rules": 76
+        },
+        "mlp": {
+          "bottom_only": 24,
+          "both_rules": 38
+        }
+      }
+    },
+    "earlier_rule": {
+      "five": {
+        "all": {
+          "n": 282,
+          "runs": 19,
+          "estimate": 0.110166602,
+          "interval": [
+            0.044167985,
+            0.176141563
+          ],
+          "own": 0.500942403,
+          "other": 0.390775801
+        },
+        "mlp": {
+          "n": 128,
+          "runs": 13,
+          "estimate": -0.027672722,
+          "interval": [
+            -0.092752274,
+            0.030633396
+          ],
+          "own": 0.274327372,
+          "other": 0.302000094
+        },
+        "head": {
+          "n": 154,
+          "runs": 17,
+          "estimate": 0.224734353,
+          "interval": [
+            0.133475937,
+            0.316801181
+          ],
+          "own": 0.689297754,
+          "other": 0.464563401
+        }
+      },
+      "four": {
+        "all": {
+          "n": 180,
+          "runs": 19,
+          "estimate": 0.142705196,
+          "interval": [
+            0.058389862,
+            0.230354152
+          ],
+          "own": 0.560504671,
+          "other": 0.417799475
+        },
+        "mlp": {
+          "n": 66,
+          "runs": 12,
+          "estimate": -0.008231428,
+          "interval": [
+            -0.096851352,
+            0.093530245
+          ],
+          "own": 0.288510234,
+          "other": 0.296741662
+        },
+        "head": {
+          "n": 114,
+          "runs": 17,
+          "estimate": 0.230089557,
+          "interval": [
+            0.129820726,
+            0.334547804
+          ],
+          "own": 0.717975134,
+          "other": 0.487885577
+        }
+      },
+      "fresh": {
+        "all": {
+          "n": 180,
+          "runs": 19,
+          "estimate": 0.129493638,
+          "interval": [
+            0.044731331,
+            0.218321849
+          ],
+          "own": 0.39398452,
+          "other": 0.264490882
+        },
+        "mlp": {
+          "n": 66,
+          "runs": 12,
+          "estimate": 0.000852704,
+          "interval": [
+            -0.085825831,
+            0.099184972
+          ],
+          "own": 0.294033487,
+          "other": 0.293180783
+        },
+        "head": {
+          "n": 114,
+          "runs": 17,
+          "estimate": 0.203969968,
+          "interval": [
+            0.100094536,
+            0.3131367
+          ],
+          "own": 0.451850907,
+          "other": 0.247880939
+        }
+      }
+    }
+  }
+}

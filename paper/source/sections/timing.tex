@@ -1,0 +1,72 @@
+\section{How do the two scores change during training?}
+\label{sec:timing-result}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/timing.pdf}\par\smallskip
+\includegraphics[width=\linewidth]{figures/timing_sizes.pdf}
+\caption{\textbf{Rank falls before the scores rise, across all runs (top) and within each model size (bottom).} We scale each curve to $[0,1]$ before taking the median and interquartile range at each step. Table~\ref{tab:matched-points} counts the trajectories in which the start, middle and end of the rank's fall come before those of the score's rise.}
+\label{fig:timing-main}
+\end{figure}
+
+\subsection{Does the Internal Score change before the Behavioral Score?}
+\label{sec:checkpoint-result}
+
+In nearly every trajectory the rank falls before the score rises (Figure~\ref{fig:timing-main}). We compare the two curves at three matching points. Rank leads at the start in \MatchedStart{} of \MainTrajectories{} trajectories and at the middle in \MatchedMiddle{}. It reaches its lowest value before the score reaches its highest in \MatchedEnd{} (Table~\ref{tab:matched-points}).
+
+The five ranks fall at similar times. Within a run, the latest start is a median \SpreadRankStart{} times as many steps into training as the earliest for rank, versus \SpreadScoreStart{} for scores (Table~\ref{tab:task-spread}). When we substitute another task's rank, it still leads at the three points in \MatchedOtherStart{}, \MatchedOtherMiddle{} and \MatchedOtherEnd{} of \MatchedOtherN{} comparisons within complete runs (Appendix~\ref{app:events}). The early lead tells us little about which task will improve.
+
+Median score midpoints range from step \MidpointMedianLow{} for Induction to \MidpointMedianHigh{} for IOI. On the four tasks other than Induction, at least nine tenths of the score's rise comes after Bottom in \AfterBottomMost{} of \AfterBottomOthers{} trajectories. For Induction the median share is only \AfterBottomInduction\%. Its rank reaches Bottom at step \GapHigh{} in \BottomInductionThousand{} of \TimingNInduction{} trajectories, usually at the end of its midpoint interval (Appendix~\ref{app:events}).
+
+\subsection{Why does the Internal Score fall early on every task?}
+\label{sec:scale-result}
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=\linewidth]{figures/early_fall.pdf}
+\caption{\textbf{The effects of a few early MLPs grow on every task and at every model size.} Mean share of the squared column norms in four groups of components. We group the MLPs by the first, middle and last thirds of the layers and pool the attention heads.}
+\label{fig:early-fall}
+\end{figure}
+
+\begin{figure}[!tb]
+\centering
+\includegraphics[width=\linewidth]{figures/omission.pdf}
+\caption{\textbf{Without the early MLPs the rank falls less at every model size.} Median rank relative to its initial mean, recomputed after leaving out one group of columns. Every group has as many columns as the early MLPs.}
+\label{fig:omission}
+\end{figure}
+
+The MLPs in the first third of layers account for a median \NormShareStart\% of the squared column norms at initialization and \NormShareDrop\% at step 64. Their share grows on every task and at every model size (Figure~\ref{fig:early-fall}).
+
+Without these MLPs, the median rank decline at step 64 shrinks from \MedianAtSixtyFour\% to \OmitEarlyAtSixtyFour\%, and the 10\% drop comes later in 96 of \MainTrajectories{} trajectories. The decline shrinks at every model size and least at 70M, whereas leaving out the middle MLPs, the late MLPs or the same number of attention heads changes little (Figure~\ref{fig:omission}, Appendix~\ref{app:early-fall}).
+
+The decline depends more on the size of the effects than on their pattern across prompts. With directions fixed at initialization, changes in norms alone lower rank by a median \SplitNormsFall\% at step 64. With norms fixed, changes in direction lower it by \SplitDirectionsFall\% (Table~\ref{tab:norm-split}).
+
+These MLPs are far from finished when the rank falls. At step 128 their weights have covered \EarlyWay\% of the distance from initial to final values, and copied into the final model of the same run they retain almost none of its score (Appendix~\ref{app:early}). In these steps the model learns to predict tokens without context. Loss on this test is lowest at step 128 or 256 in \NoContextRuns{} of \EarlyRuns{} runs, so the early fall coincides with learning token frequencies~\cite{belrose2024statistics}. We have not tested whether one causes the other.
+
+\subsection{What changes inside the model when a task improves?}
+\label{sec:coincidence-result}
+
+\begin{figure}[!htbp]
+\begin{minipage}[c]{0.524\linewidth}
+\includegraphics[width=\linewidth]{figures/midpoint.pdf}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.44\linewidth}
+\caption{\textbf{At the behavioral midpoint, the task's own rank falls and other ranks mostly rise.} Mean change in each task's rank (columns) during each task's midpoint interval (rows) over \SwapRuns{} complete runs, as a percentage of the rank's range. Blue indicates a fall. The diagonal gives each task's own change (Table~\ref{tab:rank-matrix}).}
+\label{fig:midpoint}
+\end{minipage}
+\end{figure}
+
+When a score crosses its midpoint, the task's own rank falls on average while the ranks of the other four tasks rise. We measure the change of all five ranks over the checkpoint interval in which a task's score first reaches its midpoint, each as a percentage of its own range.
+
+Averaged over the five tasks and the \SwapRuns{} complete runs, the own rank falls by \CoOwn\% of its range (95\% interval \CoOwnLow--\CoOwnHigh\%), and the other ranks rise by \CoOther\% (\CoOtherLow--\CoOtherHigh\%). The own rank falls in \CoFalls{} of \CoTargets{} cases. It falls on average for every task, by \CoOwnSmallest\% of its range for Factual and by up to \CoOwnLargest\% for Induction (the diagonal of Figure~\ref{fig:midpoint}), and the mean change is positive in \CoOthersRising{} of the \CoOthersCells{} cells off the diagonal. The fall is confined to this interval. In the two intervals before it and in the one after it, the own rank rises on average (Table~\ref{tab:rank-lags}).
+
+Two limits apply (Appendix~\ref{app:coincidence}). The first is column scale. With unit-norm columns the difference between own and other ranks remains for Induction (\UnitInduction{} points) and Factual (\UnitFactual{}), vanishes for IOI and Docstring and reverses for SVA. The second is the order in time. The score chooses the interval and enters every cell of the effect matrix, and the public checkpoints cannot show which change begins first. We therefore read the fall as a change that accompanies the rise of a score, most clearly for Induction, and not as one that precedes it.
+
+\subsection{How do rank and task performance evolve later in training?}
+\label{sec:later-result}
+
+\textbf{Rank rebound.} Rank rises after Bottom in \RiseRising{} of \MainTrajectories{} trajectories as the effects spread beyond early MLPs. Column norms account for a median \RiseShare\% of the rebound (Table~\ref{tab:rebound}). The early MLPs' median share of squared norms falls from \NormShareLate\% at step 512 to \NormShareSpread\% at step 2{,}000. The heads' share grows from \HeadShareEarly\% at step 256 to \HeadShareTwoThousand\% at step 2{,}000 (Figure~\ref{fig:early-fall}). On Factual it never exceeds \HeadShareFactual\%.
+
+\textbf{Behavioral decline.} Scores peak before the final checkpoint in \AfterTopLater{} of \MainTrajectories{} trajectories (Figure~\ref{fig:timing-main}). All but one of the remaining \AfterTopNone{} trajectories are for Factual. Among trajectories with a later checkpoint, the median decline from Top to the end, as a share of the rise from baseline to Top, is \AfterTopFallSmall\% at 70M, \AfterTopFallMedium\% at 160M and \AfterTopFallLarge\% at 410M (Table~\ref{tab:after-top}).
+
+\textbf{Changes in head contributions.} We follow the head with the largest column norm at Top. Replacing it lowers the score less at the end in \AfterTopHeadSmaller{} of \AfterTopLater{} trajectories. Other components more often offset this loss in larger models. With that head replaced, the score declines in \AfterTopSmallLower{} of \AfterTopSmallN{} trajectories at 70M, \AfterTopMediumLower{} of \AfterTopMediumN{} at 160M and \AfterTopLargeLower{} of \AfterTopLargeN{} at 410M. The same holds from a step fixed in advance. From step 10{,}000 to the end, the effect of the head that leads at that step shrinks in \FixedHeadSmaller{} of \MainTrajectories{} trajectories. This comparison describes how contributions change but leaves the cause of the decline open (Appendix~\ref{app:after-top}).

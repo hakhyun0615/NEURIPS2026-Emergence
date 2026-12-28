@@ -1,0 +1,18 @@
+\section{Discussion}
+\label{sec:limitations}
+
+\paragraph{What comparing tasks reveals.}
+In Pythia, rank falls early even for tasks whose scores take thousands more steps to rise. It does so within the same early steps on every task, as the effects of a few early MLPs grow. Comparing all five ranks over the interval in which one score crosses its midpoint reveals a particularly large difference for Induction. Both observations fit a model in which a shared change helps several tasks and a later change matters more to one of them. Whether any task requires the early change remains open.
+
+\paragraph{Where to look for a mechanism.}
+For $A\ B\ \ldots\ A$, the strongest evidence comes from the interval in which the model improves at predicting $B$. Induction's rank drops sharply even after rescaling, consistent with the timing of induction head formation~\cite{olsson2022incontext}. Heads enter the selections of other tasks around the same time, often well before those scores rise, and they lie in different layers for different tasks (Sections~\ref{sec:heads-result} and~\ref{sec:layers-result}). The rank of the head columns alone shows no consistent lead (Appendix~\ref{app:coincidence}). To establish what a head computes requires a further test. In two runs at 160M and 410M, changing the repeated cue identifies different heads from those selected by their score effects (Appendix~\ref{app:cue}). For selections from step 1{,}000 on, the components unique to a task matter more on average to its final score than those unique to another task (Section~\ref{sec:own-result}). We have not tested what these components compute.
+
+\paragraph{Limitations.}
+All models belong to one family, Pythia, and have 70M to 410M parameters. Each of five templated tasks uses 100 prompts, with only 16 distinct prompts for Factual. The midpoint measures a first crossing that can be transient. In \NegativeFinal{} of \MainTrajectories{} trajectories even the final score is negative. A whole MLP and a single head each count as one unit despite their different sizes. Checkpoint intervals vary in length. At the rank landmarks, the component contrast comes mainly from pairs with one task and overlaps with component type and selection time. With selections at a common checkpoint, we measured it only in the final model and in the \SwapRuns{} complete runs. We did not intervene on training to test whether later gains require the shared early change. The intervals do not account for multiple comparisons.
+
+\paragraph{Broader impact.}
+Comparisons across tasks can show which checkpoints to inspect for a skill. An early internal change could be misread as a sign that one skill is about to appear, although all five tasks share it.
+
+\section{Conclusion}
+
+Following five tasks through the same training runs separates an early change that they share from changes that accompany progress on individual tasks. In Pythia the rank falls before the score rises in nearly every trajectory, within the same early steps on all five tasks, as the effects of a few early MLPs grow. When a score crosses its midpoint, the task's own rank falls more on average than the other four, most clearly for pattern completion. The tasks initially share early MLPs and later select heads in different layers. For selections from step 1{,}000 on, a task's final score depends more on average on its own unique components than on another task's. We see no clear advantage through step 512.

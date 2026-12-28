@@ -1,0 +1,228 @@
+\section{Matching points and the resolution of event times}
+\label{app:events}
+
+\paragraph{Locating the points.}
+For Start and Middle we interpolate linearly in log step, except between steps zero and one, where we interpolate in step. A condition that already holds at initialization gives a crossing at zero. Bottom and Top are the first checkpoints at which a curve takes its lowest or highest value. A constant rank curve or a score that never rises above its baseline would leave the points undefined. All points of both curves are defined for all \MainTrajectories{} primary trajectories.
+
+\begin{table}[htbp]
+\centering\small
+\input{tables/matched_points}
+\caption{\textbf{Rank leads at matching points of the two curves.} Start, Middle and End count the trajectories in which rank reaches the point first. Same counts, in this order, the trajectories in which both points lie in one checkpoint interval at the start and the middle and on one checkpoint at the end. Other curves gives the share of leads with the rank curves of the other tasks in complete runs.}
+\label{tab:matched-points}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\input{tables/point_times}
+\caption{\textbf{Median steps of the three points.} Medians over the trajectories of each task. Start and Middle are interpolated, and Bottom and Top are checkpoints.}
+\label{tab:point-times}
+\end{table}
+
+\paragraph{Where the points lie.}
+Tables~\ref{tab:matched-points} and~\ref{tab:point-times} give the lead counts and the median steps. Rank leads at all three points in \MatchedAll{} of \MainTrajectories{} trajectories. Outside Induction, Bottom lies at step 512 or earlier in \BottomEarly{} of \BottomOthers{} trajectories. For Induction it falls at step 1{,}000 in \BottomInductionThousand{} runs and at the final step in \BottomInductionFinal{}. Top depends on when training stops. The Factual score peaks at the final step in \TopFactualFinal{} of \TimingNFactual{} trajectories. The fraction of the rise after Bottom is the gain from Bottom to Top divided by the gain from baseline to Top.
+
+\paragraph{Sensitivity.}
+Lead counts change little with the baseline or interpolation scale (Table~\ref{tab:point-sensitivity}). The 25-point grid omits steps 1{,}000 through 9{,}000. On the full grid, the two starts lie in one checkpoint interval in \MatchedSameStart{} trajectories and the two middles in \MatchedSameMiddle{}, where interpolation determines their order. For Induction, the midpoint and Bottom lie in the interval from step \GapLow{} to \GapHigh{} in \BottomInductionSame{} of \TimingNInduction{} trajectories. The choice of spectral summary matters more, particularly at End. With the participation ratio we observe \ParticipationEnd{} leads and \ParticipationSame{} ties at End. Appendix~\ref{app:scale} examines column scale.
+
+\begin{table}[htbp]
+\centering\small
+\input{tables/point_sensitivity}
+\caption{\textbf{Lead counts under alternative choices for the same \MainTrajectories{} trajectories.} Each row changes one choice and keeps the others fixed. A dash marks a point that the choice does not affect.}
+\label{tab:point-sensitivity}
+\end{table}
+
+\paragraph{Dependence between trajectories.}
+All tasks of a run share a model. We resample the \MainRuns{} runs with replacement within model size and keep the tasks of each run together. The 95\% intervals for the share of leads are \ShareStart{} at the start, \ShareMiddle{} at the middle and \ShareEnd{} at the end. The \MatchedLag{} trajectories without a lead at the end are \LagMedium{} of \TimingNMedium{} at 160M, \LagSmall{} of \TimingNSmall{} at 70M and \LagLarge{} of \TimingNLarge{} at 410M.
+
+\paragraph{Spread across the tasks of a run.}
+Table~\ref{tab:task-spread} compares the spread across tasks within a run (Section~\ref{sec:controls}). The five ranks start falling closer together than the five scores start rising in every complete run, including with alternative definitions of Start. The difference narrows at Middle. At End the interval for the ratio of spreads includes one.
+
+\begin{table}[htbp]
+\centering\small
+\input{tables/task_spread}
+\caption{\textbf{The five tasks of a run lie closer together at the start of the rank's fall than at the start of the score's rise.} Rank and Score give the median over runs of the latest time among the five tasks divided by the earliest. Closer counts the runs with a smaller factor for the ranks. Ratio is the geometric mean of the score's factor over the rank's. Checkpoints gives the median number of distinct checkpoints at which the five ranks and the five scores first meet the condition. The row for all 30 runs uses the 33 shared checkpoints.}
+\label{tab:task-spread}
+\end{table}
+
+\subsection{How sensitive are lead counts to the choice of rank curve?}
+\label{app:swap}
+
+\paragraph{Rank curves of other tasks.}
+As a check on counting leads, we adapt the logic of probe controls and saliency checks~\cite{hewitt2019designing,adebayo2018sanity}. We keep every score curve and its points fixed and compare each with the rank curves of the other four tasks of the same run, in the \SwapRuns{} complete runs. A task's own rank curve leads at the start, middle and end in \SwapOwnStart{}, \SwapOwnMiddle{} and \SwapOwnEnd{} of \SwapTrajectories{} cases. The rank curve of another task leads in \MatchedOtherStart{}, \MatchedOtherMiddle{} and \MatchedOtherEnd{} of \MatchedOtherN{} comparisons (Table~\ref{tab:matched-points}). These lead counts therefore tell us little about which task a rank curve belongs to. The same holds on the 33 checkpoints shared by all 30 runs.
+
+\paragraph{Rank of head columns.}
+The same comparison applies to the lowest rank of the head columns alone (Appendix~\ref{app:coincidence}). In the \GroupRuns{} complete runs, a task's own head-only rank is lowest before the checkpoint of its midpoint in \HeadOwn{} of \HeadOwnN{} cases. Using each of the other four tasks' head-only ranks gives \HeadOther{} in \HeadOtherN{} comparisons.
+
+\paragraph{First attention head.}
+It also applies to the first checkpoint at which a task selects a head (Appendix~\ref{app:entry}). In the \EntryRuns{} complete runs at 160M and 410M, this checkpoint precedes the observed midpoint checkpoint for that task in \EntryOwn{} of \EntryOwnN{} cases. Comparing each fixed midpoint with the first head of each of the four other tasks in that run gives \EntryOther{} leads in \EntryOtherN{} comparisons. These counts concern the time of entry alone. Section~\ref{sec:parts-result} examines which heads enter and how replacing selected components affects performance.
+
+\subsection{After the highest score}
+\label{app:after-top}
+
+For trajectories with a checkpoint after Top, we track the head with the largest column norm at Top (Table~\ref{tab:after-top}). Subtracting the mean of this column from the score gives the score with the head replaced.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tables/after_top}
+\caption{\textbf{Scores and head effects after Top.} Medians over trajectories with a later checkpoint (Later). Fall is the median of $100(b_{\max}-b_{\mathrm{final}})/(b_{\max}-b_0)$, with $b_0$ the mean of the first three scores. A final score below $b_0$ gives a fall above 100\%, as in IOI at 70M (252\%). Head effects are drops in logits on replacing the head with largest column norm at Top.}
+\label{tab:after-top}
+\end{table}
+
+For SVA at 160M and 410M the head loses most of its effect while the score without it rises, so the fall lies in the head. For Induction at 70M and 160M the score without the head falls below zero, so much of the loss lies outside the head. Without the MLP with the largest column at Top, the model scores near zero or below it at both checkpoints on every task but Factual.
+
+Top marks the highest score on the full curve, so no later score can exceed it. We therefore repeat the comparison from step 10{,}000 to the final checkpoint for all \MainTrajectories{} trajectories. The effect of the head with the largest column at step 10{,}000 is smaller at the end in \FixedHeadSmaller{} trajectories, and the score without that head is higher at the end in \FixedWithoutHigher{}. The rest of the model thus keeps gaining over these steps on most tasks. Induction at the two smaller sizes is the exception. There the score without the head falls in \FixedInductionLost{} of \FixedInductionRuns{} runs, whereas at 410M it rises in \FixedInductionLarge{} of \FixedInductionLargeN{}. Replacing a head measures its effect in the given model and does not show what the other components compute.
+
+\section{The early fall and the influence of component scale}
+\label{app:early-fall}
+
+\paragraph{Dating the early fall.}
+The rank is below its initial mean in \BelowAtSixtyFour{} of \MainTrajectories{} trajectories at step 64 and in all of them at step 128, with median declines of \MedianAtSixtyFour\% and \MedianAtOneTwentyEight\%. Index checkpoints from zero and let $a=(u_0+u_1+u_2)/3$ for effective ranks $u_k$. We date the early fall by the first $k\geq4$ with $u_k\leq(1-\delta)a$. With $\delta=10\%$ this is the 10\% drop. It uses the level of the rank at the start of training, whereas the Start of Equation~\ref{eq:start} uses the size of the whole fall. We chose $\delta$ among preset drops of 10\%, 15\%, 20\%, 30\% and 40\% on the trajectories at 70M, by the number of trajectories in which the drop came after the rank first left its initial level and before the midpoint. Drops of 10\% and 15\% tied, and we kept the smaller at all three sizes. In the primary sample, the 10\% drop comes at step 16 in 12 trajectories, at step 32 in 71, at step 64 in 51 and at step 128 in 6. It precedes the score midpoint in \DropBefore{} of \MainTrajectories{} trajectories. Drops of 5\%, 8\% and 15\% give \DropFiveBefore{}, 137 and 137, and a drop of 20\% gives \DropTwentyBefore{}. In \AllEarlyRuns{} of the \SwapRuns{} complete runs, the drop has come on all five tasks before the first score reaches its midpoint.
+
+\paragraph{Column omissions.}
+We recompute effective rank at the eleven checkpoints through step 512 after omitting selected columns and locate the 10\% drop by the same rule. With all columns present, it has come by step 128 in every trajectory. Tables~\ref{tab:fall-parts} and~\ref{tab:fall-tasks} separate the trajectories in which it comes later from those in which it has not come by step 512. Both trajectories without a drop after the omission of the early MLPs belong to 70M Induction.
+
+The first and last thirds of the MLPs contain 2, 4 or 8 columns, depending on the model size. We compare each with the removal of all MLPs and with the removal of head columns from the same layers. For the heads we permute the heads independently in every layer and keep these permutations fixed across checkpoints and tasks within a run. At each position of the permutation we remove one head column per layer, in the same layers as the omitted MLPs, so that every head in those layers is removed once. We average the indicator of an unchanged drop over positions within each trajectory and sum over trajectories. Unchanged drops account for \LayerDropEarly{} of \MainTrajectories{} trajectories for the first third, \LayerDropLate{} for the last third and \LayerDropAll{} for all layers, against 42, 130 and 20 for the corresponding MLP omissions (Table~\ref{tab:fall-parts}). Of the 20 trajectories whose drop stays at its checkpoint without any MLP column, 16 belong to SVA. Removing columns changes the rank calculation and leaves the model outputs untouched.
+
+Figure~\ref{fig:omission} follows four omissions of equal size over all \MainCheckpoints{} checkpoints. Each curve is the median, within a model size, of the recomputed rank over its initial mean. For the heads we leave out one head in each layer of a third of the layers, with the same permutations, and average, so every head is left out once. At step 64 the median decline over all \MainTrajectories{} trajectories is \OmitEarlyAtSixtyFour\% without the early MLPs, \OmitMiddleAtSixtyFour\% without the middle MLPs, \OmitLateAtSixtyFour\% without the late MLPs and \OmitHeadsAtSixtyFour\% without the heads, against \MedianAtSixtyFour\% for the whole matrix. Without the early MLPs it is \OmitEarlySmall\%, \OmitEarlyMedium\% and \OmitEarlyLarge\% at 70M, 160M and 410M, against \WholeFallSmall\%, \WholeFallMedium\% and \WholeFallLarge\% (Table~\ref{tab:norm-split}). Figure~\ref{fig:early-fall} gives the mean shares of the squared column norms.
+
+\begin{table}[htbp]
+\centering\small
+\input{tables/drop_parts}
+\caption{\textbf{The 10\% drop after column omission.} Each row compares its checkpoint with that of the full matrix. Trajectories without a 10\% drop by step 512 form a separate category. The median uses observed drops.}
+\label{tab:fall-parts}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\input{tables/drop_tasks}
+\caption{\textbf{Omission of early MLPs by task and model size.} Absent means no 10\% drop by step 512. Medians use observed drops.}
+\label{tab:fall-tasks}
+\end{table}
+
+\FloatBarrier
+\subsection{Column scale and leading singular directions}
+\label{app:scale}
+
+For each effect matrix let $c_j$ be the Euclidean norm of column $j$ and $m$ the median positive column norm. The unit-norm diagnostic divides each nonzero column by $c_j$. The median-floor diagnostic divides by $\max(c_j,m)$, which limits the amplification of weak effects. One of the \MatrixCount{} available effect matrices has a zero column, which stays zero. We recompute the spectrum and the threshold of each trajectory after scaling and keep the behavioral measurements fixed. Both transformations change the statistic, and neither is an estimate of a noise-free rank.
+
+\begin{table}[htbp]
+\centering\small
+\input{tables/scale}
+\caption{\textbf{Scale sensitivity on identical observations.} The first two columns count the trajectories, of \MainTrajectories{}, with a 10\% drop by step 512 and by step 9{,}000. Peak drop is the median of each trajectory's largest fractional drop from its three-point baseline over steps 8 through 512. The last three columns count the leads at the start, middle and end.}
+\label{tab:scale}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\input{tables/scale_tasks}
+\caption{\textbf{The 10\% drop after rescaling, by task.} The first three columns of counts give the trajectories with a 10\% drop by step 512 with raw columns, unit-norm columns and the median floor. The last two give the counts by step 9{,}000.}
+\label{tab:scale-tasks}
+\end{table}
+
+\paragraph{Tasks and coverage.}
+All \MainTrajectories{} trajectories have matrices at all \MainCheckpoints{} checkpoints. Raw matrices reproduce the saved lead counts. Scaling changes lead counts much more at End than at Start (Table~\ref{tab:scale}). With unit columns no Induction or Factual trajectory shows the 10\% drop by step 512 (Table~\ref{tab:scale-tasks}). In \IndScaledTies{} Induction trajectories the two middles then lie in one checkpoint interval.
+
+\paragraph{Which columns dominate?}
+For the first right singular vector $v_1$, we sum $v_{1j}^2$ over the MLP columns in the first third of the layers. The median of this sum across trajectories is \RawLoading\% both at initialization and at step 64 before rescaling, so the direction is in place from the start. What changes is its weight. The leading singular value accounts for a median \TopEnergyStart\% of the total squared singular values at initialization and for \TopEnergyDrop\% at step 64 with raw columns, against 11.1\% at step 64 with unit columns. By model size, the raw share rises from 56\%, 44\% and 36\% at 70M, 160M and 410M to 73\%, 71\% and 73\%, and it is higher at step 64 than at initialization in \LeadingRises{} of \MainTrajectories{} trajectories. Across the eleven checkpoints through step 512, the correlation between the rank and this share within a trajectory has a median of \RankShareCorr{} and is below $-0.9$ in 100 trajectories. A large loading shows where a spectral direction is concentrated. It does not show what a component computes. When the two largest singular values are close, small perturbations can rotate the leading direction.
+
+\paragraph{Norms and directions.}
+Unit normalization also removes the differences between the column norms at initialization. To isolate the change of the norms, we write each effect matrix as $\mathbf P(t)=\mathbf U(t)\operatorname{diag}(c(t))$, where the columns of $\mathbf U(t)$ have unit norm and $c(t)$ holds the column norms. We compute the effective rank of $\mathbf U(0)\operatorname{diag}(c(t))$, which keeps the directions of initialization and takes the norms of checkpoint $t$, and of $\mathbf U(t)\operatorname{diag}(c(0))$, which does the reverse, for all \MainTrajectories{} trajectories on all \MainCheckpoints{} checkpoints (Table~\ref{tab:norm-split}). With the norms alone, the median decline is \SplitNormsFall\% at step 64 and \SplitNormsLater\% at step 128, against \MedianAtSixtyFour\% and \MedianAtOneTwentyEight\% in the data, and the 10\% drop comes by step 512 in every trajectory. With the directions alone, the declines are \SplitDirectionsFall\% and \SplitDirectionsLater\%, and the drop comes in \SplitDirectionsDrop{} trajectories, none of them for Induction.
+
+The two recomputed declines need not sum to the decline in the data, so we also split each change between consecutive checkpoints. Either the norms or the directions can be exchanged first, and we average the change that each exchange produces over the two orders. The two parts then sum to the change in rank. Summed from initialization to step 64, the norms lower the rank by a median \SplitNormsPart\% of its initial value and the directions by \SplitDirectionsPart\%. The norms lower it more than the directions in \SplitNormsLarger{} of \MainTrajectories{} trajectories through step 64 and in \SplitNormsLargerLater{} through step 128. The norms change because a few columns grow. The MLPs of the first third of the layers hold a median \NormShareStart\% of the squared column norms at initialization and \NormShareDrop\% at step 64. A column norm measures how strongly the scores of the 100 prompts respond when one component is replaced. The early fall thus reflects a growing dependence on a few components more than a change in the pattern of their effects across prompts.
+
+After its lowest value the rank rises again. The lowest value lies before the final checkpoint in \RiseRising{} of \MainTrajectories{} trajectories. From there to the final checkpoint the norms carry a median \RiseShare\% of the rise under the same split, and more than the directions in \RiseNormsLarger{} of these trajectories (Table~\ref{tab:rebound}). The norms carry most of the rise for every task at 70M and 160M. At 410M the directions carry more of it for Factual and Docstring.
+
+\begin{table}[htbp]
+\centering\small
+\input{tables/norm_split}
+\caption{\textbf{Column norms account for most of the early fall.} Median decline of the rank at step 64 in the data, with the norms of each checkpoint on the directions of initialization (Norms), and with the directions of each checkpoint and the norms of initialization (Directions). Drop counts the trajectories with a 10\% drop by step 512, which all trajectories show in the data. Norms larger counts those in which the norms lower the rank more than the directions through step 64.}
+\label{tab:norm-split}
+\end{table}
+
+\begin{table}[htbp]
+\centering\footnotesize
+\input{tables/rebound}
+\caption{\textbf{The rise of the rank after its lowest value, by task and model size.} Rising counts the trajectories whose lowest rank lies before the final checkpoint. For these, Total is the median rise of the rank from its lowest value to the final checkpoint, and Norms and Directions are the medians of its two parts. Norms larger counts the trajectories in which the norms raise the rank more than the directions.}
+\label{tab:rebound}
+\end{table}
+
+\FloatBarrier
+\subsection{What has formed by the time of the early drop}
+\label{app:early}
+
+The growth of the leading direction could mean that the early MLPs are finished early. We test this on all \EarlyRuns{} runs and all \MainCheckpoints{} checkpoints, with forward passes only (\EarlyChecks{} checkpoints, one public checkpoint has no weights). For the MLPs of the first third of the layers, each with the layer norm that feeds it, we measure three things at every step $t$. The first is the share of the way from the initial to the final weights, which is one minus the distance to the final weights divided by the distance between the initial and the final weights. The second is the linear CKA between the outputs of these MLPs on the task prompts at step $t$ and at the final step. The third is a transplant. We copy these MLPs from step $t$ into the final model of the same run and express each task score as a share of the final score, for the tasks that the final model solves with a score above one logit. As controls we transplant the MLPs of the last third of the layers or the attention blocks of the first third. We also record the next-token loss on $64\times128$ tokens of WikiText-103~\cite{merity2017pointer} with the full context, with the previous token as the only input and with no context, for which the input is the end-of-text token alone.
+
+\begin{table}[!htbp]
+\centering\small
+\input{tables/early_state}
+\caption{\textbf{The early MLPs are not finished when the rank falls.} Medians over \EarlyRuns{} runs. Way is the share of the way from the initial to the final weights of the early MLPs, and CKA compares their outputs with those of the final model. The next three columns give the share of its score that the final model keeps when it receives the named blocks from the step. The last three give the loss without context, with the previous token and with the full context.}
+\label{tab:early-state}
+\end{table}
+
+\paragraph{The early MLPs.}
+At step 128, by which the 10\% drop has come in every trajectory, the early MLPs have covered \EarlyWay\% of the way to their final weights, and their outputs are no closer to the final ones than at initialization (CKA \EarlyCkaTrough{} against \EarlyCkaStart{}, Table~\ref{tab:early-state}). In the median run the final model keeps none of its score with them. By task, the median share is at most \EarlyFactualKept{}, for Factual, which is also the only task of which some runs keep at least half (\EarlyFactualHalf{} of \EarlyFactualRuns{}). In \EarlyHalfLate{} of \EarlySolved{} solved cases, the first step from which all later transplants preserve at least half the score is 20{,}000 or later. The early attention blocks behave similarly, while late MLPs can come even from initialization at little cost to these scores.
+
+\paragraph{What the model has learned.}
+By step 128 the model predicts tokens more accurately without context. The loss without context falls from \NoContextStart{} to \NoContextLow{} and is lowest at step 128 or 256 in \NoContextRuns{} of the \EarlyRuns{} runs, after which it rises as the model comes to rely on context. The loss with the previous token alone reaches \PreviousAtLater{} by step 512, which is \PreviousShare\% of its fall over training. The loss with the full context is \ContextGapTrough{} below it at step 128 and \ContextGapEnd{} at the end. The early fall in rank coincides with learning token frequencies~\cite{belrose2024statistics}. This observation leaves open whether learning these frequencies explains the fall.
+
+\section{Rank change at the behavioral midpoint}
+\label{app:coincidence}
+
+\paragraph{Definition.}
+Let $t_0<\dots<t_K$ be the checkpoints of a trajectory and $k$ the first index at which the score meets the threshold of Eq.~\eqref{eq:half}. The interval of the behavioral midpoint is $(t_{k-1},t_k]$, and it contains the interpolated midpoint of every primary trajectory. For a rank curve $s$ we measure
+\begin{equation}
+\Delta(s)=\frac{s(t_k)-s(t_{k-1})}{s_{\max}-s_{\min}},
+\end{equation}
+the change over this interval as a fraction of the curve's range, so that a negative value means a fall. For a target task we compute $\Delta$ on its own rank curve and on the rank curves of the other four tasks of the same run, each divided by its own range, and average the four. All five curves use the same run, the same interval and the same checkpoints. The comparison needs all five tasks and therefore uses the \SwapRuns{} complete runs. Intervals resample runs within model size 10{,}000 times.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tables/rank_change}
+\caption{\textbf{Rank change in the interval of the behavioral midpoint, as a percentage of the rank range.} Own uses the target's rank curve and Others the mean over the other four tasks' curves in the same run and interval. The interval refers to the difference. Falls counts targets whose own rank falls, and Most those whose own rank falls more than each of the four others. The last three columns give the difference by model size (8, 10 and 6 runs).}
+\label{tab:rank-change}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\input{tables/rank_matrix}
+\caption{\textbf{Mean rank change of every task over the interval of each target's behavioral midpoint.} Rows give the task whose score crosses its midpoint and columns the task whose rank is measured, in the \SwapRuns{} complete runs. Bold marks the target's own rank. These are the values of Figure~\ref{fig:midpoint}.}
+\label{tab:rank-matrix}
+\end{table}
+
+\paragraph{Tasks and model sizes.}
+The difference between own and other curves is negative for every task and, pooled over tasks, at every model size (Table~\ref{tab:rank-change}). It ranges from \CoDiffSmallest{} points for IOI to \CoDiffLargest{} for Induction. During the interval, Induction's rank falls more than each of the other four ranks in \CoMostInduction{} of the \SwapRuns{} runs, against \CoMostLow{} to \CoMostHigh{} for the other targets. Table~\ref{tab:rank-matrix} gives the mean change of each of the five ranks. The target's own rank falls most in every row but that of Factual, during whose interval the rank of SVA falls more. The own-minus-others difference is also negative in each of the 15 combinations of task and size, with intervals that include zero for IOI at 70M and 410M and for Factual at 70M. At 70M the own rank of Induction falls by nearly its whole range while the ranks of the other tasks rise, so the difference exceeds 100 points.
+
+\paragraph{All trajectories.}
+The own rank change needs no second task and is defined for all \MainTrajectories{} primary trajectories. The rank falls by \CoOwnAll\% of its range on average, and it falls in \CoFallsAll{} trajectories. The interval holds the largest single drop of the whole curve in \CoLargestInduction{} of \TimingNInduction{} Induction trajectories and in \CoLargestOther{} of the other \CoOtherTrajectories{}.
+
+\paragraph{Where the intervals lie.}
+For Induction the interval runs from step 512 to 1{,}000 in 28 of \TimingNInduction{} trajectories. For SVA and Factual it runs from step 1{,}000 to 2{,}000 in 18 of \TimingNSVA{} and 25 of \TimingNFactual{} trajectories, and for Docstring it lies between steps 2{,}000 and 7{,}000 in 24 of \TimingNDocstring{}. The midpoints of IOI are spread from step 8 to step 50{,}000. Most of these intervals lie below step 10{,}000, where the grid contains every scheduled checkpoint.
+
+\paragraph{Neighboring intervals.}
+Table~\ref{tab:rank-lags} repeats the comparison for the two intervals before the interval of the behavioral midpoint and for the one after it, and gives the share of the score's rise that falls into each interval. Pooled over tasks, the own rank falls only in the midpoint interval, which also holds \CoRise\% of the rise. One interval earlier the pooled difference is $\LagPrevSigned{}$ points ($\LagPrevCI{}$), and one interval later the own rank rises slightly more than the others. The tasks differ. Docstring and Factual already show negative differences one interval earlier. Two intervals before the midpoint, Induction's own rank falls by 18\% of its range while its score has barely moved.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\input{tables/rank_lags}
+\caption{\textbf{Rank change in the intervals around the behavioral midpoint, as a percentage of the rank range.} Columns as in Table~\ref{tab:rank-change} for the \CoTargets{} targets of the \SwapRuns{} complete runs. Score rise is the change of the target's score over the interval as a percentage of its rise from baseline to peak.}
+\label{tab:rank-lags}
+\end{table}
+
+\paragraph{Unit-norm columns.}
+The scale diagnostic of Appendix~\ref{app:scale} can be applied to this comparison. We recompute both the raw and the unit-norm rank from the effect matrices and divide each change by the range of its curve (Table~\ref{tab:rank-scaled}). With unit-norm columns the pooled difference at the midpoint is $\UnitPooledSigned{}$ points ($\UnitPooledCI{}$), against $\RawPooledSigned{}$ with raw columns. The difference remains for Induction, whose own rank still falls by \UnitInductionOwn\% of its range, and for Factual, where it again comes from the rise of the other curves. It vanishes for IOI and for Docstring ($\UnitDocstringSigned{}$ points, $\UnitDocstringCI{}$) and reverses for SVA ($\UnitSvaSigned{}$). Two intervals before the midpoint, Induction's own rank no longer falls more than the other curves once the columns are rescaled ($\UnitEarlySigned{}$ points, $\UnitEarlyCI{}$). One interval before the midpoint, the difference for Induction is negative because the other curves rise while its own rank stays flat. In neither of the two earlier intervals does any task's own rank fall, and fall more than the others, with unit-norm columns.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tables/rank_scaled}
+\caption{\textbf{The comparison with unit-norm columns, as a percentage of the rank range.} Raw diff.\ and Unit diff.\ give own minus others for ranks from raw and from unit-norm columns on the same $N$ targets. Own and Others refer to unit-norm columns. The first six rows use the interval of the behavioral midpoint and the last two the intervals before it.}
+\label{tab:rank-scaled}
+\end{table}
+
+\paragraph{Head columns.}
+The early MLP columns dominate the whole matrix, so we repeat the comparison of times for the attention-head columns alone. The head columns hold a median \HeadShareEarly\% of the squared effects at step 256, \HeadShareThousand\% at step 1{,}000 and \HeadShareTwoThousand\% at step 2{,}000. Factual is the exception, with at most \HeadShareFactual\% from step 64 on. The rank of the head columns alone also falls by 10\% by step 512 in \HeadDrops{} of \MainTrajectories{} trajectories, so the early fall is not confined to the early MLPs. It is lowest only at step 1{,}000 or later in \HeadLowLate{} trajectories. The checkpoint of this lowest value has a rank correlation of \HeadAssociation{} with the checkpoint of the midpoint, against \AllAssociation{} for the lowest rank of the whole matrix. It lies at the checkpoint of the midpoint in \HeadSame{} trajectories, earlier in \HeadBefore{} and later in \HeadAfter{}.
+
+\paragraph{What the statistic does not show.}
+The statistic describes one checkpoint interval and depends on the spacing of the checkpoints, because a finer grid puts less of a change into one interval. It does not show whether the rank begins to fall before or after the score begins to rise within that interval.

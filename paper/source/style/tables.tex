@@ -1,0 +1,14 @@
+% Use muted blue rules and dark header text across all tables.
+\definecolor{PaperInk}{HTML}{263D4F}
+\definecolor{PaperRule}{HTML}{748591}
+\newcommand{\PaperHeaderCell}[1]{\textcolor{PaperInk}{\textbf{#1}}}
+\AtBeginEnvironment{table}{%
+  \small
+  \arrayrulecolor{PaperRule}%
+  \setlength{\heavyrulewidth}{0.6pt}%
+  \setlength{\lightrulewidth}{0.4pt}%
+  \renewcommand{\arraystretch}{1.08}%
+}
+
+% Table captions sit below the table body.
+\AtBeginDocument{\captionsetup[table]{position=bottom,skip=7pt}}

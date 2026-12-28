@@ -1,0 +1,171 @@
+\section{Component selection and paired interventions}
+\label{app:cross}
+
+\paragraph{Ordered task pairs.}
+The \SwapRuns{} complete runs comprise eight at 70M, ten at 160M and six at 410M. Each run supplies five targets and four alternative tasks per target. We call each ordered pair a direction. Reversing a pair changes the evaluation prompts, the activation means and the denominator. Only pairs with different selections yield a unique-component contrast. At 70M all tasks select the same set at the rank landmarks. We evaluate landmark selections only at later checkpoints. This excludes \EndPairs{} directions because Induction reaches Bottom at the final step in \EndTargets{} runs at 160M. The common-checkpoint comparison (Appendix~\ref{app:same-step}) includes selections from the final step itself.
+
+\paragraph{Uncertainty across runs.}
+We weight eligible directions equally, so runs can contribute different numbers of pairs. We draw 10{,}000 bootstrap samples of runs with replacement within each model size and keep the tasks, directions and checkpoints of a run together. We report the 2.5th and 97.5th percentiles (seed 20261223). The intervals condition on the prompts, the checkpoint grid and the choices of the analysis. We report extra digits for small interval bounds.
+
+\subsection{Selections at the two landmarks}
+\label{app:balanced}
+
+Bottom and Half use the same prompts, the same ranking by column norm and the same budgets. At Bottom, \BottomMlps{} of the \SelectedSlots{} selected components are whole MLPs, and the first MLP is in every selection. At Half, all \SelectedSlots{} are MLPs. Two tasks in the same run select identical sets in \SamePairs{} of \SwapOtherPairs{} ordered pairs at Bottom and in \HalfIdentical{} at Half. The selection that the same rule makes at initialization already contains \InitShared{} of the \SelectedSlots{} components selected at Bottom. Replaced at step 143{,}000, the two selections lower the score about equally. Among the \InitDiffer{} targets whose Bottom selection differs from the selection at initialization, Bottom gives the larger decrease in \InitLarger{}, and the mean paired difference is $\InitDelta{}$ (95\% interval $\InitDeltaCI{}$). The two landmarks select different checkpoints for \ReselectSteps{} of \SwapTrajectories{} targets and different sets for \ReselectChanged{}. In total, \ReselectParts{} of \SelectedSlots{} selected components differ. Both landmarks favor early layers. For each MLP we ask whether every task selects it in at least half of the runs at that size. At Bottom, the first MLP at 70M, the first two at 160M and the first six at 410M meet this criterion. At Half the counts are one, three and nine.
+
+At Bottom, \HeadsInduction{} of \BottomHeads{} heads belong to Induction. Of the \SwapTrajectories{} selections, \LateWithHeads{} contain a head, all at step 512 or later. Induction reaches Bottom at step 1{,}000 in \IndBottomThousand{} of the \SwapRuns{} runs. All \HeadSetsInduction{} of those selections at 160M and 410M include a head. In the two runs where Induction reaches Bottom at the final step, both selections consist entirely of MLPs.
+
+\subsection{Selections at every checkpoint}
+\label{app:entry}
+
+The two landmarks fall at different steps for different tasks, so a comparison of landmark selections mixes the task with the time of the selection. We therefore apply the same rule, the largest $\lfloor0.025N\rfloor$ column norms, to every effect matrix of the \MainTrajectories{} primary trajectories. The entry of heads is analyzed on the \EntryCheckpoints{} checkpoints through step 9{,}000, the period in which the heads enter, and the persistence of a selection on all \MainCheckpoints{} checkpoints. The rule reproduces each of the \EntryReproduced{} landmark selections of the complete runs that fall on these \EntryCheckpoints{} checkpoints. For each trajectory we record the first checkpoint at which the selection contains a head. We compare it with the checkpoint at which the score has reached its behavioral midpoint and with the share of its rise from the baseline to the peak that the score has covered by then (Table~\ref{tab:entry}).
+
+\begin{table}[htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tables/head_entry}
+\caption{\textbf{First checkpoint at which a selection contains an attention head.} The six columns after N count the primary trajectories by the step of their first head. The column 256 includes earlier steps, Later covers steps 3{,}000 to 9{,}000 and None means no head by step 9{,}000. Midpoint is the median checkpoint at which the score has reached its behavioral midpoint. Before counts the trajectories whose first head precedes that checkpoint, and Below 10\% those whose score has covered less than a tenth of its rise at the first head.}
+\label{tab:entry}
+\end{table}
+
+\paragraph{When heads enter.}
+At 160M and 410M no selection contains a head through step 128. A head enters in \EntryEntered{} of the \EntryLarger{} trajectories and first does so between steps \EntryFrom{} and \EntryTo{} in \EntryWindow{}. The \EntryNever{} trajectories without a head by step 9{,}000 are Factual at 160M. At 410M most selections contain a head from step 512 on and at 160M from step 2{,}000 on (Table~\ref{tab:entry-steps}). At 70M the budget is one component. It is an MLP in \EntrySmallMlp{} of the \EntrySmallSelections{} selections, and a head takes its place only for SVA, in \EntrySmallSva{} of \EntrySmallSvaN{} trajectories at some checkpoint from step 1{,}000 on.
+
+\paragraph{Entry and score.}
+Induction's first head comes at step 512 or 1{,}000 in \EntryInduction{} of \EntryInductionN{} trajectories at the two larger sizes, and its score reaches the midpoint at step 1{,}000 in \EntryInductionMid{}. At 160M the first head appears at the checkpoint of the midpoint in \EntryInductionMediumSame{} of \EntryInductionMediumN{} trajectories, when the score has already jumped. At 410M it appears one checkpoint earlier in \EntryInductionLargeBefore{} of \EntryInductionLargeN{}, while the score is still at its baseline. On other tasks heads often enter around this time, though scores usually reach their midpoints later (Table~\ref{tab:entry}). Across tasks at 160M and 410M, the first head precedes the checkpoint of the midpoint in \EntryBefore{} of the \EntryEntered{} trajectories, coincides with it in \EntrySame{} and follows it in \EntryAfter{}. The score has then covered less than a tenth of its rise in \EntryBelowTenth{} trajectories and less than half in \EntryBelowHalf{}.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\input{tables/head_steps}
+\caption{\textbf{Heads in the selections and overlap between tasks, by step.} The first three columns count the selections with a head among the 48, 50 and 42 primary trajectories of each size. The next three give the mean overlap of two tasks' selections in the complete runs (80, 100 and 60 pairs), where the overlap is the number of components in both selections divided by the number in either. The last two give how many of the heads selected in those runs are selected for one task only.}
+\label{tab:entry-steps}
+\end{table}
+
+\paragraph{Overlap between tasks.}
+At 160M, selections are identical for \OverlapMediumSame{} of \OverlapMediumPairs{} task pairs at step 512 and \OverlapMediumSameAfter{} at step 2{,}000. At 410M mean overlap keeps falling through step 4{,}000 (Table~\ref{tab:entry-steps}).
+
+\paragraph{Layers of the selected components.}
+We count the selected MLPs and heads by layer over the nine checkpoints from step 1{,}000 to 9{,}000, of which Figure~\ref{fig:selection} shows step 2{,}000. Layers are counted from one. The first MLP is in \LayerFirstMlp{} of the \LayerSelections{} selections at 160M and 410M, and the other selected MLPs also lie mostly in early layers for every task. The heads differ by task. At 160M the two layers with the most heads are layers \LayerPairInduction{} for Induction (\LayerShareInduction\% of its \LayerHeadsInduction{} selected heads), \LayerPairDocstring{} for Docstring (\LayerShareDocstring\% of \LayerHeadsDocstring{}), \LayerPairIOI{} for IOI (\LayerShareIOI\% of \LayerHeadsIOI{}) and \LayerPairSVA{} for SVA (\LayerShareSVA\% of \LayerHeadsSVA{}). In each of the \LayerRuns{} runs at 160M, the layer with most of the run's heads is layer 4 or 5 for Induction and layer 11 or 12 for SVA. At 410M the heads are spread over more layers. Induction's heads still lie in the first \LayerInductionDeepest{} of 24 layers, while SVA and IOI also select heads close to the last layer. A layer can be compared across training seeds, whereas the index of a head within its layer cannot.
+
+\paragraph{How long does a selection last?}
+The overlap with the final selection grows over most of training (Table~\ref{tab:turnover}). At step 100{,}000 the overlap is still \KeptMediumLast{} at 160M and \KeptLargeLast{} at 410M. Across tasks within a run, the final overlap is \OverlapSmallFinal{} at 70M, \OverlapMediumFinal{} at 160M and \OverlapLargeFinal{} at 410M, so the tasks of a 160M run share more components again late in training than at step 2{,}000. At the final checkpoint, \FinalHeadMedium{} of \FinalHeadMediumN{} selections at 160M and \FinalHeadLarge{} of \FinalHeadLargeN{} at 410M contain a head.
+
+\begin{table}[htbp]
+\centering\small
+\input{tables/turnover}
+\caption{\textbf{Overlap of a selection with the selection of the same trajectory at the final checkpoint.} The overlap is the number of components in both selections divided by the number in either, averaged over trajectories. Columns give the step of the earlier selection. The task rows pool 160M and 410M.}
+\label{tab:turnover}
+\end{table}
+
+\paragraph{What the count does not show.}
+Head entry depends on the selection budget and ignores heads below the cutoff. Even at baseline, large effects of opposite sign can give a large column norm. Appendix~\ref{app:same-step} tests the selected components in the final model.
+
+\section{The unique-component contrast by component type and task}
+\label{app:types}
+
+\paragraph{MLP pairs and head pairs.}
+Across \DiffPairs{} pairs at Bottom, the mean relative drop in the target's score is \UniqueOwnShort{} when we replace its own unique components and \UniqueOtherShort{} when we replace the other task's. In every sample and prompt batch, the intervals for $U$ at Bottom lie above zero for head pairs and include zero for MLP pairs (Table~\ref{tab:types}). At Half all pairs are MLP pairs.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tables/component_types}
+\caption{\textbf{Unique-component contrasts by component type.} Own and Other give the mean relative decreases for the components unique to the target's and to the other task's selection, and $U$ is their difference, taken before rounding. Selection uses five tasks and held-out evaluation uses four. Appendix~\ref{app:coverage} defines the 30- and 29-run samples.}
+\label{tab:types}
+\end{table}
+
+\begin{table}[htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tables/type_split}
+\caption{\textbf{The contrast at Bottom by task, model size and side.} The \DiffPairs{} pairs of the first panel of Table~\ref{tab:types}, on selection prompts. The first three rows divide them by task and component type, and the next four by task within each size. The last three rows divide the head pairs by the selection that holds the head.}
+\label{tab:type-split}
+\end{table}
+
+\paragraph{Task and side.}
+All \IndN{} pairs involving Induction are head pairs. Without Induction the contrast is close to zero for both head and MLP pairs (Table~\ref{tab:type-split}). Both orderings with Induction give positive point estimates, which a uniform cost difference between heads and MLPs would not explain. In \IndLater{} of \IndN{} pairs only Induction adds a head and it selects later. At Half the pairs with Induction show no advantage ($\HalfIndU{}$, $\HalfIndCI{}$). Without Induction, the mean contrast is positive at 160M and negative at 410M. On held-out prompts both intervals include zero.
+
+\paragraph{Held-out evaluation.}
+For SVA, Induction, IOI and Docstring, we keep the selected sets and the templates and recompute the activation means on 100 prompts per task from seed 3. None of these prompts matches a selection prompt from seed 0 in token space. The selection batch covers all 16 Factual items, so we exclude Factual as target and as the other task. On held-out prompts, whole sets again show no clear difference ($W=\HeldW{}$, $\HeldWCI{}$). The split by task holds as well. The contrast is $\FreshIndU{}$ ($\FreshIndCI{}$) for the \FreshIndN{} pairs that involve Induction and $\FreshRestU{}$ ($\FreshRestCI{}$) for the other \FreshRestN{}.
+
+\subsection{Selection time on the same pairs}
+
+Only \ReselectShared{} directions have different sets at both landmarks (Table~\ref{tab:effects}). The paired change in $U$ on these directions is $\SharedShiftShort{}$ ($\SharedShiftShortCI{}$). The \BottomOnlyN{} directions that differ only at Bottom have the largest contrast, so comparing all eligible directions at each landmark also compares different samples.
+
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tables/effects}
+\caption{\textbf{Final-step contrasts by pair eligibility.} Whole sets give $W$ and unique components give $U$. Pairs count directions. Panel A uses all eligible pairs with different sets at a landmark, panel B the pairs that differ at one landmark only and panel C the pairs that differ at both. The last row estimates the change in $U$ on the same pairs.}
+\label{tab:effects}
+\end{table}
+
+\paragraph{Another definition of Bottom.}
+Bottom can also be defined as the first entry of the rank into the lowest tenth of its range. This definition selects different sets for \EarlierSets{} of the \SwapTrajectories{} targets. It gives $U=\EarlierU{}$ ($\EarlierCI{}$) over \EarlierN{} pairs, with $\EarlierHeadU{}$ for head pairs and $\EarlierMlpU{}$ for MLP pairs. Our conclusions about the contrast do not depend on this choice.
+
+\subsection{Selections at one common checkpoint}
+\label{app:same-step}
+
+At the landmarks, the two selections of a pair are usually made at different steps. To remove this difference, we let all five tasks of a run select at the same checkpoint, with the same rule and budgets, for each of the \MainCheckpoints{} checkpoints. For every ordered pair with different selections at a checkpoint, we replace the whole sets and the unique components at step 143{,}000 (Eqs.~\ref{eq:whole} and~\ref{eq:unique}), on the selection prompts and on the held-out prompts of the four tasks that allow them. This takes \SameStepValues{} mean scores in the \SwapRuns{} complete runs. The \SameStepShared{} of them that the landmark interventions share are reproduced exactly.
+
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tables/common_steps}
+\caption{\textbf{The unique-component contrast for selections that all tasks make at the same checkpoint.} $U$ at step 143{,}000 with 95\% intervals over runs, for the ordered pairs whose two selections differ at the step. Held-out prompts use four tasks. The last two rows average over the checkpoints through step 512 and over those from step 1{,}000 on.}
+\label{tab:same-step}
+\end{table}
+
+Each pair counts once per eligible checkpoint (Table~\ref{tab:same-step}). The early average includes all eleven checkpoints through step 512, including the seven before the first row shown. Across the \SameStepLateSteps{} checkpoints from step 1{,}000 on, the mean relative drops are \SameStepLateOwn{} for the target's unique components and \SameStepLateOther{} for the other task's. The contrast is positive in \SameStepLatePositive{} of \SameStepLateN{} pairs. The pooled whole-set contrast is $W=\SameStepLateWholeU{}$ ($\SameStepLateWholeCI{}$).
+
+Across those checkpoints, $U$ is $\SameStepLateSmallU{}$ ($\SameStepLateSmallCI{}$) at 70M, $\SameStepLateMediumU{}$ ($\SameStepLateMediumCI{}$) at 160M and $\SameStepLateLargeU{}$ ($\SameStepLateLargeCI{}$) at 410M. On held-out prompts it is $\SameStepFreshU{}$ ($\SameStepFreshCI{}$) overall, $\SameStepFreshIndU{}$ ($\SameStepFreshIndCI{}$) with Induction and $\SameStepFreshRestU{}$ ($\SameStepFreshRestCI{}$) without.
+
+\paragraph{Leaving out one task.}
+A single task could carry the contrast, so we repeat the average without all pairs that involve one task, for each of the five tasks in turn (Table~\ref{tab:same-step-without}). Pooled over the checkpoints from step 1{,}000 on, $U$ ranges between $\WithoutLowU{}$ ($\WithoutLowCI{}$) without SVA and $\WithoutHighU{}$ ($\WithoutHighCI{}$) without Factual, and every interval lies above zero, also on held-out prompts. Through step 512 no interval lies above zero.
+
+\begin{table}[htbp]
+\centering\small
+\input{tables/common_without}
+\caption{\textbf{The contrast for selections at one common checkpoint without the pairs of one task.} $U$ at step 143{,}000 with 95\% intervals over runs, averaged over the checkpoints through step 512 and over those from step 1{,}000 on. Pairs counts the pairs that remain from step 1{,}000 on. Held-out prompts use four tasks.}
+\label{tab:same-step-without}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\input{tables/common_pairs}
+\caption{\textbf{The contrast for selections from step 1{,}000 on, by target and source.} $U$ for each ordered pair of a target and the task that supplies the other selection, on the selection prompts. Bold marks contrasts whose 95\% interval excludes zero. The last column pools all pairs of the target over the \SameStepLateSteps{} checkpoints. A source whose selection differs from the target's at more checkpoints therefore counts more, and the column is not the mean of the four cells.}
+\label{tab:same-step-pairs}
+\end{table}
+
+\paragraph{Targets and sources.}
+The advantage differs between tasks (Table~\ref{tab:same-step-pairs}). Every interval for a target pooled over sources lies above zero, including on held-out prompts. Of the 20 ordered pairs of a target and a source, \SameStepPairsClear{} have an interval above zero. The exceptions are IOI against SVA and against Factual, and Docstring against Factual.
+
+\section{Random alternatives with fixed overlap}
+\label{app:draws}
+How do the components unique to the target compare with random components at the same depths? For each ordered pair with different sets, we fix the intersection $C=S_u\cap S_v$ and draw $R$ from outside $S_u\cup S_v$, matching the counts of heads and MLPs of $S_u\setminus C$ in each third of the layers. We sample up to five valid sets uniformly without replacement. We compare $S_u$ with $C\cup R$ and $S_u\setminus C$ with $R$ and use the same draws for both prompt batches. We average within directions and then across directions. The intervals condition on the draws.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\input{tables/draws}
+\caption{\textbf{The target's selection at Bottom compared with random alternatives.} Whole replaces the shared components on both sides, and Unique leaves them active. Intervals refer to Unique. \emph{Both directions} requires valid draws for each ordering of a task pair. The \emph{Wider pool} admits the other task's unique components. Draws can recur across directions.}
+\label{tab:draws}
+\end{table}
+
+\paragraph{Feasibility of matched draws.}
+At Bottom, the constraints exhaust the pool in \DrawInfeasible{} of \DiffPairs{} directions. We use \DrawCount{} draws for the \DrawN{} feasible directions (Table~\ref{tab:draws}), where the target's unique components exceed the random alternatives by $\RandomUniqueShort{}$. Reversing the target and the other task can change the required counts by type and depth, and both orderings allow a draw in \DrawBoth{} directions. Admitting $S_v\setminus C$ to the pool while excluding all of $S_u$ gives \DrawWide{} feasible directions. Each restriction changes which pairs contribute.
+
+\paragraph{Dependence on the evaluation prompts.}
+For the same \DrawFour{} feasible four-task directions, the mean contrast for unique components is $\RandomFourShort{}$ on selection prompts and $\RandomFreshShort{}$ on held-out prompts. Pairing the batches within each direction gives a change of $\DrawChangeShort{}$ (95\% interval $\DrawChangeShortCI{}$). This interval conditions on the two batches and on the random draws and does not describe variation across prompt seeds.
+
+Requiring valid draws in both directions leaves \DrawFourBoth{} directions and a held-out estimate of $\RandomBiShort{}$, whose interval ($\RandomBiShortCI{}$) includes zero. An advantage over random components does not by itself show that the components are specific to the target.
+
+\section{A cue-specific intervention on Induction}
+\label{app:cue}
+
+A selection by column norm asks which components matter most to a score. A narrower question is whether a head's contribution depends on the cue that defines the task. For Induction the cue is the repetition of $A$ in $A\,B\,\ldots\,A$. For each Pythia size (training seed 1234), we measure how much the repetition increases the attention from the final token to the first $B$, with a control prompt that changes only the final $A$. At step 143{,}000 we select the head with the largest mean difference over 100 prompts from seed 1 and evaluate it on 100 prompts from seed 0 at steps 0, 512, 1{,}000 and 143{,}000.
+
+At the final checkpoint, the attention differences are 0.368, 0.514 and 0.699 in order of increasing model size. Replacing the selected head by its clean mean in both conditions reduces the advantage that the repeated cue gives the target score by 0.856, 0.692 and 0.595 logits. For the next head in the same layer, wrapping around if needed, the reductions are 0.627, 0.085 and 0.117. In each of the three runs, we track the same head across checkpoints.
+
+The heads found in this way are not the heads that the column norm selects. In the same run at 410M, Induction's Bottom selection contains heads 5.2, 5.9 and 11.14 (layer and head, counted from zero), while the cue-specific test selects head 8.6. At 160M the test selects head 8.2, whereas the heads in Induction's selections through step 9{,}000 are 3.0 and 3.2. A head that enters a selection by column norm therefore need not be the head that reads the cue, and we do not interpret the selected heads as the mechanism of the task.
+
+\FloatBarrier

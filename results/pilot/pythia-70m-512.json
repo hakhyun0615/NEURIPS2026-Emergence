@@ -1,0 +1,16 @@
+{
+  "model": "pythia-70m",
+  "training_seed": 1234,
+  "step": 512,
+  "sha256": "b7526aa283bb0e73ee5afad78a3ee5e608577d8ad20095c103d22d58bf4a77d0",
+  "prompts": 100,
+  "cue": {
+    "layer": 3,
+    "head": 5,
+    "attention_clean": 0.02162083238363266,
+    "attention_changed": 0.017289817333221436,
+    "layer_peers_gap": 0.0030828146263957024,
+    "positive_prompts": 54,
+    "score_gap": -0.27147358655929565
+  }
+}

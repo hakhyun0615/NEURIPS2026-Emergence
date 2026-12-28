@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: Please cite the accompanying paper when using this analysis or its measurements.
+type: software
+version: 1.0.0
+title: 'Internal Before Behavior? Analysis code and measurements'
+authors:
+- family-names: Kim
+  given-names: Hak Hyun
+- family-names: Raj
+  given-names: Yash
+- family-names: Vosoughi
+  given-names: Soroush
+license: MIT
+repository-code: https://github.com/hakhyun0615/NEURIPS2026-Emergence
+url: https://openreview.net/forum?id=Y0OKwBDt0b
+keywords:
+- language-model training dynamics
+- mechanistic interpretability
+- activation patching
+- measurement sensitivity
+- emergence
+preferred-citation:
+  type: conference-paper
+  title: Internal Before Behavior? Comparing Language Model Training Dynamics
+    Across Tasks
+  authors:
+  - family-names: Kim
+    given-names: Hak Hyun
+  - family-names: Raj
+    given-names: Yash
+  - family-names: Vosoughi
+    given-names: Soroush
+  year: 2026
+  conference:
+    name: Conference on Neural Information Processing Systems (NeurIPS)
+  url: https://openreview.net/forum?id=Y0OKwBDt0b

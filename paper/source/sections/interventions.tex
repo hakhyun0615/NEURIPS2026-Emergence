@@ -1,0 +1,56 @@
+\section{Which components do the tasks rely on?}
+\label{sec:parts-result}
+
+Tasks with the same rank can depend on different components. At each checkpoint we select the components with the largest column norms (one, three and ten by model size) and test them by replacement in the final model (Section~\ref{sec:joint-design}).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/selection.pdf}
+\caption{\textbf{Tasks share early MLPs but select heads in different layers.} Each tile gives the mean number of selected MLPs (top) or attention heads (bottom) of a layer per selection, at two checkpoints for the three model sizes.}
+\label{fig:selection}
+\end{figure}
+
+\subsection{Do the tasks rely on the same components early in training?}
+\label{sec:shared-result}
+
+At step 128 every selection contains the first MLP and none contains a head (Figure~\ref{fig:selection}). Through step 512, two tasks in a run share most selected components (Table~\ref{tab:entry-steps}). Of the \SelectedSlots{} components selected at Bottom, \InitShared{} already rank among the top components at initialization. A large column norm can reflect output scale (Appendix~\ref{app:balanced}).
+
+For sets selected at Bottom, replacing either whole set substantially lowers the target's final score. The mean difference is $W=\WholeShort{}$ (95\% interval $\WholeShortCI{}$) across \DiffPairs{} ordered pairs with different sets (Table~\ref{tab:effects}). This is consistent with a role for shared early MLPs. The whole-set comparison does not isolate their effects.
+
+\subsection{When do the selections of the tasks separate?}
+\label{sec:heads-result}
+
+The selections separate between steps \EntryFrom{} and \EntryTo{}, at all three model sizes (Figure~\ref{fig:selection}). The overlap of two tasks' selections, the number of components in both divided by the number in either, falls from \OverlapMediumBefore{} at step \EntryFrom{} to \OverlapMediumAfter{} at step \EntryTo{} at 160M, from \OverlapLargeBefore{} to \OverlapLargeAfter{} at 410M and from 1 to \OverlapSmallAfter{} at 70M (Table~\ref{tab:entry-steps}).
+
+Attention heads enter the selections around the same time. At 160M and 410M no task selects a head through step 128. A head enters in \EntryEntered{} of \EntryLarger{} trajectories, in \EntryWindow{} of them between steps \EntryFrom{} and \EntryTo{} (Appendix~\ref{app:entry}). Induction's score jumps in this window. Across tasks, however, the score has covered less than a tenth of its rise at first entry in \EntryBelowTenth{} of \EntryEntered{} trajectories. The timing of head entry alone tells us little about which task will improve.
+
+The selections keep changing after that. At 160M a selection made at step 2{,}000 has an overlap of \KeptMediumEarly{} with the selection that the same task makes at the final checkpoint (Table~\ref{tab:turnover}). Late in training the tasks of a 160M run share more components again, whereas those of a 410M run stay apart (Appendix~\ref{app:entry}).
+
+\subsection{Which components does each task select?}
+\label{sec:layers-result}
+
+At 160M and 410M, \LayerFirstMlp{} of \LayerSelections{} selections from steps 1{,}000 to 9{,}000 include the first MLP. At 70M each task selects a single component. At 160M, \EntryNever{} of \LayerRuns{} Factual trajectories select no head through step 9{,}000 (Table~\ref{tab:entry}).
+
+The layers of selected heads vary by task (Figure~\ref{fig:selection}). At 160M, \LayerShareInduction\% of Induction's selected heads lie in layers \LayerPairInduction{} of 12 and \LayerShareSVA\% of SVA's in layers \LayerPairSVA{}. The most frequent layer falls in the respective pair in all \LayerRuns{} runs. Docstring's heads cluster in layers \LayerPairDocstring{} and IOI's in layers \LayerPairIOI{}. At 410M the heads span more layers (Appendix~\ref{app:entry}).
+
+Tasks that first select a head at the same checkpoint thus still select different heads. Of the \EntryHeads{} heads selected at step \EntryTo{} in the complete runs at 160M and 410M, \EntryHeadsSolo{} belong to one task of their run. We compare layers because a layer can be matched across training seeds, whereas the index of a head within its layer cannot. A column norm shows that a score depends on a component, not what the component computes.
+
+\subsection{Do a task's own components matter more to its final score?}
+\label{sec:own-result}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/own_components.pdf}
+\caption{\textbf{A task's own components matter more on average for selections from step 1{,}000 on, at every model size.} Mean $U$ at each selection step over the ordered pairs of tasks with different selections, in the \SwapRuns{} complete runs, with 95\% intervals. The \MainCheckpoints{} checkpoints are evenly spaced.}
+\label{fig:own}
+\end{figure}
+
+All five tasks select at each of the \MainCheckpoints{} checkpoints. For every ordered pair with different selections, we leave shared components active and patch only those unique to each task, in the final model at step 143{,}000. $U$ is the decrease of the target's score after patching its own unique components minus the decrease after patching the other task's (Equation~\ref{eq:unique}). At 70M each task selects one component, and through step 512 all five tasks select the same one, so pairs exist there only from step 1{,}000 on.
+
+Through step 512 we find no clear advantage for a task's own components ($U=\SameStepEarlyU{}$, 95\% interval $\SameStepEarlyCI{}$). From step 1{,}000 to the end of training the advantage is $U=\SameStepLateU{}$ ($\SameStepLateCI{}$) and holds at each model size (Figure~\ref{fig:own}). It grows with the selection step, from $\SameStepThousandU{}$ at step 1{,}000 to $\SameStepTenThousandU{}$ at step 10{,}000 and $\SameStepFinalU{}$ at the final checkpoint. On held-out prompts for four tasks it is $\SameStepFreshU{}$ ($\SameStepFreshCI{}$). The advantage remains when the pairs of any one task are left out, including Induction (Table~\ref{tab:same-step-without}).
+
+The advantage differs by target (Table~\ref{tab:same-step-pairs}). It is largest for Induction ($\SameStepTargetInductionU{}$) and SVA ($\SameStepTargetSVAU{}$) and smallest for Docstring ($\SameStepTargetDocstringU{}$, $\SameStepTargetDocstringCI{}$). For IOI the interval is wide ($\SameStepTargetIOIU{}$, $\SameStepTargetIOICI{}$).
+
+At Bottom the contrast is smaller ($U=\UniqueShort{}$, $\UniqueShortCI{}$) and concentrated in pairs with Induction ($\IndU{}$ versus $\RestU{}$). Induction usually reaches Bottom when heads have already entered its selection (Appendix~\ref{app:types}).
+
+All replacements test the final model. A later selection is therefore made in a model closer to the one we test, and at the final checkpoint the two coincide, so the advantage is expected to grow. The replacements cannot tell us what a component computes at selection time. At Bottom the advantage over random components matched by type and depth shrinks from $\RandomFourShort{}$ on selection prompts to $\RandomFreshShort{}$ ($\RandomFreshShortCI{}$) on held-out prompts (Appendix~\ref{app:draws}).
